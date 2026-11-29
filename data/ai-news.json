@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-11-28T21:18:41.176469+00:00",
+  "updatedAt": "2026-11-29T02:19:14.417978+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Kate Kallot, la Française passée par Nvidia qui crée une IA en Afrique « rivalisant avec les meilleurs du monde »",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDJUdDNjOS15ZGZuUnJBVmZWaGNjdWRRREZhV0k5ZW1VRm5WcGJWcXFfdFoyX0FBU1RfRkgyZDRJQ2N1TW1BYTVyNVVyU2d0UnF6cFJfeUwtblNVdzdHQjZZZXpKU1VpT3dVVVVVZDJZXy0tWVppcTdwX25UelppSmIxd2VnMTh6bHRRNEt0d1cyQXU4REtoeGxHci1zSG9ieFF3UE42Rlh3c1dlX01ZNjNPeG00cjNYRTRjdGN0Szg4S21fczlYQ203dTZKbk51cE53RFZIVEZZUGdKRlFDa0R3YTBXZkw2aFo1T0t6c1dqYkpMYWc?oc=5",
+      "source": "Le Point",
+      "publishedAt": "2026-11-28T17:09:46+00:00"
+    },
     {
       "title": "Intelligence artificielle: OpenAI contre-attaque en justice face à Apple",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTBEeHRPN3czNnktbVV1R1dYeTRvV2lUVV9LUDctNGVVZmZRUjV6RmltTUFBbHZhc0JTMUZHTE9XSjRhNThDQUF1WjYzSjNkYTBrNy1ZVHFBWFNIYUljdUt4dGZCREVHRkhhQ1JQbXUtV29laVNVTGV6YWhETmlWX2xxelc1M3VtN0ZWcUZwSkRmeHRYaEwwbmhxM0V0dDEzMTU3NGhxa2Q0UmUzZzBlaHJaNTYzVjhtQ3JLVHJ6bw?oc=5",
@@ -19,6 +25,12 @@
       "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNb01lZG5kakV6dndLMWpXQkhNc3BHQ215cjczcUtldWtqZThWd3oxMElJdnl2UzdvcVJKV2twbXJVbFJIaTB2X1Q5YWxUUi1qTjRyRGN2WWt0U2NrVmQ3RllwekNCdUJhUldhMWN3TE1NSGp4Z0dLcEJPX1c4Rmpoa0IwZmk4aWZ2Mll1MlFaa1VvUjV3OUJ5MnNaTmdFVUhXdmo3NnZpZ05Db0R3WC1jaDF0dDdHVU8xOVFPblRmRzZqTnpXSXFEdkxtSnNsdkhnVllGQUdHX1drX0g3QnE4U2lBYmNKSG1vWjVtTF9kdlhjTWR1ZVF6eHE2RHNYNGY4RWNNTjdabW9iUkk5RWp2bG16T1N6dE9abjFET3k5dTN1VDRfa2FYcFNXblFvb0tncDJHcTVlWGI5Nm1Ib0hOS0lNb3JMSVRMU3dHYVgxU09zZmNMX19sS2RuTUU4dnNvSlBWb3RCRXVJVnAyYlNvZFR3ZXFnaWFlZ1NyanVxM0pTMlQ1?oc=5",
       "source": "BFM",
       "publishedAt": "2026-11-28T08:53:34+00:00"
+    },
+    {
+      "title": "IA en entreprise : « Plaquer de la technologie sur des organisations silotées ne fait qu'automatiser la lourdeur",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcXd2ZE9rQm5XUDFuNm00djhfcEhjRThIWkd0S01ZbVlWQm5QNlFOSjd2QUEtdXZKdFg3bWx5enA5SE1uOEsxdHB4YnNSbW5ZMWpMZGpDUUlLOG9pUHhvMVJqT0VYelV6UV9uRlNuekpxaWw4bU14VHo1N2lCN2c0bzY3V0xGY1MyQmliRHEtblhRVk9waS1VRkl2RnBqcUtVU1JvZDAyY3NuelBnX1dBZ2Vlc3lXM2lsQmpVSXFHOUVPamRVWVhoUEVGS1kwYTgzVm5hR1BTOGNqMFVONnlmeXFOZkJDTGhpZjZFbHZPRy0?oc=5",
+      "source": "Les Echos",
+      "publishedAt": "2026-11-28T08:30:08+00:00"
     },
     {
       "title": "Faut-il renoncer à l’IA pour être un « bon élève » ?",
@@ -61,18 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaFcxdG12VXFGbXBaMG53b0E0Q0pHSnl3WWdHVnc2Y0thWlNSNE5tS3lqR18xUGZxSl9vcWFycmhhdTNvWDlNWlprWE16VVZEMzM1RXcyNHlBMDFkVjFqN1RraDdQYzROSE5JSFE0VHZ1T1hiNlRpaFBURW9LaE5Walg0V2JpM2JFTUVTci0xY1FmNmdKNTBWVzh5eXV4dFRtZndQUDVlb1FSa3hERU9MWUJIUWdiZGRUbnZkbmFOeTh4eDMzZHRNYVI3bmZzVzVqcWF2OE96SGM3eS02NkNqd2hvSDc5RHpHMjRJUE9xNGd2TXhGa2tsNE1RcnFzdEFWMkZ2SUlBblBKYkh2b0dBMTR0RkhpNGs?oc=5",
       "source": "Le Monde.fr",
       "publishedAt": "2026-11-28T04:00:26+00:00"
-    },
-    {
-      "title": "Google DeepMind envisage quatre scénarios pour faire émerger une intelligence supérieure à celle des humains",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZ0lray1iUGJ3Y2FmcDhaWWFjVFdTY1lfOTExSEFMQTlhRE0xcE01OUFtdjJMTXJ1Y0h5WkxIYzdDWnAxY3JlV1RrVnl6ZndfUEN2bzN1eFl6UnhDMFBubzBZM2hTNGlmUzRoNUY1NTZzdkNDRjd0MTVVWGtWNXVvODlBTmVLQzdCdlhQRV9OTnVCSUNpQTZoeldYX19Valg5QTE5LXdzZWVTNEtmQnBiNWZqLW9sN3d2ZFhWXzkzVzlMc0g1c2k0ZzZOcHV5WDBRM251RFdBS3I0QjcxRk9VcGhkSldaU0FvLW9YTHpOdHBXNjJENVRDRnhvSzVIbElVcGF6MDVn?oc=5",
-      "source": "Futura, le média qui explore le monde",
-      "publishedAt": "2026-11-27T19:03:00+00:00"
-    },
-    {
-      "title": "Grande Sécu, intelligence artificielle : La CFE-CGC Assurance veut peser dans le débat politique à l’approche de 2027",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNOXlBSk15VXEyaFRRS1hNQkMxdU45REFDSTItemtoWEZqVFhHbGRLTUNPdjM4dHBRYjlwNTR5WDJfakdpNC1iODhBNDNBREFUZWVUVm9vMjlIeE0wa1JrV3FPanJtV0FUY19PTU56UlYtbm85VzhqUWN0d0ZmeW1kTGQzN1VmMjBQTkdYaE9QNHV0R0ppR2lWbTEwaFBJNDhoaWN6a2xXQXBpYkR4UzM3NVhqSnFwTllvS0szT0lHMVJNOC1tUF80aWg5WmtjVWJpU3NTZ3RYb2dOOE1qTzBtNlBmZ0NhLWJwc2RDTlNNbjlhdVBXWFpXaThSTWRoRzQ3bWFpak11eFFXQ2pheUtBRi0wUmk4ZUtRZGdqaXZZMnRuOTdhWWJRMEt0dU5xc3dRVWZWbjZRNFJiZkJ3MXZqVjY0S09BTFl4THZySGZ4eF8?oc=5",
-      "source": "L'Argus de l'assurance",
-      "publishedAt": "2026-11-27T18:42:13+00:00"
     }
   ]
 }
