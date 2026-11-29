@@ -1,18 +1,66 @@
 {
-  "updatedAt": "2026-11-29T02:19:14.417978+00:00",
+  "updatedAt": "2026-11-29T10:40:23.734985+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
     {
-      "title": "Kate Kallot, la Française passée par Nvidia qui crée une IA en Afrique « rivalisant avec les meilleurs du monde »",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDJUdDNjOS15ZGZuUnJBVmZWaGNjdWRRREZhV0k5ZW1VRm5WcGJWcXFfdFoyX0FBU1RfRkgyZDRJQ2N1TW1BYTVyNVVyU2d0UnF6cFJfeUwtblNVdzdHQjZZZXpKU1VpT3dVVVVVZDJZXy0tWVppcTdwX25UelppSmIxd2VnMTh6bHRRNEt0d1cyQXU4REtoeGxHci1zSG9ieFF3UE42Rlh3c1dlX01ZNjNPeG00cjNYRTRjdGN0Szg4S21fczlYQ203dTZKbk51cE53RFZIVEZZUGdKRlFDa0R3YTBXZkw2aFo1T0t6c1dqYkpMYWc?oc=5",
-      "source": "Le Point",
-      "publishedAt": "2026-11-28T17:09:46+00:00"
+      "title": "Apprendre sans IA, ce nouveau privilège. La chronique d’Eve Zuckerman",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUkNVYnJCeWpjQTRLZlFnY0J6bXNDOWtMZk10a1ByRHpZZ3l4M2EyRl9JcTdSeS03ZnJsV2JYM2ViUTJKWU9zWDRkajV3dG5kOUg4N3MtSzhYOFFCdW5yVXhrc1NEcmZxdEM3aVJHQkkyRE5tNGt1ay1GUE5pYXhQNlFabWktWmxWbndEQTVHUVBheG93cm4tWm1rMUF5SjJ2cWpIZXJhak5rdFJrdldyOERrYVppMW1FZ2ZmcGp6MXNpTVFFNHhfQ2NteHJQTWpZWGxjLVE2bWx3Rm9P?oc=5",
+      "source": "La Tribune",
+      "publishedAt": "2026-11-29T10:30:01+00:00"
+    },
+    {
+      "title": "Qui seront les gagnants et les perdants de l'intelligence artificielle ?",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0duZkpQQ2s1WTU2RFROYl9IQjM1UElfX2JGMUFTSWtaMnhfXzBTVlZjc2ZNWkttSG9OT3RhX2ZOLVh6VEZvS2ZJQXVEMkhtVkY4Nnd1UWRCVHNvU0VhTm1HcEFUb1NaSFFXT1U2cV9SdGp5QjJlR1QxLVhxX2lFWWZYZE9GOXZkOU9MVHlLYTFJMFNubk5uR0h0cmJIS253WjFObko3VVNSTW0tSTNIcG1OWGZtSHN3dlFaVkJlWlVpY0VKRF82a0hn?oc=5",
+      "source": "Les Echos",
+      "publishedAt": "2026-11-29T09:15:09+00:00"
+    },
+    {
+      "title": "Le boom boursier de l’intelligence artificielle vacille sous l’effet des taux élevés et des financements circulaires",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNa3ZWdGQzOHJTbzFPTDNVdlJ2ZW0tOC05QUFfdF83NndQd2hNaVRpRGVxbVctbGRsemxJaGpCOTNkck9YMVpoLXp3dFk1elZnLWUtQTBrYklOc2dUTTM1T2FGekdvRUN6ZnBpSkpHYlY2SzhkaFpqMmpUdXVMNi1mSHhHTGN2N2J5YzhCUXhKR2twRXVjbmNPS0RuZ0M2ZFhHYVkyNzI4Q2owVjc3U1JVeHlWV1o1cXI0dnh5R25QZGtiUV84MDhJLU9mSUk4WnRuckNocy1wSlhZNElIWmlIdkpTenlrTzVGRzhfZQ?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-11-29T09:13:19+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : et si l’Europe imposait ses règles au reste du monde ?",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcWtjalVKMzJVV0N6QzhBaFRmendoNUR0bzFzNmw1RXBYQUltNnhlVURNM0hEY19xQUswMWJaNnlnRnpZaHRGOWE1Q3Yxd0VvMGszTmNvNlBiUkludkV4SW1nUFR6bDdaOWpJZjNaMzFIT05NNXhlVGZ6WVNxMkhfN0laUkxxV05qZ216eXJELTd0X3duY1JZR0ZlT3N6eC1XeXJ2c3pFNUt3ZjFTbDBJYmtxcFpFcEIxRWw1VjRqN0VoQmxlNmozeFVLY19PMk53MEVRVXotYk5nbGdyTEFyYi1oNjQ?oc=5",
+      "source": "We Demain",
+      "publishedAt": "2026-11-29T09:09:36+00:00"
+    },
+    {
+      "title": "Jensen Huang face au Congrès : le patron de Nvidia en passe de se faire secouer les puces",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZHJ3Q1FybmctcmlRSkVaS0hrV1FzWkZSdmVkcXJxZDBDdkdpTGh1WjlRUng5eC1TQjJ6alBqRWRxZXpPX2dxaGp5dUFUVGEtR0lveFg4UzFubDVXM294TWZNcWpYVU5zalRuYTV2LWVQYnQ3eldHZGlWTG1yVXVya2RJTmI4VkVOWmdILUVueXB4bV90TFROenBFcVY3MmZDZWVmeTA2QjdXOXZJcFoxN0xOSDVMRmp1OFhGa05WZmhMQ251OWVqd3BfbDlsMEppSkhyTmRkb1N1U3lVM3B4dEh1WXN1MnBJc1Vsc0R1UDNFeHpKam5RZnZKSi1lVElwZUF3RWFHVWpydw?oc=5",
+      "source": "Libération",
+      "publishedAt": "2026-11-29T07:57:13+00:00"
+    },
+    {
+      "title": "Quand l'intelligence artificielle et le sport s'invitent à un petit-déjeuner sur Orléans",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSHNmbE11MUh3aFFEM2hmLU9Ka2pkZVNfaHRtbWhXRmIwZHdzeVBQT25TbHdXSFpuLUhFd1h4c3dicUFGQ20zTF9NWWdBQnU5UHdjZm9iMHlfV3dZMjZ6N20wT0tWaFJET3Fkb192NUVxdncyQzJMSDZ3bVBQY3JVeEtKNjBKaEhBNldZNzhEbTlyMVpNMmlrMllwUDVPa2ZUZVVOVFBXS1RRWVNuSi1fV1Zua3dua2pjdklhUF9MMFlXQ2hXazhyZk9QdnNOMFBoS1R2Y3NTVXlTMkdJbm5yR1ZLb1d2RDA?oc=5",
+      "source": "Actu.fr",
+      "publishedAt": "2026-11-29T07:32:02+00:00"
+    },
+    {
+      "title": "Vin : et si le Robert Parker de demain était l’intelligence artificielle ?",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTJRSUYxU3ZQMFdhekVWTjBCSm9XM0Z0S2o1c2lGeTFHcS0tdmxlNUJpa3Y1cV9SZlQyZjdKc2drb2tXQzZhT1RVbmp1RjRsRF9IYXFBdHlmTTlPNTUxNExSbHV6eHd0QzhpeVI2bW53WWwxUHhrMjdrTHFCZHNaVFJlZFdqNnZmM0gzU0ZQS0oySkRHYTVCTkF3QVJhbnBYc2lWYkg3VmVjZ2MtMHYyeQ?oc=5",
+      "source": "Sud Ouest",
+      "publishedAt": "2026-11-29T07:01:00+00:00"
+    },
+    {
+      "title": "L’intelligence artificielle va-t-elle faire vaciller la filière du jeux vidéo, un des piliers de l’économie en Haute-Savoie",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYWk0cFBTN3c0MEpLMFl2cXlsYWxkQUc0elA3MFd0T3Jjd2IzR3FYRC1raXd5VlVFVlh0VTNGTkFZSVR1VUM5RW1jSVR1QUxoNzNuT2hNaWJNRlVhb3pYOXB0cGZFTzZIMXBYZktfQVhsR21KX045cC1BZXprSzlMXzdZazc2OFJMbmUtMWEzTDh4TmFHeXJ1UXItSlUzdXJSbE85YmtSMHdwMnFQNFFKUFJOS0dGMXg5UExuNWRYMmZ1NUNNTDk0bXRqSU9fWUhr?oc=5",
+      "source": "Le Messager",
+      "publishedAt": "2026-11-29T06:38:00+00:00"
     },
     {
       "title": "Intelligence artificielle: OpenAI contre-attaque en justice face à Apple",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTBEeHRPN3czNnktbVV1R1dYeTRvV2lUVV9LUDctNGVVZmZRUjV6RmltTUFBbHZhc0JTMUZHTE9XSjRhNThDQUF1WjYzSjNkYTBrNy1ZVHFBWFNIYUljdUt4dGZCREVHRkhhQ1JQbXUtV29laVNVTGV6YWhETmlWX2xxelc1M3VtN0ZWcUZwSkRmeHRYaEwwbmhxM0V0dDEzMTU3NGhxa2Q0UmUzZzBlaHJaNTYzVjhtQ3JLVHJ6bw?oc=5",
       "source": "RFI",
       "publishedAt": "2026-11-28T16:36:32+00:00"
+    },
+    {
+      "title": "Une chaîne de restauration rapide offre des pizzas gratuites à ses clients en échange de photos de leurs commandes pour entraîner son intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQQjFXeDRpcl9SbWhqMVRGRWN1NmpfcHF0V0ZMTlZ5R0ROc1JVWWhDaXdjNkwxd2FQcHlONTFHeGlVRzRYN0ctN3lta2ZCRldtUllmVDdDM2ZyeWRKVnM5NGpDcHB6aXpzanhYM1BtSkJKRmwxelowLW45ZUczQTNweWFKT19VQ2ZYZlpYNjR6d3J5QTl4R29wLUs5Y2s1R0dCQzlZeVk2NEJNZXk5R3ZmYUQ0eEszWDJfajBDUE80eUlKbVdzMVdMcEYzU3JkNWo5Z21QRVctaGJqbFJVR3ZlcWt6dG5ZdXlZT0RoSUItUmZXMFlxX2poQ0g0cGtrc2RrZV92aWpYVUllVGw4NHQ3dlBBTVFha2J3SWp4NC1xcmVYZnZHV0VUSlY2RUd5ZVNJRWh1UFM2eE1FeERsRnh0Nm5kTWJyQTM3Ynlvbg?oc=5",
+      "source": "Les Numériques",
+      "publishedAt": "2026-11-28T12:00:00+00:00"
     },
     {
       "title": "« Dans cette industrie, chaque semaine compte » : à Bernin, aux portes des Alpes, le retour en grâce de Soitec, le petit poucet des puces porté par la vague IA",
@@ -25,54 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNb01lZG5kakV6dndLMWpXQkhNc3BHQ215cjczcUtldWtqZThWd3oxMElJdnl2UzdvcVJKV2twbXJVbFJIaTB2X1Q5YWxUUi1qTjRyRGN2WWt0U2NrVmQ3RllwekNCdUJhUldhMWN3TE1NSGp4Z0dLcEJPX1c4Rmpoa0IwZmk4aWZ2Mll1MlFaa1VvUjV3OUJ5MnNaTmdFVUhXdmo3NnZpZ05Db0R3WC1jaDF0dDdHVU8xOVFPblRmRzZqTnpXSXFEdkxtSnNsdkhnVllGQUdHX1drX0g3QnE4U2lBYmNKSG1vWjVtTF9kdlhjTWR1ZVF6eHE2RHNYNGY4RWNNTjdabW9iUkk5RWp2bG16T1N6dE9abjFET3k5dTN1VDRfa2FYcFNXblFvb0tncDJHcTVlWGI5Nm1Ib0hOS0lNb3JMSVRMU3dHYVgxU09zZmNMX19sS2RuTUU4dnNvSlBWb3RCRXVJVnAyYlNvZFR3ZXFnaWFlZ1NyanVxM0pTMlQ1?oc=5",
       "source": "BFM",
       "publishedAt": "2026-11-28T08:53:34+00:00"
-    },
-    {
-      "title": "IA en entreprise : « Plaquer de la technologie sur des organisations silotées ne fait qu'automatiser la lourdeur",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcXd2ZE9rQm5XUDFuNm00djhfcEhjRThIWkd0S01ZbVlWQm5QNlFOSjd2QUEtdXZKdFg3bWx5enA5SE1uOEsxdHB4YnNSbW5ZMWpMZGpDUUlLOG9pUHhvMVJqT0VYelV6UV9uRlNuekpxaWw4bU14VHo1N2lCN2c0bzY3V0xGY1MyQmliRHEtblhRVk9waS1VRkl2RnBqcUtVU1JvZDAyY3NuelBnX1dBZ2Vlc3lXM2lsQmpVSXFHOUVPamRVWVhoUEVGS1kwYTgzVm5hR1BTOGNqMFVONnlmeXFOZkJDTGhpZjZFbHZPRy0?oc=5",
-      "source": "Les Echos",
-      "publishedAt": "2026-11-28T08:30:08+00:00"
-    },
-    {
-      "title": "Faut-il renoncer à l’IA pour être un « bon élève » ?",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHI3V2RSVDh3LVc4aG82MGJ0T3R1enZKVjRMU1IxdkROVXpXME5qS0t6UDc1aFI5M2ZyOVBYOGhGSUFFeDhxU0F4MS11ckYtd2lnQm82WDM1amR0dUxHTWdYVUhsMnVYUnJDZ0hxRDZIcERSUmczNGsyQVFtc09NMEtMZ0RQTEU?oc=5",
-      "source": "The Conversation",
-      "publishedAt": "2026-11-28T07:42:34+00:00"
-    },
-    {
-      "title": "Présidentielle 2027 : les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse des candidats",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcUppYjdOSDhBRFZQcVJ6dnpic1pYLUh3eWxZMnFZNkFUZDA0UjdmdDhISEctZFhGQ3ZtR0dhSXozaTh4UE5qOU1VX0pRXzk3d244eVFzU0hkNUYzWWtRajh3Qnk0LWtyMk4xVktNNWFCZVUtbDc5dUh2NTBaZEdFVW11NDlfZ1lqb0s4amk3U1ZTSURQclZDOTRiU0xjQXR4VWRZSW4wTzNMaHl0eWZkV0JlR2FETjlZcFRvRDQtWjRnM3lualJabTIwZ1h3TjVPekRzdVdxWEtsa0R6bGNmbTAyaVdDUWltRlA4WEEtOG11ajgyc3phMkg0eDZNZ0JrRkdwSk9hcDViUQ?oc=5",
-      "source": "Sud Ouest",
-      "publishedAt": "2026-11-28T07:26:04+00:00"
-    },
-    {
-      "title": "Attention aux fausses publicités générées par intelligence artificielle pendant le Black Friday",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVDJJR3FmYWNIQTlKOFRHc1pfWnZtVXJiZmlXREgyaFBoTTc2YXMxOTB0T1k5WGh4R05YanRoWlphOWVQb3VaU2NOU0dvOFl5b3ZxdGxVWG1ONkV1UjJvZkhQMUNSUHg5Rm80Nno2MEVQdTFvTVgwZEJjRUhOR05Gczh4bmRMZVJyRmphOUlvQ0xQQTVzdGlsYm9Yd1kxWGFjd0tKZnYzdGVkRU5iaDIzUGdpaHZ6RlFqWDk2Z3RfRk9tTThzbmVsWTlJYXFKa0JLbXZ5amZNTGdYMXRwa2lCRkhVTm9mZmstWnVDWVpzdUFZd1BtZWJyNEFaRjJzQQ?oc=5",
-      "source": "Franceinfo",
-      "publishedAt": "2026-11-28T06:55:38+00:00"
-    },
-    {
-      "title": "Jev : une IA plus rapide, moins chère… et plus sobre ?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0lkbjRPYVN6b0x3V3JpWlJKTkd4Z0JhWUlzM0tfTGs2ejhmb2t0OVN5VkxyX2VZMjBJY0pWTkJYd3BzTFVhUlN4cU9xQ3lHaG5ET1ZVWlZQOU5NcmxrM0VrOWNxR0ZoalppUDlWVWI0OW5uNzI4MmlNUldKZE5lMTVxc2NQNURVcFJpa3BsR3dNcmdENHc4dGtXcUlPUW5ORTRMMFZjcGZTcWtmeWc?oc=5",
-      "source": "Pour la Science",
-      "publishedAt": "2026-11-28T06:30:02+00:00"
-    },
-    {
-      "title": "L’IA, tremblement de terre dans les formations de création littéraire : « Dans quelle mesure l’utiliser me dépossède de mon œuvre ? »",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQeVEzcm9kMGRWSWZSZkJSMllyWHoyaHBWcU9oY2JudjJ0MXpBckFabWk1ZjJPWGYxM3VZTVQtVHNEMWNiUDM0ajdTZDdRM05fbGpDakNZMmo0aGVXYTdxMnVoLVdyNENPVS1vZVVxWkFwY05TRWhmeGozbUotWHB3T1lPVEZzbi1NQkY5YmdNYTk4VHk4MzVVVHBIdWxPaHFSd0ZWM1V2Wm5rSHRnQ2dMaEdVb0dBNUJxVUYxRnM2bDIwNkZ4aTVBYUpldkZ4aXVQWDl5YmFTWFRLU0tjVU5FbmJ2N3FJQXNySFBtSTVMQ0hLaWt1emhVdUoxemRIUWlMbElLQjA4QVQyYWxsUUVnYXBybmdhNDhXLVE0LWZ3?oc=5",
-      "source": "Le Monde.fr",
-      "publishedAt": "2026-11-28T06:00:09+00:00"
-    },
-    {
-      "title": "Avec l’arrivée en force d’Anthropic, Zurich devient un pôle majeur en intelligence artificielle. L’Arc lémanique et l’EPFL sont-ils relégués en seconde zone?",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPamZhVlY0aDg2cjMyZ2h4MGxLRmMzWEJJNTUxdVlja0VTQkNwUXRTdWFwbXBoVEk2SVJSQUp0QWl4NEJ0MEZWbGxRM2ZGZVBhd1VfMl8xR1FvVDVJaXFyWDJIaGVieDAwODQ0RlFTbUJvY0k1azFuOGEtdVVCdTdYSUhGV0JJTkdUajlSaWhyZTcteUJJaUVqakJrYVotOVEyOE16QWd0RWdsX1lVdllNWWpxZERZN2hEVzFJaUVpdjBmVHJ6SUNWSGxIOU5TZ3B6UnFiYVhid0MtSjFQbzNfZG9adnVvREpxdjdTVXIzNUwyY1hwNExiUTZhRG16Skt5SFpzZG9aNU5oSkJpeEUtTGpaNlc2N0h3RFdnUnpqRzYwU094NF9HMFBMOHdpa19jdThJ?oc=5",
-      "source": "Le Temps",
-      "publishedAt": "2026-11-28T04:30:05+00:00"
-    },
-    {
-      "title": "Plongée dans le monde des IA débridées, ces intelligences artificielles déchaînées pouvant servir des desseins illégaux",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaFcxdG12VXFGbXBaMG53b0E0Q0pHSnl3WWdHVnc2Y0thWlNSNE5tS3lqR18xUGZxSl9vcWFycmhhdTNvWDlNWlprWE16VVZEMzM1RXcyNHlBMDFkVjFqN1RraDdQYzROSE5JSFE0VHZ1T1hiNlRpaFBURW9LaE5Walg0V2JpM2JFTUVTci0xY1FmNmdKNTBWVzh5eXV4dFRtZndQUDVlb1FSa3hERU9MWUJIUWdiZGRUbnZkbmFOeTh4eDMzZHRNYVI3bmZzVzVqcWF2OE96SGM3eS02NkNqd2hvSDc5RHpHMjRJUE9xNGd2TXhGa2tsNE1RcnFzdEFWMkZ2SUlBblBKYkh2b0dBMTR0RkhpNGs?oc=5",
-      "source": "Le Monde.fr",
-      "publishedAt": "2026-11-28T04:00:26+00:00"
     }
   ]
 }
