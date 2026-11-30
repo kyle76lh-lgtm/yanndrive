@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-11-29T18:52:38.351520+00:00",
+  "updatedAt": "2026-11-30T00:58:11.281138+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83OVVZSDY5cHluTW1lQkVvN016dUI4UW1nWTQtdEFBQXpDS19fVEhCMTBzZGs5S0UtYVdMUmc1dVlpTGF2Ri10NDQzVTljOTI5d0lUV3NFaGpQR0gxeFE?oc=5",
+      "source": "Le Monde diplomatique",
+      "publishedAt": "2026-11-30T00:07:57+00:00"
+    },
+    {
+      "title": "Rignac. Comment utiliser l’intelligence artificielle ?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHZTOGJHeHNkdmMtYm9FYzNuT3ZsT3NXR2lrT3BhQWNiNWExejktVTBVVnNfRVVsUW4tNFF3RlFLcks0Nl9YeUg3ZEFWTk1TNHo2RURBRVpCVXZJdDZzdDVXcEVGVGdzQUE3QVJGZXhubGtQeWNWb05kM2ZPd2I1SDhUMjhBQ0UyWEYzbE1fdVB0UVk3am52bFR3OE1aaEpjSU5xaA?oc=5",
+      "source": "Centre Presse Aveyron",
+      "publishedAt": "2026-11-29T19:46:00+00:00"
+    },
     {
       "title": "Santé et IA : Alan et Cegedim Santé accélèrent grâce à l'agentique",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVpHb0wxVFJMZjYtcFVuaXNUc2R6MDBWWS03bkZRclRuM1NnSkRoTVY3SFk2NzdHYXVNSF9yN2dDMnJGZV8tdEF6TWotTHpnM1lsOFhzblNOWkR6SWFRZzE1LTl2Z0c3QW9uWmVoZl9xdkRFSGFTbTI5eHh0c0JnU1FwYlN2R1Y3X0J6Zkk3US1pQ1hfRjhLWUhTd2NSWW52VHpXUE5NRXhOc1Nhbmhn?oc=5",
@@ -13,12 +25,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb01sam9GaUxQZTczNi04SnJTeVlsVGRzcW9YMEFQSTMxcUV5VWhzMk9VZDFnbFlyZ1doaWpZTEItaGNnb3ZHejM3M0c3Ulk4azhHNTdtTGJXcm9vT0VqblNVd295YjkzeENLV2pFcElaZFVSTnQ2MjBkOHFZaFBSQXFFTGkwcTRHN1BHM2Q1Zjhwc01Xa2pHR0ItTl8?oc=5",
       "source": "Regards protestants",
       "publishedAt": "2026-11-29T15:30:56+00:00"
-    },
-    {
-      "title": "IA : si on parlait plutôt de \"communication artificielle\" ?",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTklna3A1a0JOUllwaXJ2akQ1bTU3QVB5Vmp3VjRyWV9RWG80VjJvODJ1ODJGSnBTSWlVbFdlTUhxSmJKTV94QUNfcl9WaU5IbEFFNm5rVlhXX2M1enVwOFpXaDRFTE85dC0tSXBsUC1DblFRRVZCRFZCajBIcUo3bkZFNm02M0dzVnpoSzZUeDFlUzVKdnBmWVEwb0NKa0dWaTg3TEMyTjBXYVJpU0M3djVYeUp5dlROVEQw?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2026-11-29T14:00:03+00:00"
     },
     {
       "title": "L’intelligence artificielle répond aux questions sur les livres audio chez Audible",
@@ -49,12 +55,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU1hLTFY4bmtuUEpBYTNHcXNoWE5LTm9RekRvUTZyM3lYSGkxSnhmMHVVWmVaWGtiOFlRdkREcFhYVDBNUXNiM052ZWdpc1UyWmpxaXFwN3ZjTmg1eU1LNjVRVFhjTEk0Nm1RSkdwTXVqMWljT1lqS2lZcXV2NUllaWFqR2xrRXZlNEdkMW1fNlZ1S3VfaU9wemJ6OXhWQ3ZvcTdfV3dCaEZRR1dBcmRHS1A2Z0RZbEgtYVJiQXhKTGFacER3OU5OZ2l6d3RLZERPdkFlakotWE1pSjdzc2xBa3F4bHowSEY2?oc=5",
       "source": "Echo des Tribunes",
       "publishedAt": "2026-11-29T10:40:00+00:00"
-    },
-    {
-      "title": "Apprendre sans IA, ce nouveau privilège. La chronique d’Eve Zuckerman",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUkNVYnJCeWpjQTRLZlFnY0J6bXNDOWtMZk10a1ByRHpZZ3l4M2EyRl9JcTdSeS03ZnJsV2JYM2ViUTJKWU9zWDRkajV3dG5kOUg4N3MtSzhYOFFCdW5yVXhrc1NEcmZxdEM3aVJHQkkyRE5tNGt1ay1GUE5pYXhQNlFabWktWmxWbndEQTVHUVBheG93cm4tWm1rMUF5SjJ2cWpIZXJhak5rdFJrdldyOERrYVppMW1FZ2ZmcGp6MXNpTVFFNHhfQ2NteHJQTWpZWGxjLVE2bWx3Rm9P?oc=5",
-      "source": "La Tribune",
-      "publishedAt": "2026-11-29T10:30:01+00:00"
     },
     {
       "title": "Qui seront les gagnants et les perdants de l'intelligence artificielle ?",
