@@ -1,90 +1,90 @@
 {
-  "updatedAt": "2026-12-02T09:15:50.520Z",
+  "updatedAt": "2026-12-03T11:43:25.997Z",
   "source": "Yahoo Finance",
   "quotes": {
     "SAF.PA": {
-      "price": 303.2,
-      "previousClose": 304,
+      "price": 314,
+      "previousClose": 308.20001220703125,
       "currency": "EUR",
-      "marketTime": 1796201960
+      "marketTime": 1796297273
     },
     "TSLA": {
-      "price": 424.46,
-      "previousClose": 413.7300109863281,
+      "price": 424.59,
+      "previousClose": 424.4599914550781,
       "currency": "USD",
-      "marketTime": 1796158800
+      "marketTime": 1796245200
     },
     "SPCX": {
-      "price": 137.5,
-      "previousClose": 137.9199981689453,
+      "price": 139.87,
+      "previousClose": 137.5,
       "currency": "USD",
-      "marketTime": 1796158801
+      "marketTime": 1796245200
     },
     "NVDA": {
-      "price": 156.67,
-      "previousClose": 152.5500030517578,
+      "price": 151.72,
+      "previousClose": 156.6699981689453,
       "currency": "USD",
-      "marketTime": 1796158800
+      "marketTime": 1796245200
     },
     "PLTR": {
-      "price": 180.55,
-      "previousClose": 168.38999938964844,
+      "price": 183.84,
+      "previousClose": 180.5500030517578,
       "currency": "USD",
-      "marketTime": 1796158800
+      "marketTime": 1796245200
     },
     "NFLX": {
-      "price": 61.02,
-      "previousClose": 61.58000183105469,
+      "price": 60.2,
+      "previousClose": 61.02000045776367,
       "currency": "USD",
-      "marketTime": 1796158801
+      "marketTime": 1796245200
     },
     "IWDA.AS": {
-      "price": 129.88,
-      "previousClose": 128.64999389648438,
+      "price": 130.08,
+      "previousClose": 130.52000427246094,
       "currency": "EUR",
-      "marketTime": 1796201890
+      "marketTime": 1796297274
     },
     "BTC-USD": {
-      "price": 59917.25,
-      "previousClose": 59621.58203125,
+      "price": 52762.01,
+      "previousClose": 58867.9921875,
       "currency": "USD",
-      "marketTime": 1796202858
+      "marketTime": 1796298200
     },
     "ETH-USD": {
-      "price": 1676.08,
-      "previousClose": 1661.653076171875,
+      "price": 1524.02,
+      "previousClose": 1645.016357421875,
       "currency": "USD",
-      "marketTime": 1796202857
+      "marketTime": 1796298200
     },
     "SOL-USD": {
-      "price": 72.75,
-      "previousClose": 72.41195678710938,
+      "price": 64.38,
+      "previousClose": 70.442626953125,
       "currency": "USD",
-      "marketTime": 1796202851
+      "marketTime": 1796298202
     },
     "XRP-USD": {
-      "price": 0.9452,
-      "previousClose": 0.9464520215988159,
+      "price": 0.8709,
+      "previousClose": 0.9261080026626587,
       "currency": "USD",
-      "marketTime": 1796202860
+      "marketTime": 1796298200
     },
     "BNB-USD": {
-      "price": 566.26,
-      "previousClose": 565.0861206054688,
+      "price": 512.55,
+      "previousClose": 558.274658203125,
       "currency": "USD",
-      "marketTime": 1796202851
+      "marketTime": 1796298193
     },
     "DOGE-USD": {
-      "price": 0.05956,
-      "previousClose": 0.058706000447273254,
+      "price": 0.05399,
+      "previousClose": 0.057693999260663986,
       "currency": "USD",
-      "marketTime": 1796202858
+      "marketTime": 1796298197
     },
     "GC=F": {
-      "price": 3652.6,
-      "previousClose": 3627.699951171875,
+      "price": 3758,
+      "previousClose": 3679.5,
       "currency": "USD",
-      "marketTime": 1796202259
+      "marketTime": 1796297596
     }
   }
 }
