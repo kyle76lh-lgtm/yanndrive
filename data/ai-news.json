@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-04T16:14:08.528565+00:00",
+  "updatedAt": "2026-12-04T23:17:44.781090+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Compiègne : la French Tech Picardie organise une soirée consacrée à l’intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHVaNjVUaUVSeGpfbGljbUthNFVBZjRVakwwdWt2QmdSMXBrU2JyTGhRdVE3Y284NVAtQjZzMGx4WXJIdGxkb252UXdNYVEwSWp2b1AwYWhzbk84NEVZeVlTRkRaZUlrbmh6Qk5UVVl2NENlckRER0xra1ludjRKWlhJZW1zTWFlcS0wbnNGQjc4a3hXVEw1MnA2Q3JVdjJmS0FTckl3ZUxibEhPdjVaNWFXWllYM0lUSzNnTnZnMVg2SmhqVEVXOE1XS04?oc=5",
+      "source": "La Gazette France",
+      "publishedAt": "2026-12-04T21:36:23+00:00"
+    },
+    {
+      "title": "Supprimer 150 000 postes de fonctionnaires grâce à l'intelligence artificielle : la promesse de Bruno Retailleau",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOHpkMmoyQlBkc0RsXzdXUHVqZmhBOUgxOEg3SUxvM0h5eUFlZy1CSjl5TmM1NVZlV3JNVWdTSGhRNERnLTNYaGROWjZrVkJCUVczOVpQWERKZ1J4TEpJeFk5cUJVWGdqbXU0bUh6WGdwV0lVVjRPZ0prUkhRaWs4TXZyaHRlellmRU9yanFacGdqVWk0TXpVLUpiWi1YbDBxakFSMlhQVlFveXJHaklXVU95MGxJbkg4b1NHNG5laDRSUjIzclNUUGpPV1NIbG1mQTgzY0h1MlFXbUZZYURDMGdxS0tKblFUTTFobU03Z3B4UQ?oc=5",
+      "source": "Capital.fr",
+      "publishedAt": "2026-12-04T21:36:16+00:00"
+    },
+    {
+      "title": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVpLSG9ncFI2bms3ME5wcjRGR2JqUzJ5eWl2UVMwanE5OTVxdEJ2RWRhTjZ3MmdGb21Nb2ZLRTJmekhoRld3dU1oLWR2azRrWVdKaDl4eFpSempnRWlzcndfQU5lNjNzRVBERXlmSlBEUW1ZWFFsNDlLSUstSmlpUWVlVFRFU0VoaFZRRFZfdHVWZFlQVlhTNFJ5NVlEMnhwcnlsN2pyaFRFekhsVDhlTUJR?oc=5",
+      "source": "LCP-Assemblée nationale",
+      "publishedAt": "2026-12-04T20:13:58+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : les Français entre craintes et espoirs, le sujet s'invite dans le débat pour la présidentielle 2027",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZUkzbndCYVFBbm1jZ21sSjdBcVRxT2VKVUY4eTRTN1RLRGFsQ1ZYbVZIOEJxYzlKbTZXM1dJbE42QWV2UFpKMjdtNXZyd05zVXBzR0ZTN0x4VTRWOGJJQUlNVWhBT3ptQ1pZQWZsX21IWFpZZjdINWYxcEJEMVJrbUtpMkYwbW1kV1g5ODF1NHpoNDhuV3lIQ3ZEb284UDZDRlBDMU9LUC1IUHRrdnlBakQtVWF5WUZpNmhacTBsdkU5WHNZaFRHMzJGaTkzT3owRkZwVzF2S0w0NXZIU1FXRkV5S3QxM3hCSkFoMFVNcXVVNllKMTN5Q05GN2VYMzZ3Z29iNEhrYi14N0N5YWxfc01rZUtXN0labG15VlBXLTFpaVNJ?oc=5",
+      "source": "franceinfo",
+      "publishedAt": "2026-12-04T19:59:04+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : ce que les candidats à la présidentielle proposent",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXVxb1g3S2hlTi1iTF9fR0F6NS02Y0g5Z3NIN0tIZVpQeFMxVUtsMWx1dEFYYjNHcWRXLTBQYkdBdnBlLW9ZNzBCaTJWa0J0V0FlSTJxOEdhV1BlRHpqVVVET0hwQ04wVkltWVJpZnU0T0RkMVdCZFgtekpPTG9qN21OejFEVzRtek1qcE1sSTN4bVNCeWMwREpPelNNQVBwVEpjNFc0Q0NqSXJvZ1E?oc=5",
+      "source": "l'Opinion",
+      "publishedAt": "2026-12-04T17:27:06+00:00"
+    },
+    {
+      "title": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’intelligence artificielle entre cinq des candidats",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOVAzZUtCa2ZTNktlVERYTzdDaVNacjdKNEdsODFlRVhMQWpMN1JJTjhXMmd1VUpEV1prMlJNUll0MnFGSElKQVBHbHJJWEh5RHFvUVloZEx2djVMVnJ1Q1gyVkxwZ1ZibExZUFQ0NVAyQ0MyQXR2NUtxbzFPOEZUQUNvSzFTVHNqWGUwTlo2WHZWb2ZCZEdoT0JaYXg4VlhkSXpCeGJnNEVGSy1UbVVnX29QY0IyRDBSajJzS3ZSYnpxRFVoanYwMFE3LXVpYktkYlRjMEVvNUh0UGhnc3lELUlLVW1Pa0tEelE?oc=5",
+      "source": "Sud Ouest",
+      "publishedAt": "2026-12-04T17:26:12+00:00"
+    },
+    {
+      "title": "\"L'intelligence artificielle, c'est la clé\" pour améliorer le service, affirme le cofondateur du néo-assureur Alan",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQUjVDUE5WNnpYR1otZ0RYS3BsQUV4ZHhoNk9aYWtoZy1naWZ4TFcyaFVIRkhtVDdYZDEtYlUzX3NnUXV1RDl5TEgya2thRXloRVZWS2czT0xUWE1WNnhZRlk3TDFMcXVmTHdJT3JaaWdUZkNRN0ljS1pJdUZRZ0VKekFhRC1ac1BxVXFzckZWWnJzMmdVRVZDdFJCeWdiSjMtampPbVIyalB5QXlYNW9fSDNMdWRTRTJFdjhVTTg2VldWeWdKTEVVOWNTYTkyejRBaWVXZGxrSGZJZVJnNnNsSDhqNnh6N3hxVkZ3MFAyWVQ4WW9RSzVBYTJjeWdoMTRualdMSHZLbDNHZw?oc=5",
+      "source": "franceinfo",
+      "publishedAt": "2026-12-04T17:23:55+00:00"
+    },
+    {
+      "title": "Cuivre et intelligence artificielle : une corrélation exagérée en 2026",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRll1VFg5MjdfdmVDMmVjN0NMUHI3SzJxZkVHMG1yQXhPVnpqNU9lcllYWTlyM2puVE1yb1gxY3dHTGN6NUt3Tm1tcVVHTVlOcFJYcmwyZVFZN2pGODZXVjNoNXRVcUJxcWlaV29pd3hGTUNwaUx3Qm5UaFBwS0tfVjM0UjNlRGFlT3pGZHNFd24wUk9zUWNNXy1xLWRUTlp0alc2TGhMbjIzWU9ZVmlROFgtY1FMc1JCcGcya3lGRG1nRUNqbVhIdV9n?oc=5",
+      "source": "L'Agefi",
+      "publishedAt": "2026-12-04T17:08:31+00:00"
+    },
+    {
+      "title": "Les Mems et l’intelligence artificielle dominent les Electrons d’or 2026",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNemRqM0owbzNJRFh3ZWpObFJrMG5tTXVFNHRTY2ZKOG14TjZoSVZIWVQxWC1iRmdDMzdGNU9zQVAtUlpjclRodW1Fa1YzYm1GaUpIekhDYlNKb05PSDBjUFRQMnYta3pBTmU5UE03aHJQUXl3UDQ2VEkwaDVFTXR5eFB4RDV5RVBmX2xyTS0zbDNfV0NtZGdKN0lKOGNWNDBQckVCRmxZTnFrSVlX?oc=5",
+      "source": "Electroniques",
+      "publishedAt": "2026-12-04T16:37:12+00:00"
+    },
+    {
+      "title": "Résister au tout intelligence artificielle, pour des villes - vraiment - frugales",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUk9wMWJsRkQ1czczbVJSQWpURFRmQ0tGV3BXekNacnlieXJmZERUS182cWJFRTNOS2x0dTIzSU1DZkI3dFVubGRwd2MyVlF0RTFtM1RwZFE3RUEtYTNGZ0N4OVlfUXphWGgxNGVTU3ZiYXUwTERpbFRKMlNEclh4c2ZYRjlHdEk3VmlZU1l1ckpFa2tvUzJzcXVHY3BRV0lXMXVhV0VIamRLUk53WURNbGNhTmhxSVdTMzdmN2ZCLUlMeGhqdlhZVzJ1WTVkUkw4TkdOdVNOZmljZ0liaktkYVoxUjVha3lXSmtkek85ZVd6S1UtSEE?oc=5",
+      "source": "Le Courrier des maires",
+      "publishedAt": "2026-12-04T16:20:00+00:00"
+    },
     {
       "title": "WordPress mise sur l’intelligence artificielle pour transformer la création de sites web",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJla1pnT28tUllDdVI4ckhhN25mVmxoVng2bkpxWF9Jd21EbWNoOVE2MkFJYXRVejVyUXNnbGxaX19yVnptaEp0WHdqM2N4TzYzY2NwZk8yZTQ4MHBITTFSWVBEejh1Z3kzTDRNc1ViLTVMTkNiMUtqZXh5RUtoMVVzSDNlckVTbW5oRDAtLU16Wldvb3NQVXBoUVdGSGsydTdTOFdGSEk5TjQxT3NBLVZoMm8zMjE0SDU3cVo2eVBTUQ?oc=5",
@@ -13,66 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRVhIdHc3d0hEV3JXUDFVTnhVQ2lKT3VkYy1XejRORjMwX0U3SHZaUUk0ZmRhWDRqcFBpWURDemFORmFUdFk1MkJXWU9qVExGcFI4UXJZZlRqYmFOM2tRZkZ2QmVQeVNsT0dyVGM5a3JXaDdld1RzTDRsVktaNGtWTDdRV3FWaU01SWxwM19IM2pkSmRhMFNqb052NVZKY3NIQjI0cmxtWE5tcjlBN3VrQ2VTYlVJdFBaQnh0RDJLNDd1U1Z2c05GbUtBbFFXaGlSUnFsT0ZJaw?oc=5",
       "source": "Le Moniteur des pharmacies",
       "publishedAt": "2026-12-04T15:17:48+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle pourra-t-elle bientôt déchiffrer et voler vos données ? Pourquoi les autorités appellent à renforcer leur protection",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdEJ3UmdpNk9kVExLNXNINWlOMnItQlRnNUszT1pvZUxRSFFwSW9pZlhXV3luQW53QmlMM1N0Y2U3UnFJRnlhMzJDa1JXNE1QYTRqeFA4ZzZoblZvQXRkaWhBZ2xhTktYZUg0MnUzRmFUaGhZeDg1TjZ5TFVaWlIyV0RlU0pxWDhBdFpJeG9MaUhiMW1BZllvNkJaVGlEMXpxbWxyVVoxQ08xLWZHOEFWVkttMVgwUU1PT1lnQXZLbG83cG1jSEplbDQ4U2g2NV9XX0tkV3RSVzFZZ0JmY0s1VWJLNTZJNElyYTNZUUZqTTVYQ1dCZWRRQWNGLTRHN1JlNHUzREZVTFRRdXJJQUpXMkN3R1lUTWp4aHc?oc=5",
-      "source": "Midi Libre",
-      "publishedAt": "2026-12-04T15:16:00+00:00"
-    },
-    {
-      "title": "Polytechnique et Bank of America lancent une chaire 'Intelligence artificielle et données augmentées'",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLVFEMXJMVlBBd01PQlNIS3YxZ2lWdTRUWkpld3R6bmptNVNscEdCdlMwR05KakVHYVlGUHFQTEVmd1hWUzByZEZxU01FYWdiSWxwOGVQVy1OdDFjX18tblFLT1lQR0s4bzMwd1J5Y2dFdzc2aDJ5a1d2QzdUTHZOWkVFbG1XRmZpZ0V5TjhTcjJHazB4U3RMVTBwUjZGbmMyeG9WRVc3UDN0SEx1b1FZYVJ5RVAyNDBhSXZvX212c2lLV1Juemo3WERTTjZXWkxiR2RFTGpPMk5GQ3ktSFlZR1BMMEJMVHZmX096X3YzVXlVZw?oc=5",
-      "source": "Boursier.com",
-      "publishedAt": "2026-12-04T14:24:00+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : près d'un responsable de la tech sur deux considère déjà l'IA comme un collègue",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeXF1ODZka2QyN0xGUl9Uc3B4VzNCZHBfbTgwV01pWExSUEk2TGNUNy1nYXhrRzJ1SUJpUEpMbDhLWFY5OHlsVlNCMzhZeldNNEUwSW41SjUtclZsZ2Rud3VQNWotQWRqNGI3SVdncXBwV214ZFR1U2VsXzZFejFhS1JhcXNtZjN4eks3SkpfNDdmTjhJNElQazlDWG8zbHlpRVZRWWRRYm42S3hpbGxKelVmbk5oVFNUOE5uc0N2WXhIdlF3aXBGQklGNjRtcE5mZnVoYmxHVVprcXczbWpwRFNsZjA5NkZONFI4bk9LZ3dUbFJBRk1sSXh3?oc=5",
-      "source": "Capcampus",
-      "publishedAt": "2026-12-04T13:49:58+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle, nouvelle fabrique des émotions",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHNkN4YklNY3ZZeDRZblpGeW1QT253cS1Wd2M4X29vVjl6QzFvWlp2dmJOMkRCOE5Kdlk2ZlZDMzdSTU5Ma2FWem5hTWZqbWhsc3Q5RWhGWlNqdnFVVkNYR3RhQmdQOXBTa2lJVVJYZ3hhbl80N2txSVl4VklRQQ?oc=5",
-      "source": "Usbek & Rica",
-      "publishedAt": "2026-12-04T13:20:04+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : Angoulême veut protéger les métiers de la création et encadrer les usages",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa1ctMzlRYnFyQWl4eEN6QzE2UFdVVFpZbHBWZUUtcVgtMy1abWpfU1ZYNTJsUlg0T3RDejJMQktHb1k2eldHenBzc0dLWk5LSGJ4T0VIMkdkRFhBUTZYZHFVLU1LeWtjQjN4OWFWSGJKN0R2aERENUkteE1PTW9QTHRhbnZ5eURXbDJQckEtSldFR2RXUGVOaEQzbFJkbDFISjRjaXJyOVRQVkFWRmZiWG93RHRMQTBnYjFzWnUxWGlIZlFUY3lfR19PZWwyd0FQZDRhblhOaDVHQ1pYWmRpeWlnaE9CMlU1cHJNTDlYODFNV09SdV9v?oc=5",
-      "source": "Actu.fr",
-      "publishedAt": "2026-12-04T12:53:08+00:00"
-    },
-    {
-      "title": "Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOFlQZ0NmZFFKcXZuUmhIQTE0bUhOQ0tZNDNUWnF1NE15bkdjQjJZSTRwLTFjbzl6MjJFUEk5TGZ2X3BxcldNX2xBQUJuREdVaWVoVVJnYVpWQ2g0SHMyWkoxaFp2dGRXbHNadkc0aTFQNDM0M3p1aFdhclVJZ2phV015em10QU1OQ09vRkJDRGJxLVNJekVQZlc2U3M5UC1BWVEzSjlHUS1PckpaanNQZTRScHRiLTlrS25WY1FDQ3BVYmUzaU94Q1pUU2lEYXU3Y290TjFVWXRJUXl0bERLeQ?oc=5",
-      "source": "Le Monde.fr",
-      "publishedAt": "2026-12-04T11:41:13+00:00"
-    },
-    {
-      "title": "Sur AdoptAI, l’intelligence artificielle cherche son impact",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenp4QlJqbExCNEJSalB4Umh6UUFxdjJESHlDS3NvQlFSc2xIUmpsaE9JMHhhZXdlSVVBc2FaRjdvN0x3V28zdEpHaHYxTE1xYlgyQ1lOUlQyQlJHM1FYVHdlckRnMHBQU0gtNkczRldNMkpNNUNIT1RnS08yaHBJR1MwUERkR0xCdlpFMDdwTHVHY21OWGJhX213UTZSUjkzRTdHM3B6ZjlqNWo1ZWpjUlo1akc1U1hfNnBYN3dxajU?oc=5",
-      "source": "Stratégies",
-      "publishedAt": "2026-12-04T10:20:30+00:00"
-    },
-    {
-      "title": "Fonctionnaires en moins, semaine de travail allégée, règles européennes assouplies… Comment les candidats à l’Élysée veulent tirer profit de l’intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTmpIWm9OZmtiV3I3R1VWMnZILTU1aWRlWkxiVVJPYlVrTUh0YzBnMVZoQW5PLTV2R0g1RndWcEFuaF9faVdEZnlydzBtTmk0N2pSTXN3XzV1OG5PakNXUnB5Y1h4QWtGRDhBSFpQVWdUWE9WMTVDU0s4MVI4cW10ZGNGZ2hwcTY0VktFdzBQV2ZrTzQzNnVteFZZLXBjcVp4N0VZV2ppWUxvREpIOVlyQUNhR0VhSkpNSTlyOGlBcER6NFZOMmhsVS1Yb1R1dEp1UEpwVHYyS3ZXM01nLUczWHNQcWxINmQ2Yng5U1RqYVkzLTI5NUZSNzZJUXZ2bWpGcjA3MmxkczdmMkZ4bFlUOWIwMVl2MG5EOHkyV0xwVW1VdEFhbEctWkNnc2dUd2sxY2d6V3hPcUJHVlVPMERaUWlrUl9wTkJydkxRMzhlc3E4VmpBTW5xNktFZw?oc=5",
-      "source": "BFM",
-      "publishedAt": "2026-12-04T10:18:29+00:00"
-    },
-    {
-      "title": "APPEL A TEMOIGNAGES. Vous avez déjà utilisé une intelligence artificielle comme ChatGPT ou Google IA pour répondre à vos questions sur la politique ? Racontez-nous",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQVXBCdWxpRzVabXBrcXEtUThGVWtlSnhINFh4dmFtT2xCZkdud19kaXFkUUJuVEJGU2dacVNWOGhiX0hJVEZqQlBOcVNVMDF6YUphZ0FWSFZTSmI0aUpDVk1zTngtaElsUkpIM0JBS09FNXVLNGpjNGZJRFJMLVJLRzk1YzB0MnllTUJhUmpvNVRDTDBnM3h4VktOOE1wbmRxQlV4djJiTE5fekJHZFBtME1lcWZTRURsV3hKWlMzZU1oblk5LWZqNmNjd28tVWR3ZXoxbGo2T1l2eUVCR0dzTlViYURRR0MyX2JBMF9acFAxS3ZDY3FlVHE5eWtTdGlvWXBKYkpMNWhtNWVVb0NzZVJJdmpwQWNtSUIzb2lJU0c0OFlTTHZTMm5nekxHaXFBZk81YnVDRjhfSi02UHpMUnFfWWhKaGlKR2FfdVhpWlBBbWxB?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2026-12-04T10:02:10+00:00"
-    },
-    {
-      "title": "Les modèles d'IA avancés pourraient craquer le cryptage de nos données bien plus tôt que prévu, alertent des agences américaines",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPV1pra2NBV0w3ZlJPcGdoXzJtbWtjM0RxZDFxeUVyV1FFYWZpNkdJeE5qWlRHZjRUVlpKajN0QjhGclBFcHRndlk4UGJPcEJHV3d5cFduWFpoS0hTdGdoMEs3R2xXdWxqVFRzeDhvcktieGRBODFQZDR3YUtYdGRnUG5ORTVpQWlBR0RHVklaMjVxYVFFam0tcEQ2d0pWODMzczZfVF9JMUZHTFB4Wl9QNW81Y0FsRXhVT3R3eXZmSFZvc2F1OExDRHRUMFZhcUNteUViNVAyUEplaXQ2WUZvWW05aXMtMW5YdTNuZ3kzX094aWFMRjlINWxCaHFtTjdqQnVaOXN4UWI0YXAwMUxWTEgwZXlRM0tQUU1qV3hWOEF0NXJ0dmt1d0kzbTRZa3NQZ2dSQ25R?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2026-12-04T08:52:11+00:00"
     }
   ]
 }
