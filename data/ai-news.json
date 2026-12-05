@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-04T23:17:44.781090+00:00",
+  "updatedAt": "2026-12-05T04:29:22.986331+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Doctrine IA n°2 : Utilisation de l'IA pour le développement logiciel au sein de l'État",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKNWJycTVkSmJ5dHBUM284QnlXb2tQS2tfOHliVmVhR0pyMGNEbGg4TXRPNzNmYVl3enRmR1p3NDNVcVFZLWQwMXBsSDB0QTBrMGJvV09vZjNjQ0d2WEVjN3Z1bnFteWQ1T3pMT3F4b2RPTW1tUUJtVU5QZDg?oc=5",
+      "source": "Numérique.gouv",
+      "publishedAt": "2026-12-05T01:44:40+00:00"
+    },
     {
       "title": "Compiègne : la French Tech Picardie organise une soirée consacrée à l’intelligence artificielle",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHVaNjVUaUVSeGpfbGljbUthNFVBZjRVakwwdWt2QmdSMXBrU2JyTGhRdVE3Y284NVAtQjZzMGx4WXJIdGxkb252UXdNYVEwSWp2b1AwYWhzbk84NEVZeVlTRkRaZUlrbmh6Qk5UVVl2NENlckRER0xra1ludjRKWlhJZW1zTWFlcS0wbnNGQjc4a3hXVEw1MnA2Q3JVdjJmS0FTckl3ZUxibEhPdjVaNWFXWllYM0lUSzNnTnZnMVg2SmhqVEVXOE1XS04?oc=5",
@@ -13,6 +19,12 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOHpkMmoyQlBkc0RsXzdXUHVqZmhBOUgxOEg3SUxvM0h5eUFlZy1CSjl5TmM1NVZlV3JNVWdTSGhRNERnLTNYaGROWjZrVkJCUVczOVpQWERKZ1J4TEpJeFk5cUJVWGdqbXU0bUh6WGdwV0lVVjRPZ0prUkhRaWs4TXZyaHRlellmRU9yanFacGdqVWk0TXpVLUpiWi1YbDBxakFSMlhQVlFveXJHaklXVU95MGxJbkg4b1NHNG5laDRSUjIzclNUUGpPV1NIbG1mQTgzY0h1MlFXbUZZYURDMGdxS0tKblFUTTFobU03Z3B4UQ?oc=5",
       "source": "Capital.fr",
       "publishedAt": "2026-12-04T21:36:16+00:00"
+    },
+    {
+      "title": "Journée d'études \"Intelligence artificielle et soutien des armées\"",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUtqUDE4alZEOGdCU3ZDMGNFdlAzdjVYLTJmaFpibjdnRmtyeTlvWUVVYXo5SXItSjdMMnpPWDkzMmlLRVdZNjJCZlZRWE85NlB5YXVaaFBBMFVxZVl5WUU1NGhYVllDc2FSRS1BLWVTTXJDb29hcm5MNXl0WWZVSDFvdm91QWhDaEVSSG9JaWk4cmluWHVBYkVKdFV3Ymx1Qi0xeVB5QnRoZw?oc=5",
+      "source": "Ministère des Armées",
+      "publishedAt": "2026-12-04T21:10:48+00:00"
     },
     {
       "title": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
@@ -51,12 +63,6 @@
       "publishedAt": "2026-12-04T17:08:31+00:00"
     },
     {
-      "title": "Les Mems et l’intelligence artificielle dominent les Electrons d’or 2026",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNemRqM0owbzNJRFh3ZWpObFJrMG5tTXVFNHRTY2ZKOG14TjZoSVZIWVQxWC1iRmdDMzdGNU9zQVAtUlpjclRodW1Fa1YzYm1GaUpIekhDYlNKb05PSDBjUFRQMnYta3pBTmU5UE03aHJQUXl3UDQ2VEkwaDVFTXR5eFB4RDV5RVBmX2xyTS0zbDNfV0NtZGdKN0lKOGNWNDBQckVCRmxZTnFrSVlX?oc=5",
-      "source": "Electroniques",
-      "publishedAt": "2026-12-04T16:37:12+00:00"
-    },
-    {
       "title": "Résister au tout intelligence artificielle, pour des villes - vraiment - frugales",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUk9wMWJsRkQ1czczbVJSQWpURFRmQ0tGV3BXekNacnlieXJmZERUS182cWJFRTNOS2x0dTIzSU1DZkI3dFVubGRwd2MyVlF0RTFtM1RwZFE3RUEtYTNGZ0N4OVlfUXphWGgxNGVTU3ZiYXUwTERpbFRKMlNEclh4c2ZYRjlHdEk3VmlZU1l1ckpFa2tvUzJzcXVHY3BRV0lXMXVhV0VIamRLUk53WURNbGNhTmhxSVdTMzdmN2ZCLUlMeGhqdlhZVzJ1WTVkUkw4TkdOdVNOZmljZ0liaktkYVoxUjVha3lXSmtkek85ZVd6S1UtSEE?oc=5",
       "source": "Le Courrier des maires",
@@ -67,12 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJla1pnT28tUllDdVI4ckhhN25mVmxoVng2bkpxWF9Jd21EbWNoOVE2MkFJYXRVejVyUXNnbGxaX19yVnptaEp0WHdqM2N4TzYzY2NwZk8yZTQ4MHBITTFSWVBEejh1Z3kzTDRNc1ViLTVMTkNiMUtqZXh5RUtoMVVzSDNlckVTbW5oRDAtLU16Wldvb3NQVXBoUVdGSGsydTdTOFdGSEk5TjQxT3NBLVZoMm8zMjE0SDU3cVo2eVBTUQ?oc=5",
       "source": "Siècle Digital",
       "publishedAt": "2026-12-04T15:29:17+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : jusqu’où peut-on lui confier les données de santé ?",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRVhIdHc3d0hEV3JXUDFVTnhVQ2lKT3VkYy1XejRORjMwX0U3SHZaUUk0ZmRhWDRqcFBpWURDemFORmFUdFk1MkJXWU9qVExGcFI4UXJZZlRqYmFOM2tRZkZ2QmVQeVNsT0dyVGM5a3JXaDdld1RzTDRsVktaNGtWTDdRV3FWaU01SWxwM19IM2pkSmRhMFNqb052NVZKY3NIQjI0cmxtWE5tcjlBN3VrQ2VTYlVJdFBaQnh0RDJLNDd1U1Z2c05GbUtBbFFXaGlSUnFsT0ZJaw?oc=5",
-      "source": "Le Moniteur des pharmacies",
-      "publishedAt": "2026-12-04T15:17:48+00:00"
     }
   ]
 }
