@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-05T21:30:45.559212+00:00",
+  "updatedAt": "2026-12-06T02:39:59.529606+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Intelligence artificielle : Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate »",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPbnhBV2p6Q04xejY5X1NpRkJ0WjFaSlFnejY3NXBwYW4xeWFScDhQM205R0I0Wm1tRnY0TC1zbTVqeG5DeldHOVRBUVNaRW9Hc2kyYjRSMkRYbzJiZzNRLU4zaTFFN3djWEpZZDJTYTdKd3ZzVFlVbk80cHh3MzlHY3BKVzNIdkdRclFydVVpaUJ1QXBwTEJKRUpuOTBhSkNwVEQtRGZtRGxQNWpkNDlCc3gxUVpTS2lfOTloMlMwdDZFZkk3MktuQW05cHRaMnFTMnZjOFlLN3M4c1dCMWlCSnI3RnR6TWc3a3B4VVhjTHhxdkROQkJJNUlkcHZDVHo4RG9nV3J6ZFJoVFY5ZGtiZnhuQ25YaE1KdmF2Y3VLOWdyNnhGVS1rb0JqeUZValRkTk1kR1pvNDJacXdaeGw4?oc=5",
+      "source": "Sud Ouest",
+      "publishedAt": "2026-12-05T20:14:03+00:00"
+    },
+    {
+      "title": "France : le ministère de la Justice accélère le déploiement de l'intelligence artificielle dans les juridictions",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc200bm9wZ2k5bjZSVjkwSEZtcHZmLWF2Z2pxYXU3Q1NzU1pZQ1I3ajZvTlV2dkVza2hBNDFSdV9zZlZhMWozT01iV09RYTlLTDFLc3poZjZSdmlWMU4xSFMtQ0hLQWV1R0hpT2ZCM1c3Q2dsb1VtLUdCelUzRExMSjdEREZtcU52ZGxqb2VsT1FmS1lIR3VHLXdGQkRZQzN4OWNKYnJ1LXNHTWpxTVF5RDBPbnRLNmpxekRveUx4ZS1BbDNoUzlaUnFZN0ZsWldhcW5PclB4RlNFQzAwQzNfZXRsaXNQVV9mSURXcEd1RTlmRnQyVldpaUdWcmRod2N4bFE?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-05T17:44:42+00:00"
+    },
     {
       "title": "Panique sur les cryptomonnaies : et si l’intelligence artificielle devenait assez puissante pour briser leur défense ?",
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOM3V0S21mV2dEME1MMkEyWXpBZjhLdkpsSjFlMDFwVWlveWNubW9iZ2hYZlRXbGJBLTVlaFhvaURCUnBCSUxkNkdvX1pOOFhDeHREcXRlT0xqX1RQYWw0OU9mcEdKUC1ROFQ2cEZfZjA2Y1l4Mjg4RTFiOEM3LW5BTDF3ak04SmZ1SEs3clduVVhPTm9SUFZ1djVtam92QjZXbGwwbGVqLS1KVGtsaGk2THAwMnRVcENqdjdqdEozU25HSzNjUlNfTE0tdEFMSnRENmN0eWhxVm56VlRPczFMNHg3VTZXazBTLWxCMjZlWkVXWWZlS3RscTNNTDU1eEE3MDc4ZjZwQk5UY3BManJjNjdNYVB6TkwzOXpfT1UzT19TcnFfUDlSVw?oc=5",
@@ -15,12 +27,6 @@
       "publishedAt": "2026-12-05T16:00:00+00:00"
     },
     {
-      "title": "Intelligence artificielle : le pari du Royaume-Uni pour convaincre Washington et Pékin de fixer des garde-fous",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRjFMZ194c0EtUXVBd3hCXzdIQzFJdlJJdFNPbG40NTk1cFl6bDVNZEwzVnJDZkpINXFLUXVVMngzT0EtSzY5T19EQ3lKZHIxeWVDWTlRRjVHdElVcDIxN1pId25UdENjZG9ZSXg2OW8xa1Z5ejRZNDFsTWctYTdDUG4yd1FrMXB0bUhrbkl4S3BsVWF4YWhWS0NSZHFLRXpNQTIyMEVzWm9oc2dJNmxyQU0yQk1kakpFeDFFVS1Ra1lJZ2I2THBtTkw4NUdiV3pzX0FCSW02U1FtV3FvMUtET0pNd0Q1NmF3RE5BX1FnYk8zOXJJUTBwbjJn?oc=5",
-      "source": "L'Express",
-      "publishedAt": "2026-12-05T14:17:01+00:00"
-    },
-    {
       "title": "Intelligence artificielle militaire : la révolution du programme HypAIRion",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTTJQNlNjVjNsOTViaUVOQjVGVGJJZGt1N3JmQ3hhcGpXcUgtOURwLW1GNEkwcFkzLWZEd2M0cXY4aDFMYTJvcXM5ZGF3V2MwT01WcThub0hkVWkyVzkxY3pUQkltd01KRWxGQ09jbDJqXzhlS2R3WEFoeXk4NHNEa1FTaHJOYlRINHZzaktwSE9YVURvdjhVUFltM2dIWUxkY0swVVFPVkRodER1ZGE2bEdHSWZSbVNBNGxscjlWZ2s5al8tQ3ZMb2tITnRyNWFVcW1LVkZnT2VhaWZR?oc=5",
       "source": "Valeurs actuelles",
@@ -31,6 +37,12 @@
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQblk3LWF6SnNwSFFsZS05emw4MXZmYVRPM1J2Y0dhV1QzR1BjXzZlUHZzXzNsTFpVZUN1SllqQ2FUdGZmeGh5WmQ4cHNrbWt0THpRNW16YkhoWnFKazk0RFVCakctVG9RZHhrR2l4RzB1X0xBa2hTZmJTZ1hPRTJmM2laX08yR1ZPN0JqcVdHNmVpNlBVcVBlR2RMd05rNFZRTTE3ZHpBZXhSTDFtUGw0eE5pYkFUVWZ3dERYMDRfRWx2UTd0WXA3QTNxTWlZaVFGbTdLX21obWFfdEVsOHlBTUtHcW1pTzBtVUtBTU1iZXBUYWdTSzh1a0R1bEY5RW9iY3M3OEQ3WTlWblFTOThDMktyWEVPS3IyZW9SWTNUMTJPeEtzajMxWllDbG5ZTWY1TUs3NFlpVGk3QnVoN1JaWHAwZw?oc=5",
       "source": "BFM",
       "publishedAt": "2026-12-05T12:38:42+00:00"
+    },
+    {
+      "title": "\"Nous voulons gagner cette course\" : Airbus au cœur de l'offensive européenne sur l'intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWXBmMWwyZFp6UVlNM20wODJ6c3NvQV9ZSVVULXl4ZjcweWZScHhXZDYwaV9mMVBqSUUxZ3BqM3NVMWF3c0RTSFdqUDZtckQwc29RU3NFZTE4MEVNc0ZhcDJjcjRzUG9XcnRaa2t6Sy0yYllJWF9QN3RwM1B4RUdGM0tvVDlTSG0wZXIzbkd6Y21WanV0UjUxUU5rM3c1U0lhY0VURjVGdEk4ZkpSUW9JWHVtM1F2VDRNeGd3cFNra0JBTy1Ya1ZMUDR2SGxibEU0ZnVIN0Y3dlJGMTRYRG80ajhaU1VLUkpNejZVc1VPUnVicWlGQTdRTFBvTktTeXlMWkNCY2hpd0JuenFWZG9KX1k1UUxpNlJY?oc=5",
+      "source": "France 3 Régions",
+      "publishedAt": "2026-12-05T11:00:02+00:00"
     },
     {
       "title": "ILTM Cannes 2026 Confronte l’Intelligence Artificielle à l’Expertise Humaine",
@@ -61,18 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWlNcFQ3UFZwMjhzcDR1RHFPNU9jTnVlbGR2Y3pQSW5OMEZkX2RjX3FUZUF3ODF4bThidDMyMXNoUENTZXAzMzVDc1hWUnZvenVERVQwaTlaRU43ajJHX3FxYnY4aDZqbnZyTEJnbmczUHBoaE40YUhlWXZYYlFWSjB2bTlqWHVSNU52OGJwbXR3N01kTGlhemdfcEdzWjBvcEg4S1U1T0ozSjU0WklPc1RB?oc=5",
       "source": "Le Devoir",
       "publishedAt": "2026-12-05T05:00:00+00:00"
-    },
-    {
-      "title": "Compiègne : la French Tech Picardie organise une soirée consacrée à l’intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHVaNjVUaUVSeGpfbGljbUthNFVBZjRVakwwdWt2QmdSMXBrU2JyTGhRdVE3Y284NVAtQjZzMGx4WXJIdGxkb252UXdNYVEwSWp2b1AwYWhzbk84NEVZeVlTRkRaZUlrbmh6Qk5UVVl2NENlckRER0xra1ludjRKWlhJZW1zTWFlcS0wbnNGQjc4a3hXVEw1MnA2Q3JVdjJmS0FTckl3ZUxibEhPdjVaNWFXWllYM0lUSzNnTnZnMVg2SmhqVEVXOE1XS04?oc=5",
-      "source": "La Gazette France",
-      "publishedAt": "2026-12-04T21:36:23+00:00"
-    },
-    {
-      "title": "Supprimer 150 000 postes de fonctionnaires grâce à l'intelligence artificielle : la promesse de Bruno Retailleau",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOHpkMmoyQlBkc0RsXzdXUHVqZmhBOUgxOEg3SUxvM0h5eUFlZy1CSjl5TmM1NVZlV3JNVWdTSGhRNERnLTNYaGROWjZrVkJCUVczOVpQWERKZ1J4TEpJeFk5cUJVWGdqbXU0bUh6WGdwV0lVVjRPZ0prUkhRaWs4TXZyaHRlellmRU9yanFacGdqVWk0TXpVLUpiWi1YbDBxakFSMlhQVlFveXJHaklXVU95MGxJbkg4b1NHNG5laDRSUjIzclNUUGpPV1NIbG1mQTgzY0h1MlFXbUZZYURDMGdxS0tKblFUTTFobU03Z3B4UQ?oc=5",
-      "source": "Capital.fr",
-      "publishedAt": "2026-12-04T21:36:16+00:00"
     }
   ]
 }
