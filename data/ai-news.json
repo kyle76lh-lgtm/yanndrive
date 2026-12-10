@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-09T18:50:01.591865+00:00",
+  "updatedAt": "2026-12-10T07:57:14.223215+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Comment les professionnels du logement social intègrent l’intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQmpDeFdidDhMTkIxNXh5c0JsQTAtYUpROHUwZ1N5b1lKVGkyV3BzRXoyQ29nMmlEcUxPaFJubDR2Nl9VbE16XzhWNnNTemtpV2ZiWXh5bXNFUU1mdzVkdHA1UFZUYU5rN3d5VFl5dDhPaVlLZDlPS2J4OVc2MmlIZjFjX1pncFZLN2E4M3Q4Y1JySnlac3BIelZjUWdScVFWMjVDQlNJS2RrTk4zZXV3eDdLaXBIN3NxMDRVNGduVDZMWTVTdDl5YjJVbU90bDM1R2hVc3hYa283cXg3ek5NdmdCSEloeTVzc0lzWDl1bEEtNzZPU3p1cGp6cDJuejU3?oc=5",
+      "source": "Le Moniteur",
+      "publishedAt": "2026-12-10T07:00:00+00:00"
+    },
+    {
+      "title": "Ce que l'intelligence artificielle fait à votre cerveau : un rapport nous alerte et propose 18 recommandations",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMVQ5c0x0UmJNcmxhZ1c4UVY0Qm1CNTVIeVpDSXVKOGZOVDVHY2lOVXZBS0NfS3k0VGd2Umd5dXphTmpXNmRUNUZ2VkpKVlROQVNOMENrM0V1cmJtdnpRYnJfcFl3aUI3WEstWDN0SVBYZHE3cXlGWFhINlBNQWpOZy1IcFlUR0dMbzlaYmNzRW8wcGJtanpsbzJvbVZCaVlXa21JY3pfc1lhdmJEaWwzY3FucjgzQkgxYzBEMUd1MmMwVVktTEI5aw?oc=5",
+      "source": "Ecrire pour et sur le Travail Social",
+      "publishedAt": "2026-12-10T06:00:02+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : le nouveau défi de l’expérience collaborateur",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQkdvcFY4cFZfN1JTTmcxUGY3NDAzTTRaREFlSTk2V1BOSmEzZENSMGZyOTVEdzJ0V2RySVN4OEw5Q0V4Q0hOdEVKSFhZUEgzdmdaak5TQnpZSjZQX0gxbHRjRy1VY0ZJa2p5ZHhQQVVfalByQTRhYi1HSzk4d2JpdDd6Q3Y?oc=5",
+      "source": "Ipsos",
+      "publishedAt": "2026-12-10T06:00:00+00:00"
+    },
+    {
+      "title": "Intelligence artificielle dans le sport local : un guide Espagnol pour accompagner les collectivités et les clubs vers un usage responsable",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2luRmlKZ0t6VEo3U21TNzlSTDVCYVdZcGhzQXVoMGhtTVdnWlYzR2NJbGo0YS1HcURZc3dVdHJVSnY2T1I3S29vU3hJU1dyczJhX3VONHNNWE5rSUQ1RklBYUZESW9sS3lxaHJnVUxobjNRQjgtRjQyb3NETWlIZHFheTgxaHBnUU1mWGl6RWhRTXZabDlxVklSa0dWa21rcmJpTF9kcDVlZFFhS3d0dg?oc=5",
+      "source": "Décideurs du Sport par Patrick Bayeux",
+      "publishedAt": "2026-12-10T04:40:00+00:00"
+    },
+    {
+      "title": "Sécurité d’internet et chiffrement: les géants de l’intelligence artificielle accusés d’un jeu dangereux",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV3ZGd0hlSzZNU05pWEhnZ19SRDY3U2tna3dWZndIUFpKNzVQcVlSNGx2dTVxV041RXllOGNzZlpCdXg3a3V2MjQzaURrREZ1UWpmdURKTVdLSFgzVVNVNWszNHM0ekZ5YkJWU19ZOTdtczVwQWJ6ZXc3dUozX0ZFZ19Mb3dqeGhlUVJ0Tl93MTdLVGMxd2lONURiSmtYUXpiRl9EeG9rM0wtWmdrbU94ZlBjNVdiLVJ4YnRzZHMtcFFVSkRwWFpldzFJREc3RFQtWGd5WVVZNmZTek9sQTd1cVJLYnNTYzhuazBsdEZvRQ?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-10T04:30:00+00:00"
+    },
+    {
+      "title": "Face à l'intelligence artificielle, la CFE-CGC veut imposer le dialogue social",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUJLTVZ6VnpZblJ1MUFTclpUbUs2QzN0YUF2VlpxVGtkRkk0SHdPTFJtaEVhT3VVVEJ3ZkJxcXN2Z3Atc3EyeVFMNkRnTjNtbjFsTnJwMWtld2tta29wRzFHYzJIQTBBRUtOYW1vZWNvVG0wWDcxMjRDcTRRYnhZSUN3TE5zUEtNQUJCNmR6empSUGlxVVdFdEZFYkcwQzBxNzBHTWV4M0hYb1o4X2gwV0hmbVc4dGxUV1JHT0QyaHFFeXF4YlE?oc=5",
+      "source": "Traces Ecrites News",
+      "publishedAt": "2026-12-10T00:01:00+00:00"
+    },
+    {
+      "title": "\"La société ne parvient pas à suivre le rythme\": face aux risques de l’intelligence artificielle, scientifiques et géants de la tech réclament des garde-fous avant qu’il ne soit trop tard",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQSTNvN0tLN2I3dkg1dnFWc1otVHJKb21NaGVSNGsyUzNtajNyQkdON2VyaHcwNzhyNnNVSGZJcUNMS1M1WVNaUEF2VVk5bDhCWGVZdDZtci0yc0RzZEh0UFFuVXd0QkFWbU00eUV0SU1NNnlpcDJuYUxOdFJIMElmaHdoZ25URnNPZG1iVlFsTUJham1NNF9OSEl4ZFJ5U2ZwbEF5Z1pMRWZISWRHSlZzbGEwdDZnMWtCTVBySkhpRmpqSkFhN2w2RFU3RnFYbUdpTHpMYWJZc05qTXA2Nkpyb3hWYXhkZllpRm9yanhEUkVBc2JRLTdpRmhuQUN6d3V3SHlmWTltN2h1VmtFLUQtZGt0c0NJTmVwMDlKNzd5SEp4emRSbUpLb2psaGt5YjdhWWw2YXdBVEdTR0VoOE1oQy1GLU9iUmp6TDRVdFN6Umd3UVAyeFFqZGQ2ZkxTVDdVSEFN?oc=5",
+      "source": "BFM",
+      "publishedAt": "2026-12-09T19:10:36+00:00"
+    },
+    {
+      "title": "\"J'en ai même pleuré\" : pourquoi les progrès de l'intelligence artificielle plongent les mathématiciens dans \"une crise existentielle\"",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQaFV0X2JwRklxT2R4X2U4RnFnRkRiOWFZNGFPeFV5bkFZeEVTbDFLb3BXSi1rRUo0Qk92S2RrWFo1dWN2QmxKd2RmcmhYZXZoS18tVkp2b0FvQmlJYmVuVXpKUG90TGV3aDBqRGVaYzhETHk2RTE4d1JXWTJNWFZLcFFSYmN6MHhqblY5Y1NmR2VLazJ4Vm9HUWQ1VTEtSk04UlFzYXhTMGpjMVhUYnJYOWVCcHAyMzR3dFZOZ1ZINDFNU3BhNWVYaFdhcTlaR3c3TXlNZmd0YnliYk55Zm9TbUNrU3lLbnAzQkxvMTI0bkxwYUVuaWJXMGJpS1FhTkgtd3BXb0l0WHFZTTlGalBXQzFDOG96NnpXXzdwWTJlNE5UMWtJc00xRDZ3?oc=5",
+      "source": "franceinfo",
+      "publishedAt": "2026-12-09T19:07:16+00:00"
+    },
     {
       "title": "Quelle place pour l’intelligence artificielle dans l’agriculture ? À Elliant, ils explorent de nouvelles pistes pour leurs exploitations",
       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSk84NXZoMUZHbjJRNGRMdkVra1pYQ2VMRXM1WXdEeXNDRTlOZUJRV2ptVEVzSHFvTUdkOFI1VEgybW9hdEhYcWNfWGtpNVFXbF9pWG1EOTlkb3R5bnhKMGp0THNTZ2V2eUlrVUNHZXZURGtibWphN2h6ZXZ2WUtYYml0Z3JjOG43VlFIOGVxUWVFVDlBSHNoTkhQbkE0Q2xKekdYTmI1NVVxOVR3MmwxLWJQbXRiWno1N3ZjelBBOW5yeVlNNzRHNndLYTAzS1A3a282RXdfYzBPYnJ1UE0zeUQ3eF9fNWxvYmY0R2lqWmswMkhXc1pIN2pPV1FlUm1LOHZtX2NDSlVVd3FBZERQekg5ekxaNWxZYUR0RWZkbWQ3c0RiQ0trRGRabTVDZGJlMTRFRGhDVlRkVDBxRHEyeVRyMjNxX0VMUFdrdjNFZWJEZw?oc=5",
@@ -25,54 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdl8ybC11Q3pwaGhqcjZYSjE4ZlJJaVZENW1lT1dXdUJKY191WXpHNkJVc0lyVEIxYWVqUUk1V1RMc3dEQzNZTmwxbGphbEh1Nm5DQnZSc0lKcXNHWUtDeUtQT2xKbkhxcnkzMTRWVkF3WDFYUWU5dFJwcXczWkduX01DbWw5YUw2OHRHUmdrYUFRUGlYczFGcm5SaUZzMWZHQ3Z5NlFlZldESExD?oc=5",
       "source": "BFM",
       "publishedAt": "2026-12-09T16:03:14+00:00"
-    },
-    {
-      "title": "La patronne du MI6 alerte sur les risques de l'intelligence artificielle pour les démocraties",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNalBPS0t5bkdsUTBMbFprNHMtT2s2ODNCUDNfQXdPcmEydUlJTzdrVFRyWnlMQlRaY251WTJoeHc5a3hvcWJGcWlYMlRqV0lhWExTQ1BOQTEweC13MDFnblVfNWpCTTBqMkxHVHRjZTRFSWZiUUdTSFphcllOVmVLdno0UWVWYVFRWDEwOTU3WW9rb3V4SEV4Rm9fOW1XYlNUdDRWNVFRVnRSNUhuSmVrWklpMUhrWlloS0o4dTBwemFoaFpCQmlid3BKSzRMYmxpU2VvdlhpSFRBQ0UtbzI2VUNuWi1OWlk?oc=5",
-      "source": "Science et vie",
-      "publishedAt": "2026-12-09T14:40:32+00:00"
-    },
-    {
-      "title": "On va tous finir ruinés à cause de l'Intelligence Artificielle ???",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEhZbVd0dDlNUnBrME5uOFZYQkdUTFVJY1RvaE5VNnAtcldscVdHODJHZEVNek81Ni1STFNPb1AzejNnM1dOX0U4SnVNSHdjbTI3YmFuTU4xM00zS1Rsdm94NUJCUWNQYW4yckRLZkZ6dDM2SVJfSzVSZnRFSXgtSmFHMnowLVBXakhRN0Q2UDBBR1EyOVhfX0VnamVad2Z2R08tbHdKNzRMN3daeG1EYnhzaWQzZm5R?oc=5",
-      "source": "ici.fr",
-      "publishedAt": "2026-12-09T12:42:00+00:00"
-    },
-    {
-      "title": "Miss France 2027 : voici la candidate que l’intelligence artificielle voit déjà couronnée",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3dTaEM5UmhVazU1LXNKMkRPaHpUd3hybkQ5MkJ5Y3BPVThlQkxKVEFRSm5JWGRGRGFDM3J3SlZxWTdFSVlpTkJ4MVowOHQwY1YzdlRjWVBBNVczOTk3am0tREw5ZkNCaDk2RGpEb0J2WElnZHhIUExucXpnS0VPQVR1aVlrUUNDa2NYRm9vdzd0X3g0R2YtSnpWaW1PY1NhejNNcXg1cW5DRmduRTBsWEJPQjJ5SHpOYVJsZ3M5NkJlQU0?oc=5",
-      "source": "Europe 1",
-      "publishedAt": "2026-12-09T12:25:00+00:00"
-    },
-    {
-      "title": "L'ONU alerte sur l'intelligence artificielle qui constitue une \"pression supplémentaire\" sur les ressources en eau",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMnBaMFRnZXJ3ZS1MNGpPMGZPaVAtLW5IZjBmUFlGdVFBODkxMGREekJsMVJMcW5IU0l0OC1DRy1HRkZiVEtValJCUHJERXlIRFZSMzBsSGNqb0ZRQUg5TWd6WktkaUcwQnpfR2RfXzBBUVdvWUdTWEwzOXRnTmtGN2FEYklkTGkxblhWV1BGLTlnYU1SV29TcU1DMUhDVnVBVlgxQVpfd0RtQ1pPLUg0ZWZkTW5JVHVnS2ROZDg2b1F6a090V2Q3OGlybzUxVFRiUHNvbmdYUTM5ZGhRb183aUlXbmlIaUdiaHdxYkxYcU0?oc=5",
-      "source": "Regards protestants",
-      "publishedAt": "2026-12-09T12:03:37+00:00"
-    },
-    {
-      "title": "HEC Paris soutenue par Accenture sur sa chaire Intelligence Artificielle pendant trois ans",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbk1PNzVDMXEwb01vTHUwWXE0WEE1Ymk4LTNtUDA0c1lwcXREcFR4eF9KQVp0a3RpRnA3bU1NelpoY29uM2RKbGRRakVlaWZFMzFZbXFHVUlJdnluQ3l6M2tGdXBvbVYwUzJ5T2xITzZsdWpob2xneFpNVGsyRkJLeEdETEE5VUtHc3FpLWFSNWRxQzhzLXQtaUpVUXJVcm14NXBfM0FIT25XZ19kSnZmcENZMjQ4VnZVMVFNdi10YXRieUxrbWc?oc=5",
-      "source": "Planète Grandes Écoles",
-      "publishedAt": "2026-12-09T11:45:11+00:00"
-    },
-    {
-      "title": "Votre pharmacien aura-t-il bientôt une intelligence artificielle à ses côtés ?",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0E5RlZjRksyNTNPMnhyMU1vTF9vZzlueXVsVTE4WWsySUVVVGlTY1RxWWRkQzFEZkw2ZXB0c001Smp1Qi1TZ3JZcDdBUDZ6dzF6QUwzWFAybWdtMy11Yy1NeWNBRURhWk9aZ0JvYy1SZVM5Y2pMQVB0d2paVUVwX0JaeGVXTDUzY0xPUlJvZWw4dnZSVmFDRUZBTjJnQU51MU4xNmhfNUFUakhTMklQWGNhdVlxRTZseTd5Njg3TTdPeVFjYjcw?oc=5",
-      "source": "Pourquoi Docteur",
-      "publishedAt": "2026-12-09T11:25:00+00:00"
-    },
-    {
-      "title": "Rencontre avec Tripo AI : quand l’intelligence artificielle accélère la modélisation 3D",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kZGtQTFV6SnZxdVh0a3piQWFIR0tSWjc1d0xSRERTQTk3dmtRLXc4Nlh3MjZuaVJybFppbVdTV1laS0YxSlZTdHRpSGw2cmQzbDh5NWdMX2ZCRTB0RUx3QTZJdVg?oc=5",
-      "source": "primante3d",
-      "publishedAt": "2026-12-09T11:06:44+00:00"
-    },
-    {
-      "title": "Les géants de la tech inquiets : les IA ont inventé une langue pour communiquer uniquement entre elles, le Neuralese",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMFZUaTBZTzl2a3RkcS1Vd05mZk9sOEhBQWZ1c3EtVHVTVnJ1a3NETGZPS2IyMzdCVUZKVnk3SFRqeko4bVlDQ0xQVFdUUFdDZmFiS3JyNVFySjRDei1nLWtTXzd6Yk1RVmdzWXZ5YkcxOFJ0ZnIzcmZBaUpqT3g5ZXExNXFGbHVSMVFaWDdvUlJMVDhlZEJJcTBjZmVYQnZoWFV5TUNCQXZMaTlMQmhZaEVnX3NHTnFZcHBDXzNwNk1vYXNIcDNUUGJ4YmFVLUhrSVBqb0dQNGNwRHF6MkxtSlBvY0NWTndPQkNJRWtwTTR4NHppMFBmZEZBa2Z6cTRkZU41blFzeEI1QjRQdS1z?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2026-12-09T11:05:27+00:00"
     }
   ]
 }
