@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:28:51.310Z",
+  "updated_at": "2026-12-12T08:22:08.870Z",
   "source": "HAROPA",
   "source_endpoint": "ponts",
   "stale": false,
@@ -42,7 +42,7 @@
     {
       "id": "quinette_aval",
       "name": "Pont Quinette aval",
-      "status": "open",
+      "status": "closed",
       "latitude": 49.482906700004484,
       "longitude": 0.11347889981895849
     }

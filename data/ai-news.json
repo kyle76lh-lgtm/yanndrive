@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-11T16:28:52.413275+00:00",
+  "updatedAt": "2026-12-12T08:22:09.686774+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Dubaï, l'émirat du Golfe gagné par la fièvre de l'IA agentique",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcVJqQTlna1owQ25OOVZkbF9IRzNobGFCM2xHTVp1Y1pXUTFGZFRWTFBtMldWbjk4NWswcFU1dTBIT2VXLXVRclNnRUlkY0wtbXRSaFNfMzZJYkhnWEdObW55dEFHbWtUYVFoZkhFSkQ2LXlnajFGWmdDR0FYMEdsQVppakVKLTQzdGpyaUdHMEFBSnFMVmZibXNVQ3FjLVdoSkpOcnVyeHdQalM1cHlCXzY5VFNjN0cxa3ZFQzBVSFh4SEczX0ZnSA?oc=5",
+      "source": "Les Echos",
+      "publishedAt": "2026-12-12T08:01:31+00:00"
+    },
+    {
+      "title": "Sécurité d’internet et chiffrement: les géants de l’intelligence artificielle accusés d’un jeu dangereux",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV3ZGd0hlSzZNU05pWEhnZ19SRDY3U2tna3dWZndIUFpKNzVQcVlSNGx2dTVxV041RXllOGNzZlpCdXg3a3V2MjQzaURrREZ1UWpmdURKTVdLSFgzVVNVNWszNHM0ekZ5YkJWU19ZOTdtczVwQWJ6ZXc3dUozX0ZFZ19Mb3dqeGhlUVJ0Tl93MTdLVGMxd2lONURiSmtYUXpiRl9EeG9rM0wtWmdrbU94ZlBjNVdiLVJ4YnRzZHMtcFFVSkRwWFpldzFJREc3RFQtWGd5WVVZNmZTek9sQTd1cVJLYnNTYzhuazBsdEZvRQ?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-12T06:03:00+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : c’est quoi un datacenter ?",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTFBIeEhRejJvS3YxSWs0SGZSTnJlbVNKTklmdUFGOHkyS3pzXzlBSFExVF8xSDN2S1MzckRLYk53ZG5TZlZ4QjRQX0ZjNEhFR2pWY0Vtb0gtUE5heUY2bHM4VGdUd1AyczZJLWZrSXBENWhIQU5oVGRNZGZ3d3Rhcm1NTThiM2V5UjRzenpndGE5RjVhekVSa0FXcXFqdW9iQ25yeEpVVFNxZWxYQ1VXdlozOVJWZjJ1cGFtV21FWXk2eEkyVkpmVWZJazE0dW85QXVCSU9JaFM1b0J0SExwM0tJUTg?oc=5",
+      "source": "Ouest-France",
+      "publishedAt": "2026-12-12T04:30:03+00:00"
+    },
+    {
+      "title": "L’IA dans la Présidentielle : l’intelligence artificielle va prendre beaucoup de place dans la campagne, faut-il s’en inquiéter ?",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdi1ySjVrZWJENWVSLU5CREJDeU1Ld0RQODFZMXNOanB2aFdGYTJGSl8wS0V5LTRIeEw0cG9PbXJQcVYtd0JJdDU0c1Ffa0NsSUZubDNaQkItbzZnaXBzeDY0WU1mSTVudlBKeHVNT2liMmFybzM5ODRSUUZXWUFGQ2NPQnROSkpkX196bEN6WU03Nkc3OWM4elpCQnJBVWJodzhjbjBmVFA3US1sVEFFZXhnMjFMNHRCMFZmRVhfSlNYaU4zSkE1RGo0cWtNSlkxM21aU3VrSlhMd0docmctamRacjRHY0pGVnVwWXhKN3BGcF92LXZkSzdfV1M?oc=5",
+      "source": "Midi Libre",
+      "publishedAt": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "title": "Intelligence artificielle embarquée : premier vol expérimental d’un Mirage 2000D",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVU5TOUczMFhtXzZIeE1ORDNtbl96cjlsdlN4R3lIOWR5ejlaZ3FYLUctV2ZWRDFIczhIOWVkUTFLb3RUQzRtM2FBTFpjb1BvSmtWQVota3NXS0w4N1FKbnc0eEVwbFVSNG82aFQydlNoRl96Ni1PaklnTl8tWDhOVUE2cHFNbFhZR3E4TWUwUlQ2OU9rN2FtWkZtMnl3V3U4UklmS1NFZ0N5bE16ZlliUDUtTXZmdmFZTTVhbw?oc=5",
+      "source": "Ministère des Armées",
+      "publishedAt": "2026-12-11T18:23:11+00:00"
+    },
+    {
+      "title": "Pour une intelligence artificielle au service des biens communs",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDVaNEhrU2dJR1dRc3BKQjRYV25HcE5uTG1yNk40cEgxdlZyZUt4cG54RmkyUGpEdmYzSVp0M1JSbkRMUW5WcmVOajM3LWwyU3Y5SFVkbVM2WHBfUk5uVzZFSmJkZlZnckQ0SmtHRVFrM2p4XzBEaGpHTHZZUmJ0RXFtMWppYzBqNVE5dVdmQzlTelpCU0ZCZFUtZmo2NkFXeklCVFNrN05sMjdw?oc=5",
+      "source": "Le Club de Mediapart",
+      "publishedAt": "2026-12-11T17:00:04+00:00"
+    },
+    {
+      "title": "L’intelligence artificielle est encore très peu utilisée dans le cadre du travail",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVpEWHhEN3ppRUdSY1gxM1R6VUkzWXFpcnhlc28zZnFmYlBfMDZYU2duZWFRQTE4U0dWb2U2ekI0V2Y2UkpjRXhBZzJHWURpaVNwenR0Z2V5UWpnd2RpTW83VUpEZDNKR0ptUWVQWV9uYVFWM21JZzRHcDY0amFHSWhjc2szM2lING9Ka0VBSldWcmhseEtLQlA3M092QnMwNlZ5U2pva1pYVjlmOWlVTHZVbkFYd3VOa0tNWHR6QlhOczd2?oc=5",
+      "source": "Le Figaro",
+      "publishedAt": "2026-12-11T16:40:38+00:00"
+    },
     {
       "title": "L'usage de l'intelligence artificielle dans le monde du travail reste encore limité et superficiel",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV0RWMTZWUWFvelBRZENBNHJQMmVVel93OWE1N2k4aDJRZjVYdVFTeUU4OUJES05aazdYUE5vTjhsUFVzR0xXeHdhQ2hqbldSd1dhN2R6WlRHRm5TajdZbnNxRlZJS29RTlBRUDlDVWd6bl9Qdm1WMnl0cEdNZXlkZzVLV1hFSGtKT0VzUjdUZEthM284TGJrUmxwS3ZUT1ZRYkJ6OWktZjNQZ01pbUJlZDRUajJOUWsxU2YtSFFMbXZrMHpsQ0wyWkVuTTYtdEl3blZvM1VJSnNabTcwNXFIbnlORmkzR21DOVIxTw?oc=5",
@@ -15,64 +57,22 @@
       "publishedAt": "2026-12-11T16:15:27+00:00"
     },
     {
-      "title": "Intelligence artificielle : les machines pourraient dépasser les meilleurs cerveaux humains dès 2028",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWxPY1hPWFctXzdGOXk1TjEzQWIza21UdU5GTHNRakt0d3FOTFhrOGlwU1lqMjFJVUE1RVlOQndhZl9HUzlfZFlfS0J4YU9oRFRoWHFvaWVuRlFHOWlPcXhkLXBSZi0xNUxjVjFWMUVUVmJGeHdWbHdNTXNmdFpqQ1F3eWpNQkE1U0JqRDhBUjZtVEVnUEE3bVpvZk91am95R2lEUUZBZFBWdkI4OG9CNnY3Q3NEUlBad1ZQa2VHdGpzbjFLZzg0?oc=5",
-      "source": "TIME France",
-      "publishedAt": "2026-12-11T14:28:17+00:00"
+      "title": "Anthropic estime que l'IA pourrait surpasser les meilleurs experts humains dans la plupart des disciplines dès 2028",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM3dFR3NwRklhbEQ5VzZMWHR6dmlJdDBhS3V3cWpESHd1X1ljWVJNS1lYVnhtelBMSEFISXpIOVJMUEYyQ0hSU25LbHRFdUtULUMxSjQ3UEZneHBNMTZqRS1aYnQyZno1MWtnd0ljdU5JajlZdzN6b3JBTTJZRUZ0bVFHY1BBSXVJVGZxV2RPbndMeVMwNHNZcVdKXzllXzVZWlZSVlh4TVFlOEZQUHlRQ0c3YUJwNGt4YWhERmF2MkRUb29Pck9NM29JOEhQNEdqUEZwV1ZrbUlvZTNjSURSZnJKZm8zdw?oc=5",
+      "source": "Siècle Digital",
+      "publishedAt": "2026-12-11T16:14:37+00:00"
     },
     {
-      "title": "Détecter les émotions grâce à l'intelligence artificielle ? C'est l'objectif de ce nouveau laboratoire toulousain",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTnQ4RUhWR3FFWTJDN2p1NXhRSVZ4UUJ6NU9ZZ2w5ZzBzX0k0c1hwbEZnZmVHSERIc0JsdHJhdHR3bkRfS0wtc3JONXB0bU4tREtORVo4MXZiNTloQ0Q2aXl5RDhYZjVhU2xCZHBVQ05UNWU1OC02SDhnbENVV0p2WnM3dE5MSHVlX0hnUUh0bGhQeU5tNjBXcVlIVDRQZWVDU3NkNXBfbkozeUhMbGJNVHpHZXRBUlJjUUhaNHNBQlhUYXQtelF4VGJuZmFrTjQ5N1diS3p30gHWAUFVX3lxTE9OdDhFSFZHcUVZMkM3anU1eFFJVnhRQno1T1lnbDlnMHNfSTRzWHBsRmdmZUdIREhzQmx0cmF0dHduRF9LTC1zck41cHRtTi1ES05FWjgxdmI1OWhDRDZpeXlEOFhmNWFTbEJkcFVDTlQ1ZTU4LTZIOGdsQ1VXSnZaczd0TkxIdWVfSGdRSHRsaFB5Tm02MFdxWUhUNFBlZUNTc2Q1cF9uSjN5SExsYk1UekdldEFSUmNRSFo0c0FCWFRhdC16UXhUYm5mYWtONDk3V2JLenc?oc=5",
-      "source": "L'Opinion Indépendante",
-      "publishedAt": "2026-12-11T14:11:03+00:00"
+      "title": "Intelligence artificielle au travail : l’Union européenne veut interdire les licenciements par algorithmes",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM0ZkMlJKeUdKRGt2TFlJUG8zNWpaVVVxN0d3UEk2eFF0NUgxMVhqaGNmMDJyUzJsUW5pOFZYMDZyMzZuWWJOS0ZobVFKYlZTZVNNWjdSM1lZMExfc3FKRkxwQ01wX0VEMHNOcUV5SXhHa09ua0ctdUd2MmozM2NibzBaY3J5bzU2cHViNEZjbmt0QmxuRUZfa0pRUXlGTTNuZjE2T2oySTZFeWZrbndydUtWbW5hUnRkeWFqRWZqdXExTk1ZU0lNRUNLMGw3WmJubUc1eVFRSXFTYlMwUFlLT2QyRk5ZaFlaWWoweDRlUTkxMEtyQTUxb2RlSV9rZGlpWkhnT0NYTVNXRXk5S2IxWXNTYmswYkdoeXBF?oc=5",
+      "source": "Sud Ouest",
+      "publishedAt": "2026-12-11T15:56:48+00:00"
     },
     {
-      "title": "Intelligence artificielle : un usage répandu chez les particuliers, mais encore \"superficiel\" au travail, selo",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOOHNIYkk2NmxuVlotdTlZY09ScmRpQ2RvY2FWQ09jSEJLSnZYRlZ3Q1Awb05JRkJxVllFbWpZWVpIX0VJSmxXenZvRHRySkJPYkpzZ2I2Zi1EcTk0NTJMZmJiOFpHNzRKMHBWRm96amlvemtRN1lWQ0gtSklCbVdhcUJEb1BNZ1lJVTZYRkRrcHR4djkyMF9BNTB5UnVaT2ZaZlBtQkp4ZVF1eFg1elNsUUpfZzdmU2Rod1RYX1AwTnYtYXRocDdwRjlDZWdzUVEyZ3lzYzBRR21BUWdIVVUzbmRqeWRTY2Z1WnRnYy1TWUl3aUdYcS1wd3JqelJWMWhKaTZGS1NpNzRHMjBCNTVUYjh5WkhYOWlWNHFvOENfTDhxNE5SbmtoS093QjF0Q211WUZEaXJGOENOeUda0gHCAkFVX3lxTE9IU0g0OExLR3J3OUIyaGhQWVBnTlN3Mm1jUFZkamxtcmFGeDRnSVVxUjU1WEw4dXNHT2JHQVFoWWpUSGYxWVY5RDlkM0hfbHQ5QlFCN1l2T253U1RLU1ByQzlkT0V0Uk9acU52ekkxUU5iYlptRW51Vmt1OEdXQ1VLS01ReE5kSFFYVnNjN2lPZS1pSVphQWNUNjN3RlZQUEFhanRlb1lidUFBMk44YVduamdzQ2ZYLWxFc0c3bjJkU0QtRlZhQXM1OXJYQ0JRTm1CLW16bm80bEhNMnJoVGJ3VHZOT3ZQV1ZaWFN3eHVoNkVRLUdsbUFpN1ZHNmJfdVFVeHppTFVPUGhVS0pyWFBieEctdW1HZi16Ul9KSk42UXBfYVlrQ1BFQlVrTHBUZWJuZ09qWnRza3hSa2FTYmtoT0E?oc=5",
-      "source": "Boursorama",
-      "publishedAt": "2026-12-11T13:43:45+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : seuls 6 % des actifs l’utilisent quotidiennement au travail, selon l’OCDE",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeTNXb3hKSjNoRzYzZG5tVnFjTFJFbjFmcFVFVDMzYWE0cFZodWU0d082NDNDRTFBTDQydUpYNzMzbHVENTROZllQcmp3T3lpYXJzOFZPcEtPNllZOXp3aEZOTXRFem5xaWZwUy00ZFJEZThfZFpBWkxmY3NMek5tMHBaaXptbmdlMUc5T3prM25ZVi1yNHA1R0RxbjRvZC04WlRaZGRQeWtwTEpmMmF3aDAxN0hFcUdGZ3B1YkJOVkpQX05HdFlwTnJibTRvdw?oc=5",
-      "source": "Europe 1",
-      "publishedAt": "2026-12-11T13:06:45+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle au cœur du quatrième sommet entre Donald Trump et Xi Jinping",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMGpTcl9wZndBU01nSkpXVk5MM1doRjRpWnJLV3U5RUhJTXRwYW1EMUNuNTBuQXJ5enQwZ3RscVF2aHdNcFZUR294eWM0SmxzLTFrTU5vVjgyVURuU3ZFaTlkUVZJeTJ5R01tOU5tWFc3MGpmOFQzS0Z4Q09WYkxMLW8wVHNvbTk1R2pqbjZIWUUtUm9WajV4UG8xcnJoTnpsUUJDODJ2ZURhTW91dWZDWG9vRDAwckJsRFNXT0Zyb2UzbDU4UV8xYzBn?oc=5",
-      "source": "l'Opinion",
-      "publishedAt": "2026-12-11T11:52:42+00:00"
-    },
-    {
-      "title": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTzJEai1BVjVqOHRpV3NyY1cyQTg5VEJ3NXNHMG1qZ21ZckdaVHdic1Z6LUV1TVVaeTJXU2RMTDYwN2xTMVZVRUVVTlF0aW9CUVNRLVFqa0IweGcxYzhuaXFHcUxVbnlOaFltcy1HLUtxMXBTdmxHd0N0ZlU5QmxQVlpFMVprak8zdlRFY2tKYlAwR1dOdkpUS0FlY3dtUkxSYURxUTZZUGt2X0djUEZPOFpmQXZac2Qxb09vNDByVmhkVTNYQVZVYzNrQ3Nac3dudWNwbUxBTWVOS0o3dFZqNm9pZGY1NHNvR0E?oc=5",
-      "source": "Le Monde.fr",
-      "publishedAt": "2026-12-11T11:30:06+00:00"
-    },
-    {
-      "title": "L’IA, meilleure alliée des terroristes pour fabriquer des bombes",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdDlDT2JMOUJiQUZWUjlibWZNeUVOVFBPcHREaXZ0MlFlNUY0U3A1VUs5RndaTFRZd1BxT3RWQ2lJMnlycUk2bDRJVjRXRkJPb0d1Um5KNXFEeUllLVBSNlZqdE5zQWZ0RTNZYUZaX1FTSHlrQ1FqeTNISFNjbVdCT0l5YldBT3kyOWdIdlRySVM3NVFvbUppem9EeGJQay1CbFE?oc=5",
-      "source": "l'Opinion",
-      "publishedAt": "2026-12-11T11:00:00+00:00"
-    },
-    {
-      "title": "L'Europe plie sous les craintes liées à l'intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHFXaU1nMmNRZTA4eGxxMnJYNU4tWGhXNHY0S3ZwbDVTaUlTb2NacGcyNEpIVklObmpVWnFQTGs2VWNQRVNSemtDU1NYdWE1V3VOTHVJT3dsN0JObHZPbE0yamE0Ry1LMU1sRXI0VlpUQ05RbkVNVlQ1ZDF0aC10UVVnMUlDbFB6RkZoQ3dOWXRsRktzRUc0YmV6dmJzUVpYUmlVd2szamllRmxs?oc=5",
-      "source": "ABC Bourse",
-      "publishedAt": "2026-12-11T10:13:22+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle, ce faux ami de nos solitudes",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNWs3VERvRmlyRkZ4UUlwWHZFZlRCZnI5NU1PcE9SOF9wX0x0TmFDMEpPUUJwNkpuMGJ2dXFEa0xTdWxSRzZzWjNLZHRBSmpxamhMTGU3YndzUmR2SG4zWWkxbEN4bEF1X0ZkQTlrMEVjQ3NuaHBzYWMwU256WG92VEhqdVNmeGdtNWU4MjB0MXJnN2dE?oc=5",
-      "source": "Aleteia",
-      "publishedAt": "2026-12-11T10:06:52+00:00"
-    },
-    {
-      "title": "Livres piratés et intelligence artificielle : les auteurs néerlandais assignent Meta",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQWFycU4weXAycUdZU3Y3Ym91a2xTZ2t0T1laVWo1bE1rTWxTVUgxTnFucnZvV1JpMkZqZnBLMnlkU2dWZERNUElIYkpWRjZRTS1aOEpwZHRGRGt0TlRBVUpQSVh1RWJvbmt3RUdlMmxVU3NyX0I0WTdxZTllY1M5eGdYeFV1cVR1ZUZiZG9GYXFtSjBBYzVjVXQ1a0V4UFA1Y3B5aGZYTzJJVVM5dmJvbXlUVkJlZFhJQklGZ0xGeGNaVVliU0hfdjBvaTJyZUE?oc=5",
-      "source": "ActuaLitté.com",
-      "publishedAt": "2026-12-11T09:49:00+00:00"
+      "title": "L’intelligence artificielle et la santé sont-elles compatibles ?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXF5WExYSnBkMXhUMUVyVE9icldfRVA0akZTQ2pfOHVSUE9VenRKWWVyZHI2MHkxVzhDN212N05lSGRMV2pZSXMwekxVR2J5RDhWZ1dqWjF1b1J4elpRMHJ0WjNweWhJQnRLOGh2aE1TWGoybldaVnYxLTVzdGctR2dTTXZ4NVI1dlNzZ0F4RFd0ZzAzT0t4THdsWGh2Q0k?oc=5",
+      "source": "Carenews",
+      "publishedAt": "2026-12-11T15:36:12+00:00"
     }
   ]
 }
