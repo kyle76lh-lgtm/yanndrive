@@ -1,12 +1,54 @@
 {
-  "updatedAt": "2026-12-13T00:19:34.545945+00:00",
+  "updatedAt": "2026-12-13T13:38:04.037289+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Pourquoi l’IA est de plus en plus vorace en capital",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUmZpaEhuZlBJcUE2ZzAxeVA0czdFTDdTQXMxWURIN1JXYnc1VDRnUGhmX3RCNWNHN002M2NkMWZNbnJLMUNMSWxjS1ZJa0k5SGduMU5BNVNnTnUxSjltaHJXa2N3cmdyTU1rMkRrTjhYOXNXaVMtUzdXNTZrTmZDN3g3TEdwWTZOWHZr?oc=5",
+      "source": "l'Opinion",
+      "publishedAt": "2026-12-13T09:00:00+00:00"
+    },
+    {
+      "title": "Wikipédia propose l'opération \"Noël sans IA\", un calendrier de l'avent pour lutter contre ses articles alimentés par l'intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSE5wNlluWl82UWtFOWo2Mm96MjlhZkJ0N2lvYkQyY2ZvckttbUViQm5tSkRmekZMQ0N1UHZXRjN5ZUQ0cFgzZmVYWEFYdXJsZlhyOVYyMFhrZ1E1Qkpmc1pfYTFrZ05VYWlIYnBEVGZESlVvVE9RRWphSFhGd0RobGdfQTcxYmRhY3BPMW40M2l3ckp1NFhJN0RRRTAxTG1UNmNlcDRlQkZRRXFaMTVyRVd1cHZkVGdQaWVwTE84WEozNVhuQ3kxTGFER3JLTU9HZVI2R0c4MlJqT0hrc1h5RGVWRFlKUUUyLUloVlB5aDE2VmgzTl9ibkZRWjRxbHdSTUV5N1FpdWhuV0lCS3RIdmtzOW9YSk50RjBweHlGc3UtM2lsMWZWZ0FUSXg0UThJQ0FJcDgwY2tSYlk?oc=5",
+      "source": "Franceinfo",
+      "publishedAt": "2026-12-13T08:46:15+00:00"
+    },
+    {
+      "title": "L’avalanche de visuels IA dans Miss France fait grincer des dents les téléspectateurs",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMmdqMEQtZnZUajZBS3QtblpPa2NTcUdCQkZtN3BJY002Q3lfalZCMmZJWEJFUm52WGttQ1NHQUN3LWZDRVhiWjRKZE5GX0h5b2tDaEQweDBwbDRFQ1lWdldqR3pLNEVKcldCMEprQmhyQkRKYUstZXJNY2ZCRHhVOENiUXpjTFZqUkRoZU91RWhoNDcyLVZTYTlzOEhHc0lpUEhFenI3alYxY1hhNS1HaUtfTkNIWklvQlM2U05UTVJCV1ZGQVFMWmtBT3JQNFJCcUpXMHRfT3l1dU1ZejNyMnlSQjZQTTVQMXVpb2oyT3p4aGdTaGlaSjhjTQ?oc=5",
+      "source": "Le HuffPost",
+      "publishedAt": "2026-12-13T08:25:27+00:00"
+    },
+    {
+      "title": "L’intelligence artificielle fait débat dans les sélections de l’Eurovision 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0lzVnd5ZVRWbm1zakZfVlpSQlFGWTl0YVBQMGs4UnVoRDNROVZfaWpoWEZ5WjV4aXhqSko3Q1ZibWdBdVdHOTNNUjdSdmdNZGNQaXUyZ3c3QWJFVGhwQ3I0c2t4dm9WdEsxdmVLdHNjSGxyUnFjclY1RW8yM3NCMlhRQTZnX0pjRVp4U2JvczJHTXptVzktYnFELXJLc3hFV0E1SzM5Z096M2Q2SUd4Vzkta1Y4dnVUcm5CWHVjTUk?oc=5",
+      "source": "En Route Pour l'Eurovision",
+      "publishedAt": "2026-12-13T08:05:28+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : tout comprendre à cette bombe écologique",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUg2ODJTVlRoVnJROUdvNlhaZ2Y4a3A2SHhLUlJ6N0FnWlNQaFJwZnBBaDlSZUhCbHQ3a3BGUWpfQmtRNXhlMnFUaG5ZOFhINEdwVVh3TVFoaXlWMUxMY3Q0Y3J3ZHZNb1NzQVNROEdKOVdpaGZFWktNdGFCMHk0cWZnejR2eFpzbFYzbU9SdGlMa3c?oc=5",
+      "source": "Reporterre, le média de l'écologie",
+      "publishedAt": "2026-12-13T06:00:00+00:00"
+    },
     {
       "title": "Lignes de défense - L'intelligence artificielle, pilier du cinquième âge de la guerre",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMnhZbFRwUmItRU5rV3VLYXF0UFQ3Q09wRWdjRFdJVS1YZzliSERrNTF5SVhEQTJyYXZGaHJqcGZWYl9GbUEwNFRVX2F1U3NTbVlDV1d4YUg3MmQ0cVdjYTJDd0lfa242a2NzY1RUV1BwaEhsdU5RZ0RSaVlLY0d0YllvVmxHTWZLTGQyaHRVRWNienlVTHBNckJqbm9ETDlST0s4Q3E2MFF6bmZuRTVEMy1ITHBxRGFGNHktX3d6NXUwOFMyTDhISTVSd3ZUc0dFRTI0?oc=5",
       "source": "RFI",
       "publishedAt": "2026-12-12T23:04:00+00:00"
+    },
+    {
+      "title": "Les IA pourraient devenir bien plus puissantes en abandonnant le langage humain : c’est précisément ce que redoute Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaXFBSHBoZk9NQmJZNzhxWWY0OFRDWG1SeHNtWUt3dG5wZFhzTnlGc0UtVnJBSUd2Y3lZUFdRcTF2QlpJLVJnd2pkYXR6dnE1NXpvQm9yZXlTVUtRYjc3bUNrVjdnQUw3MWFhN0I5aXEzeUZ5ZDNEdGdpQmVzOUFXR0xaaExhX3FKX2tPUXYyUGNWeHNzR1k2ejY0SjJDUTREWEd2UmpWVktIakh2by01S3dGelBRMEpLY1dRTml4WnA3S0phQ1NtLXdLbHRwRVkyZjh1T1oyVklRbHRxYmlSU2pWQzk2VU5zMWN2ZzRmSWIzclJlSDlWWF9tTExBdWJINjFvNWVveUYydGt4Qm80Y0dYSzdwd2RG?oc=5",
+      "source": "Futura, le média qui explore le monde",
+      "publishedAt": "2026-12-12T17:27:00+00:00"
+    },
+    {
+      "title": "L'IA va tuer les spécialistes et les employés doivent s'y préparer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3I0MW9iMVhncXNQTkl4MHBtSmc0d2t4aDRHVE9XU1ZURDlfd3I4NUpiQUx0V2hSNDZGM0VxMEt2QnM1MENHUUMxY29tc0dBZ3JEZnhQWTBxT1h0MUNEaXNIbjdzRncza2FQT0ZBMzdjRmk1WllKODBzWUROWmYyNG5HWV85VklueDYtbEFPWUVTU3dTTkxoUUt2RTVweDVYVWZZZHB5YWRIUnAxbExJ?oc=5",
+      "source": "Watson",
+      "publishedAt": "2026-12-12T15:04:46+00:00"
     },
     {
       "title": "L’IA dans la Présidentielle : pourquoi parler politique avec l’intelligence artificielle n’est pas forcément une si mauvaise idée",
@@ -31,48 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTW9UT2JrWi0zSFJKekFmeHE5R2kzbWo3MmU3djdDTlFaVFM2dEVnbURNZUdlMS1ma0pQVnVmaXItUEgwMGJZOXhNY2lNYmtpcDV2OEZ1cDVBS1h0OEFmYjZSUmZjRVpsbkNDM1FnUl9yc0lCMHN3N0FNR0ZCQ3dWOUtVS1F3dDlBYlN1QVl6SDcxOVFqQTVQSnctQTlVY1BIcmlGUkFua1F5S29pMWczbGQzM0R3YnJuQ3p6VFhzM1NUVzVlNjJJa2lxeTViZEhLMGY0d1NBakhvY3l0bV9UQ2docHNtZ1JwMnhJ?oc=5",
       "source": "Le Point",
       "publishedAt": "2026-12-12T10:30:00+00:00"
-    },
-    {
-      "title": "Sécurité d’internet et chiffrement: les géants de l’intelligence artificielle accusés d’un jeu dangereux",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV3ZGd0hlSzZNU05pWEhnZ19SRDY3U2tna3dWZndIUFpKNzVQcVlSNGx2dTVxV041RXllOGNzZlpCdXg3a3V2MjQzaURrREZ1UWpmdURKTVdLSFgzVVNVNWszNHM0ekZ5YkJWU19ZOTdtczVwQWJ6ZXc3dUozX0ZFZ19Mb3dqeGhlUVJ0Tl93MTdLVGMxd2lONURiSmtYUXpiRl9EeG9rM0wtWmdrbU94ZlBjNVdiLVJ4YnRzZHMtcFFVSkRwWFpldzFJREc3RFQtWGd5WVVZNmZTek9sQTd1cVJLYnNTYzhuazBsdEZvRQ?oc=5",
-      "source": "Le Temps",
-      "publishedAt": "2026-12-12T09:00:00+00:00"
-    },
-    {
-      "title": "Pour une intelligence artificielle au service des biens communs",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDVaNEhrU2dJR1dRc3BKQjRYV25HcE5uTG1yNk40cEgxdlZyZUt4cG54RmkyUGpEdmYzSVp0M1JSbkRMUW5WcmVOajM3LWwyU3Y5SFVkbVM2WHBfUk5uVzZFSmJkZlZnckQ0SmtHRVFrM2p4XzBEaGpHTHZZUmJ0RXFtMWppYzBqNVE5dVdmQzlTelpCU0ZCZFUtZmo2NkFXeklCVFNrN05sMjdw?oc=5",
-      "source": "Le Club de Mediapart",
-      "publishedAt": "2026-12-12T08:57:33+00:00"
-    },
-    {
-      "title": "Dubaï, l'émirat du Golfe gagné par la fièvre de l'IA agentique",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcVJqQTlna1owQ25OOVZkbF9IRzNobGFCM2xHTVp1Y1pXUTFGZFRWTFBtMldWbjk4NWswcFU1dTBIT2VXLXVRclNnRUlkY0wtbXRSaFNfMzZJYkhnWEdObW55dEFHbWtUYVFoZkhFSkQ2LXlnajFGWmdDR0FYMEdsQVppakVKLTQzdGpyaUdHMEFBSnFMVmZibXNVQ3FjLVdoSkpOcnVyeHdQalM1cHlCXzY5VFNjN0cxa3ZFQzBVSFh4SEczX0ZnSA?oc=5",
-      "source": "Les Echos",
-      "publishedAt": "2026-12-12T08:01:31+00:00"
-    },
-    {
-      "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQkwwVU1ncXF1WGxsS3BkTzZhWGJhTGhwXzlxYkV4SEdGcnhzR01hMkk4NDZjSnhuNDkxUEpUZGVmVE9VWUszTUk2eFNQcDZNZEdHdnJ5a1JOY2pKbFhXSXQ2dm52N1BJZmZZREJqREsydkcydUtmVW9YOGR1aGw1alFWT2tzTjFvTEpfVS1keFZ6REVXa1cwamV1VnE2QVU1QV9lLU9MUkVZWE9FbVNObGxVQ1RTaDBFeE9HUnIxbC1FMlVGQzZWcUJoaXBuYU9zZEdZYTNuRmhhVDdxY3Q4VElpdkVsSmdxaEhZMHpqRUVuSzNq?oc=5",
-      "source": "Le Monde.fr",
-      "publishedAt": "2026-12-12T05:00:21+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : c’est quoi un datacenter ?",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTFBIeEhRejJvS3YxSWs0SGZSTnJlbVNKTklmdUFGOHkyS3pzXzlBSFExVF8xSDN2S1MzckRLYk53ZG5TZlZ4QjRQX0ZjNEhFR2pWY0Vtb0gtUE5heUY2bHM4VGdUd1AyczZJLWZrSXBENWhIQU5oVGRNZGZ3d3Rhcm1NTThiM2V5UjRzenpndGE5RjVhekVSa0FXcXFqdW9iQ25yeEpVVFNxZWxYQ1VXdlozOVJWZjJ1cGFtV21FWXk2eEkyVkpmVWZJazE0dW85QXVCSU9JaFM1b0J0SExwM0tJUTg?oc=5",
-      "source": "Ouest-France",
-      "publishedAt": "2026-12-12T04:30:03+00:00"
-    },
-    {
-      "title": "L’IA dans la Présidentielle : l’intelligence artificielle va prendre beaucoup de place dans la campagne, faut-il s’en inquiéter ?",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdi1ySjVrZWJENWVSLU5CREJDeU1Ld0RQODFZMXNOanB2aFdGYTJGSl8wS0V5LTRIeEw0cG9PbXJQcVYtd0JJdDU0c1Ffa0NsSUZubDNaQkItbzZnaXBzeDY0WU1mSTVudlBKeHVNT2liMmFybzM5ODRSUUZXWUFGQ2NPQnROSkpkX196bEN6WU03Nkc3OWM4elpCQnJBVWJodzhjbjBmVFA3US1sVEFFZXhnMjFMNHRCMFZmRVhfSlNYaU4zSkE1RGo0cWtNSlkxM21aU3VrSlhMd0docmctamRacjRHY0pGVnVwWXhKN3BGcF92LXZkSzdfV1M?oc=5",
-      "source": "Midi Libre",
-      "publishedAt": "2026-12-11T19:45:00+00:00"
-    },
-    {
-      "title": "Intelligence artificielle embarquée : premier vol expérimental d’un Mirage 2000D",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVU5TOUczMFhtXzZIeE1ORDNtbl96cjlsdlN4R3lIOWR5ejlaZ3FYLUctV2ZWRDFIczhIOWVkUTFLb3RUQzRtM2FBTFpjb1BvSmtWQVota3NXS0w4N1FKbnc0eEVwbFVSNG82aFQydlNoRl96Ni1PaklnTl8tWDhOVUE2cHFNbFhZR3E4TWUwUlQ2OU9rN2FtWkZtMnl3V3U4UklmS1NFZ0N5bE16ZlliUDUtTXZmdmFZTTVhbw?oc=5",
-      "source": "Ministère des Armées",
-      "publishedAt": "2026-12-11T18:23:11+00:00"
     }
   ]
 }
