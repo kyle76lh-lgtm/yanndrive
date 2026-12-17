@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T18:07:32.865664+00:00",
+  "updatedAt": "2026-12-17T21:59:09.730333+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcHpLUEx5aThKRElCSnkwZHF1aDdkUVd3YjR3Y1FwdG5DR0VjS0Q1VGJaV25FbzdjRWZiazBfV0NycVRQYzZITGk4TGVkUTBUZGVSRTFTeGRDaG96cHZhTEgtaXZtUmU2RHN0X0xmMU1uY0tvd1N5aC1PLUgzM2o1eGhVUUFJcERIVTZOV21STndlaVlYajFXQ29ULTNaTWtrYzhHZ0NzV25jaXdZN1Z1ZWZSaVZrQkpqNzdzemdCWUFNa0RKYy1IS202QkI4SUlmcDFWQmtmRnJqX1djODdYWkNCRQ?oc=5",
+      "source": "Réseau Canopé",
+      "publishedAt": "2026-12-17T19:26:28+00:00"
+    },
+    {
+      "title": "«C’est un carnage»: en Suisse, l’intelligence artificielle a clairement un impact sur l’emploi",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1NzMUpQVEJvMGdoQ3dxY1YtQzBpZlZ3cFNwSW1paTg1U1J2N3cySm9kOEkxNDRsUXNJamkteVVwbTVGYlFhMFp5VkVCYzRNeHphbnVEODFyM05FWTlxbkw4cEllX1NPYkJ5UWxSOFJUX3luT1pDZ0x3QzM2aUVKamRFbnpCV0M2TTNUd0xSdHRnRjhlbHFMaGFZTk5jX2RreFg5cU1mZjRIdDJfcU9wTHBwUXVIMnQ1S1lIeUs1cG1LT2UtdlNNMVVNV1FMd08xREJiUUxWYXVzeFJybmc?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-17T17:54:09+00:00"
+    },
     {
       "title": "À l’heure de l’intelligence artificielle, le Portugal veut réinventer son école",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLVV2TTd6MWVCQ0RBUElmMW1EUWw5amVoUElnSDVYVEYzTDNRQU53R0REQWRGVjVjblBQMDlFallPNWtLWXFwOFdVTDdodmlxeTh3djF4UFo0M0tFQVRyWE5yYTFWblNwdmZQeFB3QkhreDRLZlc0dmRCLVRaWjRTazBzemdwVjkxUU9td3RZak9oMGJ1dTRWN3BrbnhGSGYyUDFQSHRJOXBtRHpMZnQ3T2Y5Nmk2MjhHTDBid2JObzZVdURYYmdEZ1VXQ2g0ZENKQVFLTEY4RmE?oc=5",
@@ -24,13 +36,19 @@
       "title": "NearAI : l’intelligence artificielle au service de la gestion des territoires",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzhBeE5GRGRleGhEZjhJNTc1OTNYLUw1ZFVLdk5ISnRsTllLZ1dxbUdqb3BNcjQxOWR0Z0syNnBSNWl2WFN1b0laMkN6RHZpUlZkdlZrbGJoRGg5NzlGdG5vRnM4Q2gtZ3dVQmlPeFoyMmE2UGZhVHlVUWZHckRpRWJmeFhWd3YwQjN0VndNdjExQ3ViejE4STBYajNRY1JnZWlfX1ZQY0lVdw?oc=5",
       "source": "Université Marie & Louis Pasteur",
-      "publishedAt": "2026-12-17T15:52:46+00:00"
+      "publishedAt": "2026-12-17T15:52:58+00:00"
     },
     {
       "title": "Intelligence artificielle et chiffrement : se poser les bonnes questions",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSDdvTjV6cnItVndRRXFkb3FwZkJfYnF6QVRyWmo4c2lMdWpTNlA5ZGZ2ODFvT3hhTFMyTFBvb2N6dV9TTVVVS0ZyS1dMQWs4U0djUnRGdUd2QmVfRld6cC1jWkZoVXIyMW83YzhBem9xN0FuUlJlUU50ang5UEdsQWtwWlp0Y1hvY1psMU9NRDVJLVJNempF?oc=5",
       "source": "Cigref",
-      "publishedAt": "2026-12-17T15:46:54+00:00"
+      "publishedAt": "2026-12-17T15:46:36+00:00"
+    },
+    {
+      "title": "Geoffrey Hinton, le \"pape\" de l'Intelligence artificielle, redoute des cyberattaques-IA capables de paralyser des banques",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWxjOWxGdHBrdjhYNWg4bWlhdUxzWXQ0VGtPdHhzQ1pfOEtacXEyUzU4al9NbjZ3MTdETWxidW4tcnV2Umt2U1ZQSy1vcTJaN0JSVnVsNWZwX1NYcWRFNGl3eTE3V0FGQXA2ajVZSFViaTh3dlVXNXFJWXdHS3NZT2ZCZzd5S1B4YkdkdWdZb0tIcnRFdGVGOFFEdF9MWENUcldUY3kzUmFGQnJaSl9pRGlzSXdVWXFGNkE2LVczRU9fWVh1NmI5THFqOU9EMnM?oc=5",
+      "source": "KultureGeek",
+      "publishedAt": "2026-12-17T15:40:00+00:00"
     },
     {
       "title": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
@@ -55,24 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZGJkYXROajZjS2VmWE94UFBleGZoM0hyOGhvbEZlYjBFcE5Wc0lSTXZkaW0wRjUxWTh5dWNVNXVYMk1uUG9mYzFsVDNTUjluQ2R6cjBBRnFaaHhSUzV3Q1lITDdWNGpnTFFQOGpzcEthcE5vSnBjLTdJZmQ5MFF6RmFOQ1RGTm9FaEZpSTFieDUxWE1MdG1tYnYzNWJiVjR5V0xtSHBBMGFpZVJNSlVPSzg5NFN2NXN3N3BzYzhYcm04Ym9YWGtHLVdlWXNoUXBoQ21YQkVNVU9YdllhaGtkUktFMHRnMVFBRkl0YWhJVEs?oc=5",
       "source": "La Provence",
       "publishedAt": "2026-12-17T14:37:30+00:00"
-    },
-    {
-      "title": "À l'heure de l'intelligence artificielle, le bouche-à-oreille prend une nouvelle dimension",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc3Atb2dFMi1PSEUzT3FMUm12SnRmOVdOTUJHNmJSRTFyZ19XbVpkcHF3eUY1OHdtRS1DQS0tNTlwa0NuZGJfMjRYbnZZdnA0djdSZHI5dGw4ZWpaXzhWRThoSnpoNEZPUDdLaHB2MnVrWVBIOUt0eldJbHJ6QnRkdUtTdFF5MEpPVHhBOTZMb3c5aDcyOEhvVE9sQ250YXJEcjdNNlZJU3pvZVRkandidl82RUZkbU5QVEo2dGF2b0lDNGtyUE96OFJSZ1pzUk9aMUZkNXdmWGw2NXRzUE94ZkJkRQ?oc=5",
-      "source": "JDN",
-      "publishedAt": "2026-12-17T14:14:37+00:00"
-    },
-    {
-      "title": "\"Singularité\" : quand Anthropic prédit le jour où l'IA n'aura plus besoin des humains",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYXBmTThRLUZ6bko3TkRRYk9zR1lyckN6X1Y3dTJWVkZWWm5weGEyTXVNY2NINFNkMTI0dDQ4QzRET3hWU2RNUFBLeTRJckJwYXVHejVIYk5EYXZPV093Y242cFhSMmg0Y3FqREwyRWFfYk5VbjFId3lGTWEtR3ZEY3pfMHBadGd2Q2dTSDUzUzVPMnB4ajV6TUJFbmRNaVdFNkNQRktPYzVzbGhrNzRrekhocEg1YzZDMGZRenlFUzdPUTM3ZXhpaFR1LTUtRzUzX2ZfZVl2MGc1WV85Zkk4WThtcUxQa0RzbFU4OFFEVUExZk0?oc=5",
-      "source": "France 24",
-      "publishedAt": "2026-12-17T14:00:37+00:00"
-    },
-    {
-      "title": "Test 4K Ultra HD Blu-ray : A.I. Intelligence Artificielle (2001)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GYWN0cGt5ZFlEZzQwSFpENlA3LVFyTkhqZzNCcTB5eHdPSlFKM2E0N25GUlNDcXNiRTBuRW9Vc0Fid2Zock1WRjczZ3hIVmZTc0pSTHI0NEpzVmRaa2ZhakduejNqZzU4eUFSLXlDNXZqVWJLeU03RkpUVVNwcUE?oc=5",
-      "source": "HD-Numérique",
-      "publishedAt": "2026-12-17T14:00:00+00:00"
     }
   ]
 }
