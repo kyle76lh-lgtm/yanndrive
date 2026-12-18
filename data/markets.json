@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T01:21:34.375Z",
+  "updatedAt": "2026-12-18T06:49:05.650Z",
   "source": "Yahoo Finance",
   "quotes": {
     "SAF.PA": {
       "price": 309.5,
-      "previousClose": 307.29998779296875,
+      "previousClose": 315,
       "currency": "EUR",
       "marketTime": 1797525381
     },
@@ -40,51 +40,51 @@
     },
     "IWDA.AS": {
       "price": 127.72,
-      "previousClose": 124.04000091552734,
+      "previousClose": 124.31999969482422,
       "currency": "EUR",
       "marketTime": 1797525549
     },
     "BTC-USD": {
-      "price": 45908.78,
+      "price": 44833.64,
       "previousClose": 43988.5390625,
       "currency": "USD",
-      "marketTime": 1797544738
+      "marketTime": 1797576542
     },
     "ETH-USD": {
-      "price": 1488.6,
+      "price": 1428.35,
       "previousClose": 1358.83935546875,
       "currency": "USD",
-      "marketTime": 1797544746
+      "marketTime": 1797576541
     },
     "SOL-USD": {
-      "price": 57.84,
+      "price": 55.61,
       "previousClose": 54.15407180786133,
       "currency": "USD",
-      "marketTime": 1797544740
+      "marketTime": 1797576538
     },
     "XRP-USD": {
-      "price": 0.7794,
+      "price": 0.7613,
       "previousClose": 0.7330880165100098,
       "currency": "USD",
-      "marketTime": 1797544745
+      "marketTime": 1797576541
     },
     "BNB-USD": {
-      "price": 445.16,
+      "price": 430.61,
       "previousClose": 429.8341369628906,
       "currency": "USD",
-      "marketTime": 1797544746
+      "marketTime": 1797576524
     },
     "DOGE-USD": {
-      "price": 0.04705,
+      "price": 0.04571,
       "previousClose": 0.044050998985767365,
       "currency": "USD",
-      "marketTime": 1797544713
+      "marketTime": 1797576515
     },
     "GC=F": {
-      "price": 3714.2,
-      "previousClose": 3638.800048828125,
+      "price": 3690.1,
+      "previousClose": 3734.60009765625,
       "currency": "USD",
-      "marketTime": 1797544145
+      "marketTime": 1797575935
     }
   }
 }
