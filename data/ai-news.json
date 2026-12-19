@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-19T17:17:37.815320+00:00",
+  "updatedAt": "2026-12-19T20:20:45.466551+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "«Je préférais ta sœur»… Quand l’intelligence artificielle décrypte l’échange entre Zidane et Materazzi",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORG1od3Nrb2tpc3Z2Q3FDTDl4SzZ0eEhPbGpFMmdyUUdvbExWZV81WG9qVDRWaG1MUnRXU2VPTjlYRnJ3RjhNYXhob2RiUDNsSGEwbXdrYXlSa0lqTmxkcXhTYS1fRHlQR0JsazEwc25oUUZveVUyUzZTc2ZEYUFEbFIyRVZ4MGN6U202QnFCX3NnX3R1VWhZck1DWmpIMVh0ajlsck91Y0NfVkZrNEd3dXdpaEF2dXVaRERSaHQ2cUF3QVY0SjZsU19Jb09YWmlCMXE3Zks5MmhRcVRKeEdPbjhIYw?oc=5",
+      "source": "Le Figaro",
+      "publishedAt": "2026-12-19T17:42:49+00:00"
+    },
     {
       "title": "Cadeaux de Noël : quand l’intelligence artificielle devient notre conseiller d’achat",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpwa1hqSkgzaXJ3Zml1V0gyUEo3VDZ0MlJScmlVQnBmVFBXUW0xc3VZQmZlYjVvNXAzNHprWnZ2eTFwRnRFcHUxZGxudzc2ZElfNkZqdEpLSlFIajlFdXpwbVdIdGRzWUJaOTVwLWxTWmdVcjNyQnZIOUFuS3dyVUQ0TlYzNWp0clFMdmU2blRQWXl2M3YzeWE4bktaaVlwRmZUNGV5bElmTXd2NkpjaVZtTHE4MHYtZ0NQbUwxRTBuZEd3S3cxdXJVa2FORjRDMngzZDYxQzN3aUVFUVBSM2NR?oc=5",
       "source": "Franceinfo",
       "publishedAt": "2026-12-19T17:00:02+00:00"
+    },
+    {
+      "title": "Aux États-Unis, l’IA va-t-elle bientôt seconder les contrôleurs aériens ?",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTlcxSVJGZV9VTHhVNDVIdkRGQzNyUmpfelhoR2Jud3VIY3ZhY1luSUVka3Nkb1RCNU91Rk9iUUZBbjBVZjZjLXk0MVBkdDJOZWFGN01lYm1QUjVmcko3V0VuVWFLU3dTWkM1WXdSU0VIcUxuQTZObDEzMHFDLTM1bGZ3ZF9rUl9kN3M2WmFkeGdGQXEtVkdPT29KZjhFRi1nczZDREZlbzdLa2w1MkdveDEyY3FiVTg?oc=5",
+      "source": "20 Minutes",
+      "publishedAt": "2026-12-19T16:13:00+00:00"
     },
     {
       "title": "«C’est un carnage»: en Suisse, l’intelligence artificielle a clairement un impact sur l’emploi",
@@ -19,6 +31,12 @@
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQXzNDYVRhZ2U2b0JnYWtQR050NUt2Wk03Nl9LSzlYU0xnSHlRT2pwM01YRlhJV0VyN1lGR0w2N3M4NHBPMEhYUU9nbjl0ZjgtOGFfWXV3ZmFPLWhpeHc2NGl4MzdUUDE0cDlQb2diLVBCQUFDa2t0Vzg2VnNMdXdrMzVMd3J0Rldod01vcm9oSk1qTUlJUFRHYzhMZW5NTVNmNUxjYUJYTEM0SENOTmpzaGJQdjZOSGQxaWVYR1NtcFBwNEZJOGhTWVNsdjV5UVhRYmgzMjl2YnpNamlGN3FFR0pwYWhaeTVmcjc0STFvV3AzUHVHcHNJbS1zZjJiemFNX29rM05qZktJY2M1SzZtMVhsVzRRSFZ6ZUFmcGJvWHhWazRqNDNCVF9UUkcyTGkzcThZQUlGTQ?oc=5",
       "source": "BFM",
       "publishedAt": "2026-12-19T13:34:19+00:00"
+    },
+    {
+      "title": "Intelligence artificielle | Comment les cyberpirates volent vos secrets les plus intimes",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbkZqN1pJUEVOb3hKUzc4X24tM1RCZ2pfWUNQNHF0NDU1bXE5QVBPQzFpYXVURkwzWHRWbTYyOG5LaktROW9SS0ozUkY4NzFhZWNaV29meHJ5QWhmdDF2QXpMTTY5SjNOMGRELU9BNmtWeThFYjBtcV96M3VMb2hrNGF4ME5jeDJQbGdMb0JxRlIwQ2s2SmczTjRiN2Jqc19jY1V2ZzYwRVY5b25mQTNvU2RVSDhVb0w3WWxQcVROeTNBa3E0MUVmUnNTX1VIQnN4ZnV0Q3czMkM?oc=5",
+      "source": "La Presse",
+      "publishedAt": "2026-12-19T13:00:00+00:00"
     },
     {
       "title": "Médecin, école, justice : l'intelligence artificielle au service des Français selon Gabriel Attal",
@@ -55,24 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbTJtVUZkVUxPVGI1VjNVM2IyanRqTnotd181WHRTN0VZSHF3T1BhNzFXaXZNMmYxcWpIZEhrSkZISy1STzhrWEdCYjF4TWtuYXRSMVptUDBYT1JaQTJoTGE1ZWpDYWluR182bmtBQ3JhRTB0eXowTlJDN1U1TG5YNDdYNzFiSlVNWG9NUzhSRnVuNDdFaFFoSWNYVE8zQmQzX21XOUNobDF2ekd3U3dOdHItNE5NN0FwR214dkpSbTZ5UXZWNV81dWRRVzVxVDZBOTNlSlk2SXdIcWtHbW1LS1pIZzRWNVVVT0VrVlpB?oc=5",
       "source": "ladepeche.fr",
       "publishedAt": "2026-12-19T05:31:00+00:00"
-    },
-    {
-      "title": "Bicentenaire de la photo : du daguerréotype à l'intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY05jZWRleVZGN2pncEppdDhTLVp2RjRSZDlndERKckxqbERWTll5TlB3NmZCNG5YMU9EWjliaXhEVld5TXJrQVZjMng3bXhfRnI1SG1HUmptSGJ1MWlmeHo5NjlvaWxGbUhqR2pLcWxWY0FqR284WjZlM0wxWjUzNElwQ09IN0JNc2tOampYVFhtREFvRll5b3RNdzVPY2VKcVBIeUdVSkd4bURyOUNaLWp1SHcybGJqVHVSenp6U3hxTWR3Y3ZMQi11eUFjR09Kck80SERndUlMZlA5cDI1aUh3?oc=5",
-      "source": "France 3 Régions",
-      "publishedAt": "2026-12-19T05:00:01+00:00"
-    },
-    {
-      "title": "Intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbVdPMmdSWmEzWUV6bUVxN3FFNVlMSFJfOXo1YVVrS291bU1rQmk2YVhOYlQxWVZaU1JqYWlyRjlCcVVGNmZGbGZKYTVuY3AwR0wzUV9vTFc1RlV0NjFkenQ0VUdPRkdQcEZaZ25TM0pWbWtDTXdPMnJDZ3hxVkE4Yl9FNmpxbG9SS0NKVHpyd1FKdzdiZmlCcXBjWTY0cTlSZ2NkNnkwemo1ZGZkWWRmR0RrdmctdVBGb1lCa25heGxYV3lVUXBFUUNVakJfMHVQLUlJUDFrZVVDdw?oc=5",
-      "source": "Réseau Canopé",
-      "publishedAt": "2026-12-19T00:54:27+00:00"
-    },
-    {
-      "title": "« Il n’y a pas de règles précises » : l’intelligence artificielle, un outil au cœur des préoccupations des formations supérieures en Vendée",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOQUVnOE5ZcjhPZ3ZaLXZnaEZiWk9KeHNUbV8tdW1zTm9oTGlvTlItSnZzdUlaY2NYbnQ1eGlMZjNBY0VpeGliSjZwU1VDS3hKT2hfWTRDM1VwMWtBUWFFNC10aVU1elRLaXlCWU1XQXJDS0VKSWlVOHZkT2Jja0d2VWVycEpCNXQ3ZFF4QVpiVUFuWXJsUThuYjFoSEFYR0MwLWEwLXZFMU1YMXFvWGVxd0k4ZVFnT2RJMkdmRG1acF9fZnJZQTdHM19DM0FoMjdjOHFDTjdaTkhnd2FrTzhzX2YwR240NFM4WHZpSzdlQ3N0LS1zX29KSUw1aFFHdmR2R25iN3RYcXE5c1A0dXdwRWVqVE9OSlRzN3RQVnkyRXNUTENUazd1VEpabUM0RVNWNHRsa29xOS04UTI0aEE0?oc=5",
-      "source": "Ouest-France",
-      "publishedAt": "2026-12-18T19:45:11+00:00"
     }
   ]
 }
