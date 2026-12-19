@@ -1,17 +1,11 @@
 {
-  "updatedAt": "2026-12-19T20:20:45.466551+00:00",
+  "updatedAt": "2026-12-19T23:12:47.620123+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
     {
-      "title": "«Je préférais ta sœur»… Quand l’intelligence artificielle décrypte l’échange entre Zidane et Materazzi",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORG1od3Nrb2tpc3Z2Q3FDTDl4SzZ0eEhPbGpFMmdyUUdvbExWZV81WG9qVDRWaG1MUnRXU2VPTjlYRnJ3RjhNYXhob2RiUDNsSGEwbXdrYXlSa0lqTmxkcXhTYS1fRHlQR0JsazEwc25oUUZveVUyUzZTc2ZEYUFEbFIyRVZ4MGN6U202QnFCX3NnX3R1VWhZck1DWmpIMVh0ajlsck91Y0NfVkZrNEd3dXdpaEF2dXVaRERSaHQ2cUF3QVY0SjZsU19Jb09YWmlCMXE3Zks5MmhRcVRKeEdPbjhIYw?oc=5",
-      "source": "Le Figaro",
-      "publishedAt": "2026-12-19T17:42:49+00:00"
-    },
-    {
       "title": "Cadeaux de Noël : quand l’intelligence artificielle devient notre conseiller d’achat",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpwa1hqSkgzaXJ3Zml1V0gyUEo3VDZ0MlJScmlVQnBmVFBXUW0xc3VZQmZlYjVvNXAzNHprWnZ2eTFwRnRFcHUxZGxudzc2ZElfNkZqdEpLSlFIajlFdXpwbVdIdGRzWUJaOTVwLWxTWmdVcjNyQnZIOUFuS3dyVUQ0TlYzNWp0clFMdmU2blRQWXl2M3YzeWE4bktaaVlwRmZUNGV5bElmTXd2NkpjaVZtTHE4MHYtZ0NQbUwxRTBuZEd3S3cxdXJVa2FORjRDMngzZDYxQzN3aUVFUVBSM2NR?oc=5",
-      "source": "Franceinfo",
+      "source": "franceinfo",
       "publishedAt": "2026-12-19T17:00:02+00:00"
     },
     {
@@ -25,6 +19,12 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1NzMUpQVEJvMGdoQ3dxY1YtQzBpZlZ3cFNwSW1paTg1U1J2N3cySm9kOEkxNDRsUXNJamkteVVwbTVGYlFhMFp5VkVCYzRNeHphbnVEODFyM05FWTlxbkw4cEllX1NPYkJ5UWxSOFJUX3luT1pDZ0x3QzM2aUVKamRFbnpCV0M2TTNUd0xSdHRnRjhlbHFMaGFZTk5jX2RreFg5cU1mZjRIdDJfcU9wTHBwUXVIMnQ1S1lIeUs1cG1LT2UtdlNNMVVNV1FMd08xREJiUUxWYXVzeFJybmc?oc=5",
       "source": "Le Temps",
       "publishedAt": "2026-12-19T15:03:00+00:00"
+    },
+    {
+      "title": "La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZWY0Smd2ZHNfeXZQdXljbHNXM3VJd0Z0czIyOWJZdE9wejZrUWlkYk50ampIYmVNbXlTWU5SMzNGV2VpU3YycG1zeG1iOXBYUDNQa2J4TV80ZlFMWGtLUzgtNEY4M1hzemVoem93a1RtdFM4ZU5nelpBdTdDQTNuLXpObVZ0dXRpVjBBUmNpNlRsSV9FY0stdlRNN0pIcE1xaF9sQzVkRXl6WnMtUThCUVdBMExGUGVubmhuSGVaaFdLcXZnRTZ1VXJIUEJqS21iT0VZMHRiSEtwRmQ2NXhMNDlPbVVUVld0MzRHczMyT1pQQ090Z3dyZzZBU3NQTnpuNTV3ZFk1SnNOQ0RNT2Fwa0V1WFhvZU5uTG82MllrZFZNdXI5?oc=5",
+      "source": "franceinfo",
+      "publishedAt": "2026-12-19T13:42:48+00:00"
     },
     {
       "title": "L'intelligence artificielle pourrait \"diriger les avions à haute altitude\": les États-Unis veulent un rôle pour l'IA dans le contrôle aérien",
