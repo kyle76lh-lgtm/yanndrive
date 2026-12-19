@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-19T01:17:46.709654+00:00",
+  "updatedAt": "2026-12-19T06:28:59.133165+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Bicentenaire de la photo : du daguerréotype à l'intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY05jZWRleVZGN2pncEppdDhTLVp2RjRSZDlndERKckxqbERWTll5TlB3NmZCNG5YMU9EWjliaXhEVld5TXJrQVZjMng3bXhfRnI1SG1HUmptSGJ1MWlmeHo5NjlvaWxGbUhqR2pLcWxWY0FqR284WjZlM0wxWjUzNElwQ09IN0JNc2tOampYVFhtREFvRll5b3RNdzVPY2VKcVBIeUdVSkd4bURyOUNaLWp1SHcybGJqVHVSenp6U3hxTWR3Y3ZMQi11eUFjR09Kck80SERndUlMZlA5cDI1aUh3?oc=5",
+      "source": "France 3 Régions",
+      "publishedAt": "2026-12-19T05:00:01+00:00"
+    },
+    {
+      "title": "Intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbVdPMmdSWmEzWUV6bUVxN3FFNVlMSFJfOXo1YVVrS291bU1rQmk2YVhOYlQxWVZaU1JqYWlyRjlCcVVGNmZGbGZKYTVuY3AwR0wzUV9vTFc1RlV0NjFkenQ0VUdPRkdQcEZaZ25TM0pWbWtDTXdPMnJDZ3hxVkE4Yl9FNmpxbG9SS0NKVHpyd1FKdzdiZmlCcXBjWTY0cTlSZ2NkNnkwemo1ZGZkWWRmR0RrdmctdVBGb1lCa25heGxYV3lVUXBFUUNVakJfMHVQLUlJUDFrZVVDdw?oc=5",
+      "source": "Réseau Canopé",
+      "publishedAt": "2026-12-19T00:54:27+00:00"
+    },
     {
       "title": "« Il n’y a pas de règles précises » : l’intelligence artificielle, un outil au cœur des préoccupations des formations supérieures en Vendée",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOQUVnOE5ZcjhPZ3ZaLXZnaEZiWk9KeHNUbV8tdW1zTm9oTGlvTlItSnZzdUlaY2NYbnQ1eGlMZjNBY0VpeGliSjZwU1VDS3hKT2hfWTRDM1VwMWtBUWFFNC10aVU1elRLaXlCWU1XQXJDS0VKSWlVOHZkT2Jja0d2VWVycEpCNXQ3ZFF4QVpiVUFuWXJsUThuYjFoSEFYR0MwLWEwLXZFMU1YMXFvWGVxd0k4ZVFnT2RJMkdmRG1acF9fZnJZQTdHM19DM0FoMjdjOHFDTjdaTkhnd2FrTzhzX2YwR240NFM4WHZpSzdlQ3N0LS1zX29KSUw1aFFHdmR2R25iN3RYcXE5c1A0dXdwRWVqVE9OSlRzN3RQVnkyRXNUTENUazd1VEpabUM0RVNWNHRsa29xOS04UTI0aEE0?oc=5",
@@ -9,10 +21,16 @@
       "publishedAt": "2026-12-18T19:45:11+00:00"
     },
     {
+      "title": "\"Il n'y a plus de bonne raison d'utiliser les modèles chinois\": avec deux nouveaux modèles d’intelligence artificielle, Mistral veut rebattre les cartes de l’IA",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUnlPaThaMmtaQ2c4TWFWLXNLSkdpVDdFc0dDZldCYkgtNnBET1EtSEVhZmZOX2lrTXRwclhpcXR5YXNsR05JYVJmX1BPSENTY09qcURYRkNZQ1JwVWxLYkdfQUVacTg3M0VQUXY2SDh0aUR6NGZ4UGVyTVd5WDdzQTdqYW1qeHdvSUszNVNxWjRLNmVKUC02NjRkTEY4Yi1GenBvVGJmeFpESkw1czF5QXlYQjdTVHRKdmJIb2E0R0xqQVNUWHFHTnk0NmZHSUZwc2EtTDdxdzYxaVd6T25NOXBQRlpsLXE0SmxNZGxjNmxSVmdTZTlrek11Vk81WVBRbVI0VXNiQUZadnJMNWZVem1YMVdUamtOaThaVG9idUFGYmZLUVRXdEEyNE01YXo1Z3F3OEhLbTEtNmVvWlQxOW93VDZ3MVUyNzdTS1dTNA?oc=5",
+      "source": "BFM",
+      "publishedAt": "2026-12-18T17:21:42+00:00"
+    },
+    {
       "title": "Après l’invention par l’IA d’une théorie pour résoudre un problème, les mathématiques de nouveau bousculées",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNc2ZxdG54M3cwejlXOWJ0SGs4NDZaNTdtOGtxRy1hSXZteE13NW9JOWg3N0xBWUZlNDJkYjV5Q1hSN3o5VER0cWlrRWdmUXBtS3p1U1hiYXpzUkpjLU1HNmF0ZmdRUUd3OEd0YmpERnhfUmh0MGpRcTU2WktoOWU0U3VmMFI4U1dUSmx1UWFzZVNFcUFNUG9MYmZuTjBadER0Y1JOLWU0bnJMQjBfZnk2M0haSm00WHAzYVp0NXJhOTREX3lzcjhaVERvWldDZnl1VFVaNFB0Q2lBUTBGN1ViQk5BaTBSb0prRHp0WERXNWc0cEF2aHhtTmx2eWJoM1NGUlBWZkQyWG1yel9YUHJPdVVrWWNYVk5zRldGZjJOcDUwV2ZQ?oc=5",
       "source": "Libération",
-      "publishedAt": "2026-12-18T16:27:00+00:00"
+      "publishedAt": "2026-12-18T16:28:56+00:00"
     },
     {
       "title": "IA en entreprise : pourquoi le choix des usages compte davantage que celui des technologies",
@@ -55,24 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZMlJ1WXFoMy1oU2MwMV9MVG1nbjdYMXMtb3pJeHNERjd5U2R1SnFrUDluSUJkYzJzQm1QQUZ5TG9KMTBaVUVaUDVDdEpncnF2Q0R0SThTYUpCNTNpLWo5MDlMUFZhUDB5WUFpZGRYZmw1bFM5cWo3OUo3OXYwS3c?oc=5",
       "source": "Aleteia",
       "publishedAt": "2026-12-18T13:12:15+00:00"
-    },
-    {
-      "title": "Museum Connections 2027 : l’intelligence artificielle s’invite dans l’expérience muséale",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYnZuUUNjNjRVa0hlMnVOanhqTDBnVVY5OElwcU55aGlUSlNIU2NPWlQ0ZExGWjRxUzNrLWFzeTd1RG1leXVqU2Z4dGdFQ3EwdVhxU28wYU9rODAyWUUycHh3aWd1TmhwVTUtWW1pUmR6bDlxUDVpeE40ZldybFB3SkpMT0k5bjVPRksyZTY4TVVZc3NwUVZzSjlhd0hDa0tsWFNNdkZGM3BKQWIwV2hnSHNVZHd0Y09keEsydUhhejdTXzNI?oc=5",
-      "source": "L'Echo touristique",
-      "publishedAt": "2026-12-18T12:00:25+00:00"
-    },
-    {
-      "title": "L'intelligence artificielle a déjà rapporté 150 millions $ à l'éditeur Wiley",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXBkZnVlQTUyT092dFF5c3hTMkpYaTl1VTFnTmtuYkZGdUlHdngyRHRzOHpvX2ZRY0gwYk1xUzhzMXVjZS1jWGNYR3dpazV1azFTWHh4d2ZJbUV6bkJiM2Q2SklsakpuRmE4ZXh3bEZCTC1lX1V6d2o1SkdjTDktS1JGZjVfWXY1cVV0ZTlXV29ubFQ1Z3o4eUZRU2JYOFM2UldFREZ3cmpfNTJtN0NpOWFfT1AwdWhFYzAxSmZvTDVWdw?oc=5",
-      "source": "ActuaLitté.com",
-      "publishedAt": "2026-12-18T11:00:00+00:00"
-    },
-    {
-      "title": "L’OCDE référence l’intelligence artificielle de Services Publics+ parmi les initiatives innovantes",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaWo3WUVLbWJEaU5jV2NreWgxX29tSTA5M3FnMzZwdUtuc1EyWVppOEZWVVNXQXQtakxOb1dOeXNNbWtjX1NrOU1lc1RpYWUtSUhYWFNsTUxxNTh4VktXTEQ2RUt1clJEMlExUzNUQ0pISWRQZEtKQmhFRkphVWxWWXF0dGJZdERWX01PMUU4UkJQelJPMXlXSk1fRnUwSFpVbmZaaGVFSXJLbFh4NnZpZEdwdUJRS1VuWWJ1bjBlUmxTVDJLQVI0RzU5aw?oc=5",
-      "source": "Acteurs Publics",
-      "publishedAt": "2026-12-18T09:56:19+00:00"
     }
   ]
 }
