@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2026-12-20T13:48:25.541119+00:00",
+  "updatedAt": "2026-12-20T17:58:39.434803+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Tech, IA et géopolitique : le tournant de 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5",
+      "source": "l'Institut français des relations internationales (IFRI)",
+      "publishedAt": "2026-12-20T15:31:33+00:00"
+    },
+    {
+      "title": "Pour l’intelligence artificielle, la Chine a fait le pari de l’open source",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2hZcEN0eExzVUNUTU9RSVhrak95S0tlYjBfaHZQZnVUM3FSN1ZwcDNNQTNFaFFmTlBEUWhfN0R6Q3lBalN5aWVyUGdKUHNCQzA5bzJCcnNBdlV5NlNocHlrLTZ4czFoSDBteEdrREUwYjlZWG04MGc0TjNxa2ZGVkp6bjhnaE1vM29WcGZIMlJlY1BLemJuakhWTmRVOVl1S3JyY0p4T19uNWIydk1mTjhyd1NFSUM0azJUZW1YUWdNNGxua2ExVlhOUVJkNFJkek1HOQ?oc=5",
+      "source": "Courrier international",
+      "publishedAt": "2026-12-20T13:28:41+00:00"
+    },
+    {
+      "title": "IA générative à l’école : ce que la science nous apprend",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdEVrSkY4bW1OcHFrTFRQelRPRXFZVDg2RnIwUkd3dUsyQS1kaWR2dE55dS16UTVMa1Z4U1UyZFU3bnYwc2pQbGRuYmtoZmdLdUp6Y0lFRWJEQ3RDeWxERklLenQ2Wmt2ZEgtTWpRWExtLWc1ejEwVWxOZlhaNHA1akpaUlZUU1EwaEFua2RTdjRpd1FvMW4xcUtRb1VCdUQ1RDUyTllod3QtUTBvTk9yVnY2MkJxcXo5eWthSnJaSlc3LXZBcGlGZktKTmdSWFdrcTJ6MXdTVjNCbFRZQ1FzQjQtSTJDXzl2UVhvUGt3NnZHdmd0WWs0UmE2U0h6MUl3aDNV?oc=5",
+      "source": "Sciences et Avenir",
+      "publishedAt": "2026-12-20T13:00:00+00:00"
+    },
     {
       "title": "En Saône-et-Loire, l’intelligence artificielle s’attaque à la flavesce ...",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1Q4M3JwSXpVVTlUeEZtQW82blQwTjBrdnJLTmRiZTlCTUhSbV9jZmhwTU8yeElmNUNrRmpIRFg5QzhFNXJwUmc5Nzl3ck9iNUQxaTdRYTg2cWhsMjJhVFBNSmc5RDhTZWNsbVN4dE15bW1TWDJyMTRNTGQwVXhSQ1M4ZDh6djRya1FmQUNFdkRVcFo2REhLRG1FSzh5YnZaSzZiYXlyUHROLWkwRG02elItU3dCM09H?oc=5",
       "source": "La Gazette France",
       "publishedAt": "2026-12-20T10:30:19+00:00"
+    },
+    {
+      "title": "Sans l’open source, personne ne peut rivaliser avec les États-Unis dans l’IA",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWJfUjZaT3FaM0RLMUdvNVRrZE0wVl9YMW1sbVFkNXFJUVVHRnRWSlJ0anNJcHJMTEIzR2p6QTc4UGp4dDVwRmttMUVhOE5MaHFPdnF6SHBqUnFqbzZfczhBclIwTkZ5LVliR1hBWXlTMGswVWpaNVVjWEUwTHFMU3hkYWdvTlFtRm85OUFtYVBHMGRKNkZWdFdqVW4tVHdZUV9yOXVZWFFQdWlOaWZnUVlwb2lrZ2l4d29feDlQV0daVnJrQmlralBuNWJBOGtpd3ZZQTd1OFBGeTFKOTcw?oc=5",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-20T10:15:56+00:00"
     },
     {
       "title": "« Winter is coming » : après la folie low cost, les modèles d'IA chinois commencent à se refermer",
@@ -49,30 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1NzMUpQVEJvMGdoQ3dxY1YtQzBpZlZ3cFNwSW1paTg1U1J2N3cySm9kOEkxNDRsUXNJamkteVVwbTVGYlFhMFp5VkVCYzRNeHphbnVEODFyM05FWTlxbkw4cEllX1NPYkJ5UWxSOFJUX3luT1pDZ0x3QzM2aUVKamRFbnpCV0M2TTNUd0xSdHRnRjhlbHFMaGFZTk5jX2RreFg5cU1mZjRIdDJfcU9wTHBwUXVIMnQ1S1lIeUs1cG1LT2UtdlNNMVVNV1FMd08xREJiUUxWYXVzeFJybmc?oc=5",
       "source": "Le Temps",
       "publishedAt": "2026-12-19T15:03:00+00:00"
-    },
-    {
-      "title": "La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZWY0Smd2ZHNfeXZQdXljbHNXM3VJd0Z0czIyOWJZdE9wejZrUWlkYk50ampIYmVNbXlTWU5SMzNGV2VpU3YycG1zeG1iOXBYUDNQa2J4TV80ZlFMWGtLUzgtNEY4M1hzemVoem93a1RtdFM4ZU5nelpBdTdDQTNuLXpObVZ0dXRpVjBBUmNpNlRsSV9FY0stdlRNN0pIcE1xaF9sQzVkRXl6WnMtUThCUVdBMExGUGVubmhuSGVaaFdLcXZnRTZ1VXJIUEJqS21iT0VZMHRiSEtwRmQ2NXhMNDlPbVVUVld0MzRHczMyT1pQQ090Z3dyZzZBU3NQTnpuNTV3ZFk1SnNOQ0RNT2Fwa0V1WFhvZU5uTG82MllrZFZNdXI5?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2026-12-19T13:42:48+00:00"
-    },
-    {
-      "title": "L'intelligence artificielle pourrait \"diriger les avions à haute altitude\": les États-Unis veulent un rôle pour l'IA dans le contrôle aérien",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQXzNDYVRhZ2U2b0JnYWtQR050NUt2Wk03Nl9LSzlYU0xnSHlRT2pwM01YRlhJV0VyN1lGR0w2N3M4NHBPMEhYUU9nbjl0ZjgtOGFfWXV3ZmFPLWhpeHc2NGl4MzdUUDE0cDlQb2diLVBCQUFDa2t0Vzg2VnNMdXdrMzVMd3J0Rldod01vcm9oSk1qTUlJUFRHYzhMZW5NTVNmNUxjYUJYTEM0SENOTmpzaGJQdjZOSGQxaWVYR1NtcFBwNEZJOGhTWVNsdjV5UVhRYmgzMjl2YnpNamlGN3FFR0pwYWhaeTVmcjc0STFvV3AzUHVHcHNJbS1zZjJiemFNX29rM05qZktJY2M1SzZtMVhsVzRRSFZ6ZUFmcGJvWHhWazRqNDNCVF9UUkcyTGkzcThZQUlGTQ?oc=5",
-      "source": "BFM",
-      "publishedAt": "2026-12-19T13:34:19+00:00"
-    },
-    {
-      "title": "Intelligence artificielle | Comment les cyberpirates volent vos secrets les plus intimes",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbkZqN1pJUEVOb3hKUzc4X24tM1RCZ2pfWUNQNHF0NDU1bXE5QVBPQzFpYXVURkwzWHRWbTYyOG5LaktROW9SS0ozUkY4NzFhZWNaV29meHJ5QWhmdDF2QXpMTTY5SjNOMGRELU9BNmtWeThFYjBtcV96M3VMb2hrNGF4ME5jeDJQbGdMb0JxRlIwQ2s2SmczTjRiN2Jqc19jY1V2ZzYwRVY5b25mQTNvU2RVSDhVb0w3WWxQcVROeTNBa3E0MUVmUnNTX1VIQnN4ZnV0Q3czMkM?oc=5",
-      "source": "La Presse",
-      "publishedAt": "2026-12-19T13:00:00+00:00"
-    },
-    {
-      "title": "Médecin, école, justice : l'intelligence artificielle au service des Français selon Gabriel Attal",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjBJUW5iNEQ4elYwQVAxcmZ4UXpfVkV2ZXFreDdJc09nR0Q4M1g4T2I1OFZEVVVmWjNGNXpMQ1NsUjJqbnZtLTNIQ0YtclVoMTh3OFpUVS1GNkZmYkZIejdacUJablJISkFxdkNDRy1IQzZGc1VPaTB5X2MwUGh2VWhUc3JLQ19mOVlvWnA2T2paWnJwcTJqaA?oc=5",
-      "source": "attalpresident.fr",
-      "publishedAt": "2026-12-19T11:00:01+00:00"
     }
   ]
 }
