@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-19T23:12:47.620123+00:00",
+  "updatedAt": "2026-12-20T01:56:43.149974+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "«Je préférais ta sœur»… Quand l’intelligence artificielle décrypte l’échange entre Zidane et Materazzi",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORG1od3Nrb2tpc3Z2Q3FDTDl4SzZ0eEhPbGpFMmdyUUdvbExWZV81WG9qVDRWaG1MUnRXU2VPTjlYRnJ3RjhNYXhob2RiUDNsSGEwbXdrYXlSa0lqTmxkcXhTYS1fRHlQR0JsazEwc25oUUZveVUyUzZTc2ZEYUFEbFIyRVZ4MGN6U202QnFCX3NnX3R1VWhZck1DWmpIMVh0ajlsck91Y0NfVkZrNEd3dXdpaEF2dXVaRERSaHQ2cUF3QVY0SjZsU19Jb09YWmlCMXE3Zks5MmhRcVRKeEdPbjhIYw?oc=5",
+      "source": "Le Figaro",
+      "publishedAt": "2026-12-19T17:42:49+00:00"
+    },
     {
       "title": "Cadeaux de Noël : quand l’intelligence artificielle devient notre conseiller d’achat",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpwa1hqSkgzaXJ3Zml1V0gyUEo3VDZ0MlJScmlVQnBmVFBXUW0xc3VZQmZlYjVvNXAzNHprWnZ2eTFwRnRFcHUxZGxudzc2ZElfNkZqdEpLSlFIajlFdXpwbVdIdGRzWUJaOTVwLWxTWmdVcjNyQnZIOUFuS3dyVUQ0TlYzNWp0clFMdmU2blRQWXl2M3YzeWE4bktaaVlwRmZUNGV5bElmTXd2NkpjaVZtTHE4MHYtZ0NQbUwxRTBuZEd3S3cxdXJVa2FORjRDMngzZDYxQzN3aUVFUVBSM2NR?oc=5",
@@ -39,6 +45,12 @@
       "publishedAt": "2026-12-19T13:00:00+00:00"
     },
     {
+      "title": "« Formidable et franchement effrayant » : avec GPT-6.3 Astra, l’IA va-t-elle trop loin ?",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNem5BN0RFUUtZelhna0NzTlRHUW1qQ052amFmR1JvUWFmVy1Mal8xWXoxZzlTVWVOZzI5OEtGMnkwVGtLeTlSamdid2oweWo2Z3FLV1NtT01tQVE4R2F3amhlendWLTlXVGUtdmMyYV9mbFpHb2xlR190SmplUE9wMFN2T2ZxYW9LY1dUUHEzT0VscGRNaUpTRi1Ma1poVUdwRXdFdTFNdG5hRHFtYTBmcjJWUVppNnpwaVNJaGVNbUwyWTMzN1pnLUdUbEV6N0NxdVFBVWJ6OHVLZEhmb2EwSQ?oc=5",
+      "source": "Le Point",
+      "publishedAt": "2026-12-19T12:00:00+00:00"
+    },
+    {
       "title": "Médecin, école, justice : l'intelligence artificielle au service des Français selon Gabriel Attal",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjBJUW5iNEQ4elYwQVAxcmZ4UXpfVkV2ZXFreDdJc09nR0Q4M1g4T2I1OFZEVVVmWjNGNXpMQ1NsUjJqbnZtLTNIQ0YtclVoMTh3OFpUVS1GNkZmYkZIejdacUJablJISkFxdkNDRy1IQzZGc1VPaTB5X2MwUGh2VWhUc3JLQ19mOVlvWnA2T2paWnJwcTJqaA?oc=5",
       "source": "attalpresident.fr",
@@ -61,18 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcDRkeFdWMk55TmRYZHFPSEpXbXNJZ2pLM3poQ0hGT0Nwb2dBVzdodjNibFV4NVBsanY2c3RxYmN0SGF0MU12N2dsdzA1aFFIRW43N0hzTmEtZU9lQzlaLW1wRVJNRVBva2dBYXpFR0VSNjlDMHhlZFUzbFNwV051STJVcGxIWXBPdUl1QmNJVkF2eEZvSnBHb0JUX3VuX0hvTVVIOXlrR3J2S1dCOTlfQm1jQnBFYXN4N1V6ODBhWHRjSmdpN3piRFduY1BrQ21ITF9fV0J5S2VMdW5qTW4xUk9kbDBqNDJlSDF1M2NpTzJPdXNRRmVFTW1R?oc=5",
       "source": "Les Echos",
       "publishedAt": "2026-12-19T07:10:09+00:00"
-    },
-    {
-      "title": "Jouets dopés à l’intelligence artificielle : l'Union européenne appelée à renforcer les contrôles",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZGRZc0xCUE5RRklobENlQWpEVUFJSFlWV19iZkR6Zi1oZHJLcVZvUjJycXVDMVNMSlo5c1dreXhBckZsUlVaeHNqZ2hNaU4yWDk3bXpLUG8ydEZHRWZtOVdfaS1qdjdneEFsQVVGOGdlSi04aF83RHFweHFvYUdLMXFObkRHdXhadjdtSmxRc0Q2ckVJSkJBS19VbHF5VTM3T1BfTW8zV19UTnJ6WDNJd1g5cXhRdWEtZWVkX2xuc011cnZqb05UeGhCRWp6Zw?oc=5",
-      "source": "Touteleurope.eu",
-      "publishedAt": "2026-12-19T07:00:00+00:00"
-    },
-    {
-      "title": "Intelligence artificielle, GAFAM, datacenters… : l’Occitanie mise 62 millions d’euros sur sa souveraineté numérique",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbTJtVUZkVUxPVGI1VjNVM2IyanRqTnotd181WHRTN0VZSHF3T1BhNzFXaXZNMmYxcWpIZEhrSkZISy1STzhrWEdCYjF4TWtuYXRSMVptUDBYT1JaQTJoTGE1ZWpDYWluR182bmtBQ3JhRTB0eXowTlJDN1U1TG5YNDdYNzFiSlVNWG9NUzhSRnVuNDdFaFFoSWNYVE8zQmQzX21XOUNobDF2ekd3U3dOdHItNE5NN0FwR214dkpSbTZ5UXZWNV81dWRRVzVxVDZBOTNlSlk2SXdIcWtHbW1LS1pIZzRWNVVVT0VrVlpB?oc=5",
-      "source": "ladepeche.fr",
-      "publishedAt": "2026-12-19T05:31:00+00:00"
     }
   ]
 }
