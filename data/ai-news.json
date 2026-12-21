@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-20T21:22:03.116311+00:00",
+  "updatedAt": "2026-12-21T00:32:54.692887+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Tech, IA et géopolitique : le tournant de 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5",
+      "source": "l'Institut français des relations internationales (IFRI)",
+      "publishedAt": "2026-12-20T21:31:34+00:00"
+    },
     {
       "title": "Intelligence artificielle : un chercheur de Google claque la porte avant que la machine ne s’emballe",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZTB2WWdPaXpqWW56YlJmYnVYUWJmN1BldldKTGhBa0t1ZEZaNVdIcUxrbVZyQzJic3drMEdYNHVfV05LQlJuRVJzeFYxNnpwMUVEemJYZFh4TXBoYnI0R21UNkMzUXRILXhVZ2wtLUplU3BveTRDLVdVZWFyRUNyUEdPTU51Q3MyMzdwQ3cxOXVfX1dnZGlJRHN4QXh1LTlKaS1LMlBGUUs3OE9QVlNrVUU0ZVk3V2JLd2ZySVFTT3JTVWVXTEdsNmVMMEtJQ1VLdkdfZERiZmRqVnJKUlU0NUhRdXpfLTBScVVzYmZ0cw?oc=5",
@@ -15,16 +21,10 @@
       "publishedAt": "2026-12-20T18:15:00+00:00"
     },
     {
-      "title": "Comment l’intelligence artificielle aide à identifier des soldats « inconnus » sur ce monument aux morts du Grand Trou",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTXN3NmVPUFFPdExQb0RhX3ZJdV9vNjNHMmpGOS1lQmZqaFRUbFVXZ21aVjRmQUlObG1OMndfdmRaSl8xVFpRM2VhSm4xczdMbEZPZHlrTFRzWTJtWjhxUDlESTlxQmNEdEtpZkxyNUNibUg3cTNScXdpSHpFSGlFWm9vRHZLeVZITFlmY0tBSlpIbWl1NV82amc3eFp6NUFuOHVEWVFqNWlXNTlaNHZXYUZwYjlnMDY3ZkxNaTZpbzZuMF9QTElFZ0JsOHRfdUl0XzBiRW1USkFvREF0M2U2RFFFZ3RBdGV5TzhZMnRBZUY?oc=5",
-      "source": "Le Progrès",
-      "publishedAt": "2026-12-20T18:01:54+00:00"
-    },
-    {
-      "title": "Tech, IA et géopolitique : le tournant de 2026",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5",
-      "source": "l'Institut français des relations internationales (IFRI)",
-      "publishedAt": "2026-12-20T15:31:33+00:00"
+      "title": "Attention, danger: notre société est incapable de suivre le rythme de l’intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFFIOE53ZnVDWlRVTFR5cTBITGlxMFBFc3o5cXgtZHg3bmxSTkdaNVNnZm95NVRhcUV3RDZhemsyckhtazdJSjNaU2hVS1NHZF9MbXhSSDFjd3V4WmdNTlhkdzBVV0RqcURqYUQxeF9sVS1DcDdpTTZpU1MyWVhoSktaeGJBMVhKYjBTMVFlM25LYlpSZ2F6VzdFS0VrSkFySGw2YlBSRWkzOFlPNnA0VGtCTlozTjRMMWl1MXd0Wm52TXFjMnc?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-20T16:21:36+00:00"
     },
     {
       "title": "Pour l’intelligence artificielle, la Chine a fait le pari de l’open source",
@@ -69,10 +69,10 @@
       "publishedAt": "2026-12-20T05:00:00+00:00"
     },
     {
-      "title": "Et si l'intelligence artificielle échappait à tout contrôle ? \"Ce dont nous avons peur, c'est évidemment de Terminator\"",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPTjdFZ19BbkloZ1hMZWRFZGNOYjVpMFNkZklEVVd4YUFQXzFidE9TcEdpWmZsZzJOVldOUkplbnczaDFHX1cweHRWVmxKMWlTZnBGS3NVaHNmMTFEdWNIQTRGT0xvdDViSGV2Qmt1Y2pRRU5zSzRaeVdycHkzUlhwMEZjX2NDYWllOUZXMXk4WjdWRkJJaVZnQ0tQWmR5VVFwYUhVNHpCMmVpMEszSEhidnlBbmhqRTFJeUlGUS15SExWN0hmSzVQWE5ZZVdjVTUwaDdqbXczT29NQUhaa3EwVEVzdFJBRUQ1QVBkTnE4LWotVHdMWmhWYnFnV2VHVVAzcFZXOXhhcXRQMEpKRGV4aUwweEtsemc5eGpLY0o2dTVjV2EtcXQ1bkVMTXFMSHhk?oc=5",
-      "source": "La Libre.be",
-      "publishedAt": "2026-12-19T18:59:00+00:00"
+      "title": "Comment l’intelligence artificielle aide à identifier des soldats « inconnus » sur ce monument aux morts du Grand Trou",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTXN3NmVPUFFPdExQb0RhX3ZJdV9vNjNHMmpGOS1lQmZqaFRUbFVXZ21aVjRmQUlObG1OMndfdmRaSl8xVFpRM2VhSm4xczdMbEZPZHlrTFRzWTJtWjhxUDlESTlxQmNEdEtpZkxyNUNibUg3cTNScXdpSHpFSGlFWm9vRHZLeVZITFlmY0tBSlpIbWl1NV82amc3eFp6NUFuOHVEWVFqNWlXNTlaNHZXYUZwYjlnMDY3ZkxNaTZpbzZuMF9QTElFZ0JsOHRfdUl0XzBiRW1USkFvREF0M2U2RFFFZ3RBdGV5TzhZMnRBZUY?oc=5",
+      "source": "Le Progrès",
+      "publishedAt": "2026-12-20T00:01:12+00:00"
     }
   ]
 }
