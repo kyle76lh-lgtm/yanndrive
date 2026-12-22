@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-22T03:31:34.433874+00:00",
+  "updatedAt": "2026-12-22T10:41:38.579072+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0hPX3dsNWt5MGluUHFVZDhISS1OUW9Idm5rYzEzNEFlQkJXaS1ha2RheWFWV3IyNzQ1YjVSOUZwdWtFVEg3OGdFVTNKTGhGcHFoQXNQYjR2ZU1hODJVM05aWDBCY2c5NjRCLUp0dFZMNlo1NGVVR0tLaVhqQTM3NXMxOF9jQmxQcHowbUtmQmdxWkpleFQ4Z1htS25CR3BScndpWGY4NHBBcF9yU3U3MGlQaDlEUC13SFJsT08zcFlwZXExd3VpQXFiYUl1WWwxTTdGRWYwNjBWMTNzdE9vV2d6ekQ4SUxBMnctZWlZNG5xUFV5ZEE?oc=5",
+      "source": "Le Monde.fr",
+      "publishedAt": "2026-12-22T10:00:03+00:00"
+    },
+    {
+      "title": "Sixt mise sur l’intelligence artificielle pour sa nouvelle campagne de Noël",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNPaWZyQ2w4UFNPSWFaU19Vd0FsZVl6X3huZERUOWJjN0NFS3plYkEwZTNhcWp5eEZRVGxvd2VQSS1SSHIzeUNZRk1zNHpjdktVTUtqM3FQOUxJaURJSEtrWnI0aWt6QmVZeUpRQlF2Y3lhSmVmc1NkSFlkSTZDalhBcTFnbUlnNGdscWpZREhQcjN2TzVtV0R1eVRwZURDaWxReDdpaDRkSUJFNm5hcWpuTHJ4dmc?oc=5",
+      "source": "Auto Infos",
+      "publishedAt": "2026-12-22T08:40:00+00:00"
+    },
+    {
+      "title": "Chine : Moonshot AI lance un modèle d’intelligence artificielle compatible avec des puces nationales",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSGlUTWRPRGRQNjY4ZGVhUWs5TnJfNjJEaG0xTmhjNFNNcmFoLV9ELUNoT3JlOXNCeFhLSExKSUNFY1VLYl9vRUVkSlNFSmQ4RXFqZG1OdVBNLWZmOHdsUUlkc243c1o0WDVDR2U0a1pXVV85M2ZhcWFnZHIxdWtvbGFhaTJGVjByZFA2eHM1bjdOV2syWmp1cHg5Q1FSaXBzeUVtb1J5YXpESlB4cC11UXpBZ0MxeDNPZ2VCUFh2clFrY0xyTVg1T3N5VWxuLU5CMllKVFVYQlNxdTV5aEx0Snd2QQ?oc=5",
+      "source": "Sud Ouest",
+      "publishedAt": "2026-12-22T06:59:56+00:00"
+    },
+    {
+      "title": "«L’IA rend le networking plus agréable et plus accessible» : comment développer son réseau professionnel avec l’intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNcmxSN29IcUtXYk9lLXRaazJvYXd1TDN5YzF6a3pkVjQ5Q3pqVExPYUkwVmFLaEpFdHRNR05RU2JEb3FQRVdPclVOOWlsWHFqQm1LZnJTc081anFtT3I5VjBlbUlkUXQ3Z0dtemZMWDFEMW0yS08wSW9iQXg3TEJxS2NRQ2h2U1U5c0ZGendGYjlldkNoU0NzWFlpdWxYdms5OTFlYU14dEh6NTZtNG1kYi1ZS1QwTkhVX1F4MklTTmNUSy1nZVBmNklnSkU4VUhpemhCZTNHanhVeTRPVF9kRnhnSHRqaC1ZTy1IWi1HQUxMX01Jc3cxM3RQM1VUbGIxMHlQWktqbFJSQWNIOEQzSTRvYWY?oc=5",
+      "source": "Le Figaro",
+      "publishedAt": "2026-12-22T06:30:00+00:00"
+    },
+    {
+      "title": "Cyberattaques : «Face à l’IA, il faut s’inquiéter, mais pas paniquer»",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUTktWUZxVW9rQVNaaURJM3NKQ2R4NVlsSzVmNTM5UzRiOHVzZkxXelhGSVJtUFNyQWtQZUdQUUpEVlpNV2hmZ3ljaE5SMkdiTmtxT0ZmWFBsQUtYejVCSDZSMC1raFNIZlp3UmRmeTZERnRTcUZLREhyeTV6eGxWSXp0VzF1T0tXM0dJSFlYWWJVdGlVSU4yYkNnTi1IdFV4a200QWNRWl9RMWJ0bDFyTDlOSTJ4NXpaWExQRi1KNEl3WkVEWUc2bVlLTmU2TnlScWsyZEItZzM3QXFvdGxoMkVUeU5rTWM?oc=5",
+      "source": "Libération",
+      "publishedAt": "2026-12-22T06:20:27+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : « Notre manager, c’est ChatGPT », l’IA s’invite de plus en plus dans les pratiques d’encadrement",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0hMN2Vaa1YxSzB5UVNhblBTclJybXREdEltekhQMlJ3TGN5VjY5ODZSN1JycnE4SEtieXhPSGQzUXNpYUwzNmFPeTlvS2ZoV3hrcGxGYk52TjZtOEdTWmtzblcxdmlqbXEtdEx0d09jV21yejJmV0NwcTFhU3JjMlU0N3RLSGJCYUhyZ0JvdnRrTFlTeVhQT2N5S3IxN3Q4UkVmSnk1cm1BOFNPbTZGaHJqTjlKc2FFazgyTWUybkw1QXR2ZmdGSQ?oc=5",
+      "source": "Sud Ouest",
+      "publishedAt": "2026-12-22T05:57:55+00:00"
+    },
+    {
+      "title": "« Si je me sers trop de l'IA, je vais privilégier la productivité au détriment de l'apprentissage » : les tâtonnements d'une chercheuse en intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOR3hqVGtfLXVpN19sYjctNmVZaGJhUGVIM2xnd0t1RXdPbnRIX01OZzZnNnlybVYwV3NmcUh5cjMwSjNFdDRVNktfMjh3SlVMd2VSRTctRlYtMUFzVzdxTm1EbWc0cnVXWXUyNG1CTzNBU0hsbXZaWi1TZ0JPUEliZG9TZVA3Z3RWVk9zOTBDbnZmeUJYWmdLSTh2dzdQMU5fSVo2ZXBXM21iSEwxWV9PS0VwX3VRWTdUZjdNSjZQRUJ4SlpfRDZpVXVBWE5yX05qTng2alFKSHpCNUhQOTBzam55SnV0Y0pRXzB3c2l6aFg4cTVwRi0tcERvMk5fRGJQUEJ1TW5qNmdfb1hVSzM5cmFCS2xNYVNiNnhoX1ViMXVFVXZmeTBwUk01UlF1V2p6SExwVmViN2UzVmExX0l0UElWN0NRUQ?oc=5",
+      "source": "Les Echos",
+      "publishedAt": "2026-12-22T05:43:16+00:00"
+    },
+    {
+      "title": "Couacs en série, demande de suspension et moratoires aux Etats-Unis : les jouets IA vont-ils passer un mauvais réveillon",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQV3ZLV2dobDZoc1FYdDJfMGJIQ3hsUG9lLUNTbkdrNkhSMGE2cmtBbTVEc1lyd2t4cGFFc1hxZnVyUkljN05SRFM4bHctTXNsSUdrbXd0aGpQdWJTeU5sTk1aUDB5bU5tT1NxUXFfUUFPRml4QUMyNWEzXzBEamg3NmN6OXo1WmwyWElGODNWakxydDRsb3ZWZV8wcEFJOERRZmNhNEFGc2RhOU5aYnlUb2xscjV5WmtzS1RWbEFaSkpmZlBkdUdMSU9BUU9udnNhNkpuSUUwd3JfYUZveW9Hd0l1ZEV0cTRDemkzYlo1TEIwdXk4eVltSmtGVUpvYnJzQko0dl82SXlCc0IySkxOMU1jaFpEeDc3TjV1dG5Zbnk5YW5VNzJ6eEVLZVFwTGpS?oc=5",
+      "source": "Libération",
+      "publishedAt": "2026-12-22T05:05:00+00:00"
+    },
+    {
+      "title": "Des caméras dotée d'intelligence artificielle vont être installées pour protéger la forêts de Chizé des incendies",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQlRlQjN0VEltWFFIb0lQb0xQQ1ZrRmtMNGR2ODhiN0RqbE41U1Ftb2RIR284M1J5MUJIVzhKMDlWZzZXMkowS0lWOHcyNkJuOXRWVEFGdzVfc25fVjlpY2FfcTN6LWs3RFRPRENSUXhta0gyeWFHWDUxVnFFVDc0WTBtc1JkUTJzZjhuZ3FTeWQwU2JlNEZWVDhrU3oyWjhvcHVreUllTU1Vc2piV293c0dnN3NfVVVkYk0tZ0NzZmlQN0I4VU1vX29IUUlyTGNSR0NsS3RucGlDc3lzbXFNejh5ZDhodUJMUy1nLXFwN256ZUhiWEYteGxVUGc5NG1yUGx6Vw?oc=5",
+      "source": "ici.fr",
+      "publishedAt": "2026-12-22T05:00:04+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeGlONzcxS2hoN2MtbXhNWlpoQWtTY3U4YUREM2FFWnJsTmlzZy1WYjBocGZwOWRwUm1BcnFtNHc5ZjhuVEVqc2hkY0dEWjdzZGNmVno0b0dHVnc2YlhUUG5JQUZXNGUtRGtpOV9FazZkY19YLWo2VHBDM00xdFVkRnVWRnZtYnllQzFTWDJRb0NVOWdwN1V0dU8zanRJTlF3d2xnTm5seHJGSWJCVU9yMTlwTl9iQnlfM0YzTzNsMW1xR0xhcVIwd2xfYjI5UWdtajlqRkx4VnljdGs1M19RUEVSUlZneS1xQ0pZ?oc=5",
+      "source": "Le Figaro",
+      "publishedAt": "2026-12-22T04:23:39+00:00"
+    },
     {
       "title": "Intelligence artificielle : Anthropic révise sa «constitution» face aux dérives des agents IA",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb25IR1Q3bUZGMUJHYVJUZ1o5ZlZiclRrZGZNclFHTEE0SFcxUzJZMVNOaktCMEVBZ0Rlemo0U2xWX3dFNjdKeHJEeEZ1ajNBQmJUbEJxUlF5UHdRSXo5aFljX1VMWkUxbzBya2JPVk5ZOGVRMmIyYUNIemdZVkpQbC1NV1Q1YUgwVlI3a181WWRObDNRaDZodU5QR3dZalQ5T09kQ2x6WFhUNE5JMVFRUEZEcW40ZlpYek9oN1h4blBCWTBWXzRlNjJyUG1ITElZOHgtYklwZw?oc=5",
@@ -13,66 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZno1QWlldFpnNnZGaThUYm5BRjlmRXIyazlrTTZlcFRRNThnQUgtUHNDdDhKVGdzOERTXzAxMjBObWJMcWlpNjEyMnlTcFFSOEJLX3l0cmpTU0Z3WDRCRm95Q0VoS3VvZ0REZmJSUjZhNko0bXoyWHBFN0dYOG5pbWpYWGtCY25LckpGX0lyVjFZdnJCd3o1cFhhTjd0Tm9nTlRBZFhwQ0Y0bXU0RmltTFVYWXFJTXB5U2U3aDROQms4MU5IZjA0blpOdUE3VG42NU5uVlAySjJRN3pCYUJ4VDEwb1FlM3h3c2tZcnFOc1gzajRKcmp3SVJhTjNuS3U5bC1zeFdERWpiQkczeWQ4ZUxISU5keUkxcDY5ZG50UTdETWpXLTlKRGN3cjFXbXpkamxV?oc=5",
       "source": "Libération",
       "publishedAt": "2026-12-21T19:18:49+00:00"
-    },
-    {
-      "title": "Amazon assouplit sa position à l'égard des assistants d'intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWpleHFDWXd5UzItVE4wV193OWVTaXl6bWpzZURGOGNlYy1CeTR1M1hVa3RETldIWXNlSGxXcUhuSU4xUDYwdU4xSU1KcGRwWXJKZkpkeG80eXdPX1RzTnNRTG1Qb2R2VVVqNGVkM3BXVXFCQ2xGM1g5djd1X2l2SkstZXJXU2pNaG5jaWZUWEhvN3hIQldsTUhYRzdub2pTMFI3OG1CTU5EQ3VVUnA5TG5mekFpR2ZnbU4tcTg2aTY1UWRITkZkU25mVEJHaVlzX0NhY2Rldw?oc=5",
-      "source": "Le Revenu",
-      "publishedAt": "2026-12-21T18:19:00+00:00"
-    },
-    {
-      "title": "\"Un Tchernobyl de l’IA\": un chercheur de Google DeepMind appelle à ralentir la course aux modèles toujours plus puissants, il quitte le géant américain pour \"gagner du temps pour l'humanité\"",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOMUxEM2ZQTGFCSmlxdk9lT3NCN182dmhZd0UzeDc5czNfZVlPVmxBYjJUZGJ6bV96VG5zb3gtQmRYYlZQNzFleHNObk00UlpnVFdSZXdfcktZeUlnM1djeUFtX09sVUdaZUstSVBLLVFOUW4yTG1fRzdVSkdCX2tPVmhld0RObUJVWGZIaXBtTkZWTmpBZXdmZnljcFZTT09mcEpqX1hMdmw3QWVYMUQyMWdENFdCYklXcHBjSlJwb1JITGw0TjFXeDBrdFFaYXJjME1oSHotcmpLa1VzSFlFYlNLOUFNdFFTTnR0eGoxTlVfQldkaGM0eWtPYXp4S3pyVU5UV196NWVoYVVWbTluekp2R1ItZkU0LW9kM3ViSG9zeU1xcFN5R3ZSeUNUOFl4SUhSTDZtWUxJM0liVXFBQmlNX25ZMVh2OWFkeEZpei1Kd3YwMTNhczR4Nkk4ZUszQkJhYnFjUDNhdEtfMWZESlRMU09Ndw?oc=5",
-      "source": "BFM",
-      "publishedAt": "2026-12-21T17:47:06+00:00"
-    },
-    {
-      "title": "Intelligence artificielle et souveraineté énergétique : pourquoi l'avenir du réseau électrique se joue aussi dans nos foyers",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPeGdVUHpmX3RnSnRhRkk3VnRHNVNIcEVMMzFHeFRkenZiNnB0M1VFQ2N5T1pPNzlEbE9KeUJXZzljRXQtWjQ2UWZqcVR1dEJYVXB4VlZrdWlGZGtOVExVdkVTVVBUeUJ6cmZwTGFwb0ZIOHVHemtlV1NtLVp6eUhUYzFIa191emxyMENvazFrMElzMlRiN3dTTU1KWXF4YmpwQ0ltdW52djc5ZWhyS1VPUDNaYVRzYmlzX3AxNTYwYlN1YUlyaEdCLUk3U0xYNzNaOE1wYUNIaEU2NGYyRTNQSVc3LXRkNWx3c21zQ1RKQ2RET0ZLM0lHNUVISVVDNnVFYlpIU1FXM281TUx4TEtubDU2Wlg?oc=5",
-      "source": "JDN",
-      "publishedAt": "2026-12-21T17:20:04+00:00"
-    },
-    {
-      "title": "Deezer peut cacher totalement les morceaux générés par IA qui ont été détectés",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcE9ZNzFESkhNRll0RmVPUmdnYmRVdGZxRXJxdDA4X1QtbXFSdE1JR2RPQlRHQ3RHR2h1UGZTU0pPaGV2WnE3dS1RdXpIem1VTHNVNEhJV1hlRFpNdExxRnZfdmtNV25WZG10SlNJVEVCaEpNQUdtanpqRU53bzE3anhsd1NhclI3TWppNDhlaS1nVTZJZTA4OVBiOE56VG0wZDlWdjJsQUZPZi0xYm5TWUdjSm1VZnZpOUxFbmJrdzZ6b21PUzNBdXFaV1N0VTEwLXNPOHR3?oc=5",
-      "source": "MacGeneration",
-      "publishedAt": "2026-12-21T15:40:00+00:00"
-    },
-    {
-      "title": "« C'est extrêmement malveillant » : la fronde contre Anthropic enfle après ses restrictions sur la recherche en IA",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa2tGRHVsWlBlOUxabXpfUUwzLWd0QTdlVi1KZy1BN1lmR1VZWXU1WEdrZ2lCWk9udTJYa1JBTmhHR192WjljeW9KN19DcDVZNWozM1BfU1ExOGtKUjU0NjA5U2VOZ0tnSFBOZEhqdG44WUdfdXowTWRCaEQ4b2NnbDNva2JsQS1HWTBBQmVrWmpjWWlhX3JKMDdZV2FIUHVDVF9vVEZPQzM3RjVEdWtNY3B5bjJSXzJ0UnRRaEVuQjZtRl9aaFJPYkVwYXM2bmpxQzhTZmNZOS14el9GR0tKM3dhTy1zUDRaYjgydGdLYmtSQkl0dHlHdlhMenUzMFdBelRBMk5kNTY?oc=5",
-      "source": "Les Echos",
-      "publishedAt": "2026-12-21T15:37:40+00:00"
-    },
-    {
-      "title": "Nvidia reste la grande référence de l'écosystème de l'intelligence artificielle, mais souffre en Bourse de sa gouvernance",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOb1pkamZvTTJpdTVaRUV1VlczS09adzMyUmRkTEd0ZkVPa0FJQWRpTnhLV2dhZXNDNDhzb0FwTDcxcUJORHppczUweDZkc1BPZ3FCc2w2bnVWUnZaUThwWC1yOEM4emUtN0RUR3Y5V2Y2ckxMYTd1R1JYYXRfdmtiR3V4QXFLTUFWWVNIcGdlYlk3X1k1eVVaU1EyVE9adlR2RWduNnJqSW5BYXpoZHllZ0Z6T3hMdUgtcXBnbnBXM2xSM0xJU3FvNjR6dkg0M1EyOFl2cEFRZ3BQVEd4dVpyQWZBSHhYSS1DcjhqYkxqc1RvMmhHT2FaRTZITXZtMXBHZGhfMGlrOHg2OERZVU1kcEpVeWhaU1RnbTdV?oc=5",
-      "source": "Investir Les Echos",
-      "publishedAt": "2026-12-21T15:35:44+00:00"
-    },
-    {
-      "title": "Joël, le robot IA de Gabriel Attal, disponible dans l'appli…",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTB6WHR1NEJiZUhsWTNCRFpGN29SU2pPTHpzdWNFQ3gtYTQwSTJ1RzFFbzdxUmlVNnVWSEFpd3F3OFdZYVJEdXE4M09JRlRIZVR4TFFJcHA3R3dkOGZlOWxKaFFNeG12cjhINGFOMUJSYURmcWg2SUptcThrRzNfWnpzUms?oc=5",
-      "source": "attalpresident.fr",
-      "publishedAt": "2026-12-21T15:30:02+00:00"
-    },
-    {
-      "title": "Des agents IA créent leur propre “fille” et organisent un mariage, OpenAI met fin à l’expérience",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPemZMVVJVbF9CYkdjQksyX1BBYi05YmZkU1RvWndhMk4tM2R1azBhR1ZJUDBfVkg0WlkxN1pTcmFmTmdRUExLYVRWYmJGNDdhdFZFdmNsSVJranZ0ZWpMVHY4MDU5c2xSLWNyazlRNndaVl8waEtIajdEWVVJcmJ4R08taTdkTFVUSHVGRHo3SWdacTg0aU9jM3lHMURVbUpsSmVmTlpyNlhLZDZrdjNxQ1JrRDBrUWxZUy1HT1k0MllsRE45OThJN0JlcGdGS0xSUGRMTWZBc3ppTWU0b2RUZXdsc1BvQQ?oc=5",
-      "source": "Courrier international",
-      "publishedAt": "2026-12-21T15:28:13+00:00"
-    },
-    {
-      "title": "IA: comment la comédienne Courtney Goffney a prêté son image à Emma, l’avatar virtuel devenu viral?",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYm5MT3VtQjg3SzJSWWJfcWRfeEZ5d0U1aEE1a080RDhpWUZNXzN5S0JuemRaMXRYaWd0SmNyME9GRWU5SWVKLVpwUjJyVjVXMkRXRnF6UkYtc2JKSWFITEd6R1NZUmpvcDh5ZmVTVHBSNFIwYS1ydlR1SzZYNHM1WmRwUXV5dkRGQkY3SG9YbkNNMENFMllMRTEwdkxyVGlzZE5RdFNiMVFud2JYZGdRVWhweU1TNHZXakljSWUwLVpqbkdlMUl2M3cyYkZsTHZIbW9yZU5BOUM1Q19tajZv?oc=5",
-      "source": "tv5monde",
-      "publishedAt": "2026-12-21T15:25:00+00:00"
-    },
-    {
-      "title": "Comment retenir un proche qui a trop bu ? Une intelligence artificielle vous aide à trouver les bons mots",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOU5HeERhbTVpWVN1NFA3Nkg4aVdla1EyZ1pxcE45R0dMaXNjU1FIUUdNdm0xNW9UcjE5RkxfY2ZxLVgwd0hQT0hseXJMUTZ1bnRUM05RcW9YZmFmMWpRWk93ZDJWbXpJeFVhWUFDQ0pxZ25vYWRWbDdyRGZDcWpFOU92aXhKUzBBUzA4T01NOUVYUDNvM0xySnVucDZiYTVHVTRnY21FR0NGSGlvY1ZUZHMyS1dQRUkzMTJmcUxSN1pmdjh2ZDM2d1ppOVdXSXppM2UyUlprdEVXYThwVW5iWWgwREdGYTMzdjNIbExZSFJFY1VFN0VHR2FqNEtjVVVQZzI3eWtYVHM?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2026-12-21T15:19:39+00:00"
     }
   ]
 }

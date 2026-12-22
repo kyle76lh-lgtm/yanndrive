@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:31:33.575Z",
+  "updated_at": "2026-12-22T10:41:38.103Z",
   "source": "HAROPA",
   "source_endpoint": "ponts",
   "stale": false,
@@ -35,7 +35,7 @@
     {
       "id": "quinette_amont",
       "name": "Pont Quinette amont",
-      "status": "open",
+      "status": "opening",
       "latitude": 49.482983400000435,
       "longitude": 0.11654124993633143
     },
