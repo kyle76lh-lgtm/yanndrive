@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-21T22:43:02.052056+00:00",
+  "updatedAt": "2026-12-22T03:31:34.433874+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Intelligence artificielle : Anthropic révise sa «constitution» face aux dérives des agents IA",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb25IR1Q3bUZGMUJHYVJUZ1o5ZlZiclRrZGZNclFHTEE0SFcxUzJZMVNOaktCMEVBZ0Rlemo0U2xWX3dFNjdKeHJEeEZ1ajNBQmJUbEJxUlF5UHdRSXo5aFljX1VMWkUxbzBya2JPVk5ZOGVRMmIyYUNIemdZVkpQbC1NV1Q1YUgwVlI3a181WWRObDNRaDZodU5QR3dZalQ5T09kQ2x6WFhUNE5JMVFRUEZEcW40ZlpYek9oN1h4blBCWTBWXzRlNjJyUG1ITElZOHgtYklwZw?oc=5",
+      "source": "Le Figaro",
+      "publishedAt": "2026-12-22T00:54:41+00:00"
+    },
     {
       "title": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité",
       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZno1QWlldFpnNnZGaThUYm5BRjlmRXIyazlrTTZlcFRRNThnQUgtUHNDdDhKVGdzOERTXzAxMjBObWJMcWlpNjEyMnlTcFFSOEJLX3l0cmpTU0Z3WDRCRm95Q0VoS3VvZ0REZmJSUjZhNko0bXoyWHBFN0dYOG5pbWpYWGtCY25LckpGX0lyVjFZdnJCd3o1cFhhTjd0Tm9nTlRBZFhwQ0Y0bXU0RmltTFVYWXFJTXB5U2U3aDROQms4MU5IZjA0blpOdUE3VG42NU5uVlAySjJRN3pCYUJ4VDEwb1FlM3h3c2tZcnFOc1gzajRKcmp3SVJhTjNuS3U5bC1zeFdERWpiQkczeWQ4ZUxISU5keUkxcDY5ZG50UTdETWpXLTlKRGN3cjFXbXpkamxV?oc=5",
       "source": "Libération",
-      "publishedAt": "2026-12-21T19:17:00+00:00"
+      "publishedAt": "2026-12-21T19:18:49+00:00"
     },
     {
       "title": "Amazon assouplit sa position à l'égard des assistants d'intelligence artificielle",
@@ -67,12 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOU5HeERhbTVpWVN1NFA3Nkg4aVdla1EyZ1pxcE45R0dMaXNjU1FIUUdNdm0xNW9UcjE5RkxfY2ZxLVgwd0hQT0hseXJMUTZ1bnRUM05RcW9YZmFmMWpRWk93ZDJWbXpJeFVhWUFDQ0pxZ25vYWRWbDdyRGZDcWpFOU92aXhKUzBBUzA4T01NOUVYUDNvM0xySnVucDZiYTVHVTRnY21FR0NGSGlvY1ZUZHMyS1dQRUkzMTJmcUxSN1pmdjh2ZDM2d1ppOVdXSXppM2UyUlprdEVXYThwVW5iWWgwREdGYTMzdjNIbExZSFJFY1VFN0VHR2FqNEtjVVVQZzI3eWtYVHM?oc=5",
       "source": "franceinfo",
       "publishedAt": "2026-12-21T15:19:39+00:00"
-    },
-    {
-      "title": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQjZ2YzZKTWdjZTB5WHllRkM3UWVYakRaQmEwaW9jcXBibGRPTWt2RFFKM0dyN0NhZFdZcE9jb2ZjUWtsWVN2cmpZVVBacm90NG5FeXQ0VHFERXZFVjVuU0V1R09rM01tUEhlejJHRHhHODdNOWRuendKZmtSc01QelZUZ19OQW8ydlI0VEpXZDM0YTNQc1NDeWJ6b0pzY1dIYlJ0VnZWMlZ4LTdQOWl6QUhEN1BsQjN6Y2ZZOXloRjNMQTVwbDlLdVhaMTVNQXphTEkzcmI4OWRwZkZ3ME9TLWwtMUpGVUt3bm80aHk5ckFQYmd0UzNmR3k4Mjk4NTkxYXpYeHB5bU81bGlv?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2026-12-21T15:11:48+00:00"
     }
   ]
 }
