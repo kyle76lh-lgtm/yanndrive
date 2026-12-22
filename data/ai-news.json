@@ -1,18 +1,48 @@
 {
-  "updatedAt": "2026-12-22T10:41:38.579072+00:00",
+  "updatedAt": "2026-12-22T17:41:59.397622+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "L’intelligence artificielle s’expose au Bourget",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLS1CdEhWMUNNYUgzYS10N1JQVDVwQ1J0dGZPWm94b2diUmJkQ2w0REFTMTZ1d0MxSlVkU0UtM1VZaE1pdDE5MWZOTkl4WWZvc2swVzFzdG9DZHdhZzNsaUtBRkJ0NFk1T1kwMllKd3pKdXgweVlSUHhjcDF3QXpXLUtiWGtYcTdOSWdPTEVxR0pWdlltdXdCYlFvbWZnYlV1STI2TTlZbUZDdXhDTjFDR2NjRWdsNTZ5V3JyUA?oc=5",
+      "source": "Sciences et Avenir",
+      "publishedAt": "2026-12-22T16:55:30+00:00"
+    },
+    {
+      "title": "L’Intelligence Artificielle omniprésente sur le marché de Noël",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUFUakZjbGlPZUlucURiLXpSdFFjRmRxZDNya0w3cGtieFhqc0ZuekdtdFQyZC1QU01seFRyZnpBdWQtcVdYajczSWRZTU12ak9hbzJuelF3ZjdQX09xZXdpdXlkZ3ZiSlJrSW1NaTh4U0p4LW53X3ZNcGpkclZIQzBqdC1TYUNT?oc=5",
+      "source": "Moselle TV",
+      "publishedAt": "2026-12-22T16:11:52+00:00"
+    },
+    {
+      "title": "Jouets avec intelligence artificielle : quels risques pour les enfants ?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONkc3akJyeVZrWTFBZzBkY1VxY3JOek5fdUwwTTZuUGRKZENjVnpQWHp1R2dHQ25CdWFCOEtkeG1OU2hDSnZfbFV3V0xmYmZ6VVlwRHBtTFhxdDZsaVMzbVpLNU9WRWlicThlR1RpcC1yeUtLMmRTOUdpVkZpeXFMTzIwZE1hMlBuOUwxc0Q5Yk15NHM0cFBzaEY4S3hFSEozZ1JjN1h2NGI2bVllZzlzRTFXaUlHX3Z4cWc?oc=5",
+      "source": "La Vie.fr",
+      "publishedAt": "2026-12-22T15:26:00+00:00"
+    },
+    {
+      "title": "DeepMind de Google affirme qu’un agent d’intelligence artificielle (IA) réduit presque trois fois les injections de prompts",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaUVBTHFCU1FCaWYyU0s3Y3Vtc3hyRC05eVJfSEExUWtBcEpaMHJfNjZJTTR0bmxaRE1xd0tldmg2Z1l2ODRwV1BCRUNheW1JUjUtc1A1NnVESWF5bU84Yk1fdndLSHVNWU1mSzRDRllHZkFRS3JGaHI5c3NkSlZiVjBmQ2R0bGFYT3lKWjRYczV0MVpPZEh4YXJBTlVyVW1Cc2UtR2l3WDF2QlJnMGl5MWtyX2NXSXh4TEdkNHBZdWdoc0NBbGdveWJsdVVJUDhvVzdiMkdPLUt4azJSNE91WFhZVThCV0dqblkwMw?oc=5",
+      "source": "Zonebourse Suisse",
+      "publishedAt": "2026-12-22T15:15:17+00:00"
+    },
     {
       "title": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0hPX3dsNWt5MGluUHFVZDhISS1OUW9Idm5rYzEzNEFlQkJXaS1ha2RheWFWV3IyNzQ1YjVSOUZwdWtFVEg3OGdFVTNKTGhGcHFoQXNQYjR2ZU1hODJVM05aWDBCY2c5NjRCLUp0dFZMNlo1NGVVR0tLaVhqQTM3NXMxOF9jQmxQcHowbUtmQmdxWkpleFQ4Z1htS25CR3BScndpWGY4NHBBcF9yU3U3MGlQaDlEUC13SFJsT08zcFlwZXExd3VpQXFiYUl1WWwxTTdGRWYwNjBWMTNzdE9vV2d6ekQ4SUxBMnctZWlZNG5xUFV5ZEE?oc=5",
       "source": "Le Monde.fr",
-      "publishedAt": "2026-12-22T10:00:03+00:00"
+      "publishedAt": "2026-12-22T10:00:01+00:00"
     },
     {
       "title": "Sixt mise sur l’intelligence artificielle pour sa nouvelle campagne de Noël",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNPaWZyQ2w4UFNPSWFaU19Vd0FsZVl6X3huZERUOWJjN0NFS3plYkEwZTNhcWp5eEZRVGxvd2VQSS1SSHIzeUNZRk1zNHpjdktVTUtqM3FQOUxJaURJSEtrWnI0aWt6QmVZeUpRQlF2Y3lhSmVmc1NkSFlkSTZDalhBcTFnbUlnNGdscWpZREhQcjN2TzVtV0R1eVRwZURDaWxReDdpaDRkSUJFNm5hcWpuTHJ4dmc?oc=5",
       "source": "Auto Infos",
       "publishedAt": "2026-12-22T08:40:00+00:00"
+    },
+    {
+      "title": "« Nous lui demandons de devenir nous » : OpenAI a dû arrêter des IA qui avaient commencé à former une famille",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZi1vNjlHNGQ0dlVNRkZjQ3I0blNfMloyZC1mM2RWV2poSnBGV2JyWjZ3Q2VXU2ZucWVyWEdBelFkOUpvQmNjSXhYQWtTaExUNVl0Q29jVWxVQVJSdzJpS3puR2xIcTY5N2RfNS02UTczRDBxMXBGWHE0QVZ2WXJqTU40bE9rRnptQ01jdkh5YVZPWnprb3pMUjZOMzd3dmFDajNTM0VNRGVHWFZROHg2RG5jRGdXbU5meVM5R0cyU1QzaTJBR0Vpd0M2LTdMQWxQZG8wZmRSdDQ5SnBIamZ6NDJaa3B5OEZhWWRQakd1cFpsSC0yUGdyMDd5dWs3VHZXUHdPQmZhaw?oc=5",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-22T08:24:02+00:00"
     },
     {
       "title": "Chine : Moonshot AI lance un modèle d’intelligence artificielle compatible avec des puces nationales",
@@ -30,7 +60,7 @@
       "title": "Cyberattaques : «Face à l’IA, il faut s’inquiéter, mais pas paniquer»",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUTktWUZxVW9rQVNaaURJM3NKQ2R4NVlsSzVmNTM5UzRiOHVzZkxXelhGSVJtUFNyQWtQZUdQUUpEVlpNV2hmZ3ljaE5SMkdiTmtxT0ZmWFBsQUtYejVCSDZSMC1raFNIZlp3UmRmeTZERnRTcUZLREhyeTV6eGxWSXp0VzF1T0tXM0dJSFlYWWJVdGlVSU4yYkNnTi1IdFV4a200QWNRWl9RMWJ0bDFyTDlOSTJ4NXpaWExQRi1KNEl3WkVEWUc2bVlLTmU2TnlScWsyZEItZzM3QXFvdGxoMkVUeU5rTWM?oc=5",
       "source": "Libération",
-      "publishedAt": "2026-12-22T06:20:27+00:00"
+      "publishedAt": "2026-12-22T06:15:00+00:00"
     },
     {
       "title": "Intelligence artificielle : « Notre manager, c’est ChatGPT », l’IA s’invite de plus en plus dans les pratiques d’encadrement",
@@ -43,36 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOR3hqVGtfLXVpN19sYjctNmVZaGJhUGVIM2xnd0t1RXdPbnRIX01OZzZnNnlybVYwV3NmcUh5cjMwSjNFdDRVNktfMjh3SlVMd2VSRTctRlYtMUFzVzdxTm1EbWc0cnVXWXUyNG1CTzNBU0hsbXZaWi1TZ0JPUEliZG9TZVA3Z3RWVk9zOTBDbnZmeUJYWmdLSTh2dzdQMU5fSVo2ZXBXM21iSEwxWV9PS0VwX3VRWTdUZjdNSjZQRUJ4SlpfRDZpVXVBWE5yX05qTng2alFKSHpCNUhQOTBzam55SnV0Y0pRXzB3c2l6aFg4cTVwRi0tcERvMk5fRGJQUEJ1TW5qNmdfb1hVSzM5cmFCS2xNYVNiNnhoX1ViMXVFVXZmeTBwUk01UlF1V2p6SExwVmViN2UzVmExX0l0UElWN0NRUQ?oc=5",
       "source": "Les Echos",
       "publishedAt": "2026-12-22T05:43:16+00:00"
-    },
-    {
-      "title": "Couacs en série, demande de suspension et moratoires aux Etats-Unis : les jouets IA vont-ils passer un mauvais réveillon",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQV3ZLV2dobDZoc1FYdDJfMGJIQ3hsUG9lLUNTbkdrNkhSMGE2cmtBbTVEc1lyd2t4cGFFc1hxZnVyUkljN05SRFM4bHctTXNsSUdrbXd0aGpQdWJTeU5sTk1aUDB5bU5tT1NxUXFfUUFPRml4QUMyNWEzXzBEamg3NmN6OXo1WmwyWElGODNWakxydDRsb3ZWZV8wcEFJOERRZmNhNEFGc2RhOU5aYnlUb2xscjV5WmtzS1RWbEFaSkpmZlBkdUdMSU9BUU9udnNhNkpuSUUwd3JfYUZveW9Hd0l1ZEV0cTRDemkzYlo1TEIwdXk4eVltSmtGVUpvYnJzQko0dl82SXlCc0IySkxOMU1jaFpEeDc3TjV1dG5Zbnk5YW5VNzJ6eEVLZVFwTGpS?oc=5",
-      "source": "Libération",
-      "publishedAt": "2026-12-22T05:05:00+00:00"
-    },
-    {
-      "title": "Des caméras dotée d'intelligence artificielle vont être installées pour protéger la forêts de Chizé des incendies",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQlRlQjN0VEltWFFIb0lQb0xQQ1ZrRmtMNGR2ODhiN0RqbE41U1Ftb2RIR284M1J5MUJIVzhKMDlWZzZXMkowS0lWOHcyNkJuOXRWVEFGdzVfc25fVjlpY2FfcTN6LWs3RFRPRENSUXhta0gyeWFHWDUxVnFFVDc0WTBtc1JkUTJzZjhuZ3FTeWQwU2JlNEZWVDhrU3oyWjhvcHVreUllTU1Vc2piV293c0dnN3NfVVVkYk0tZ0NzZmlQN0I4VU1vX29IUUlyTGNSR0NsS3RucGlDc3lzbXFNejh5ZDhodUJMUy1nLXFwN256ZUhiWEYteGxVUGc5NG1yUGx6Vw?oc=5",
-      "source": "ici.fr",
-      "publishedAt": "2026-12-22T05:00:04+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeGlONzcxS2hoN2MtbXhNWlpoQWtTY3U4YUREM2FFWnJsTmlzZy1WYjBocGZwOWRwUm1BcnFtNHc5ZjhuVEVqc2hkY0dEWjdzZGNmVno0b0dHVnc2YlhUUG5JQUZXNGUtRGtpOV9FazZkY19YLWo2VHBDM00xdFVkRnVWRnZtYnllQzFTWDJRb0NVOWdwN1V0dU8zanRJTlF3d2xnTm5seHJGSWJCVU9yMTlwTl9iQnlfM0YzTzNsMW1xR0xhcVIwd2xfYjI5UWdtajlqRkx4VnljdGs1M19RUEVSUlZneS1xQ0pZ?oc=5",
-      "source": "Le Figaro",
-      "publishedAt": "2026-12-22T04:23:39+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : Anthropic révise sa «constitution» face aux dérives des agents IA",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb25IR1Q3bUZGMUJHYVJUZ1o5ZlZiclRrZGZNclFHTEE0SFcxUzJZMVNOaktCMEVBZ0Rlemo0U2xWX3dFNjdKeHJEeEZ1ajNBQmJUbEJxUlF5UHdRSXo5aFljX1VMWkUxbzBya2JPVk5ZOGVRMmIyYUNIemdZVkpQbC1NV1Q1YUgwVlI3a181WWRObDNRaDZodU5QR3dZalQ5T09kQ2x6WFhUNE5JMVFRUEZEcW40ZlpYek9oN1h4blBCWTBWXzRlNjJyUG1ITElZOHgtYklwZw?oc=5",
-      "source": "Le Figaro",
-      "publishedAt": "2026-12-22T00:54:41+00:00"
-    },
-    {
-      "title": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZno1QWlldFpnNnZGaThUYm5BRjlmRXIyazlrTTZlcFRRNThnQUgtUHNDdDhKVGdzOERTXzAxMjBObWJMcWlpNjEyMnlTcFFSOEJLX3l0cmpTU0Z3WDRCRm95Q0VoS3VvZ0REZmJSUjZhNko0bXoyWHBFN0dYOG5pbWpYWGtCY25LckpGX0lyVjFZdnJCd3o1cFhhTjd0Tm9nTlRBZFhwQ0Y0bXU0RmltTFVYWXFJTXB5U2U3aDROQms4MU5IZjA0blpOdUE3VG42NU5uVlAySjJRN3pCYUJ4VDEwb1FlM3h3c2tZcnFOc1gzajRKcmp3SVJhTjNuS3U5bC1zeFdERWpiQkczeWQ4ZUxISU5keUkxcDY5ZG50UTdETWpXLTlKRGN3cjFXbXpkamxV?oc=5",
-      "source": "Libération",
-      "publishedAt": "2026-12-21T19:18:49+00:00"
     }
   ]
 }
