@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:41:58.796Z",
+  "updated_at": "2026-12-22T22:28:46.433Z",
   "source": "HAROPA",
   "source_endpoint": "ponts",
   "stale": false,
@@ -7,7 +7,7 @@
     {
       "id": "pont_rouge",
       "name": "Pont Rouge",
-      "status": "closing",
+      "status": "open",
       "latitude": 49.48786616400208,
       "longitude": 0.18626335038474393
     },
@@ -21,7 +21,7 @@
     {
       "id": "pont_7_bis",
       "name": "Pont 7 bis",
-      "status": "closing",
+      "status": "open",
       "latitude": 49.4966612525715,
       "longitude": 0.19706728134482937
     },
