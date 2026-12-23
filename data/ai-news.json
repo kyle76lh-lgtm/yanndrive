@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-23T02:48:29.627219+00:00",
+  "updatedAt": "2026-12-23T09:13:05.502212+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Narcotrafic: les mineurs toujours plus impliqués, recrutés parfois par l'intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYlEyeDFrWk1sNWNiY2VsUWh4X2oxd1dmcEJRV0FQZ2xfbzhNbnhWVTIyX0E2YnlhVGJMQUdwQlpZbUdqY21UYm9yMHFyMkdRbXdJbkREd3NKdXhZWF90OTZ5ODJUVEFXM2tPNC1NUU5qWG9sbHowTWt6RjA4b2R6Q04zcVQtOGRldm5MLUJtOUJvWWRFWFRKQVdfWlZLbUhjNFBZaDd5aTVNQ3NZOWFIVUVESkp5T1BNTmYxcU1JSUVnVWk2blo0Nk12X1BZNEx1TXVPci0yUEFxQVJEaGlycGV6TnZZZXNjSEx6dWc3V2xoOTFPWFloOA?oc=5",
+      "source": "RMC",
+      "publishedAt": "2026-12-23T06:15:23+00:00"
+    },
+    {
+      "title": "ArcaScience lance son IA prédictive",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUl1ci1heUdCY1ZtQkNBNHBFeWJORF9xWUVnMWpZb19zYlZqN1psNDhyYWt1dmhNaTdaTmRwSnlVSno2ZHpsalZBODdMTy1CcFJUYzZEcENIbTlsLWpnbnJudFdqSzRyLVlRdUhvMnJjYkw3dW45Tnh0THF6cmFSbUFsTEUxSmdZdDBPSXBIUHNMN2diZEE?oc=5",
+      "source": "ActuLabo",
+      "publishedAt": "2026-12-23T06:00:00+00:00"
+    },
+    {
+      "title": "Le bon, le mauvais et l’intelligence artificielle (IA)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkRacXRPcWxoQS1mT2dUUnNYNUJiOVV4VHhodkk4T1ptdjBEc1pqTWZ5a1BhdnNTSk01dFBoYnFQTGtQd2Q5b2pxaVFXX2dLQm1rZzZXVUZSNzZBNElKcno2TmQtcG5EN2VVd1Q3d185T21CbThGZWJQY1VxS2xRelJ0Z0ZLWHJlNE9JWlBMeFoySkI4ZkNPUk1XNlJJazJXVS1XS0RBMWNsem9QeDB2c3J3?oc=5",
+      "source": "Zonebourse Suisse",
+      "publishedAt": "2026-12-23T05:38:12+00:00"
+    },
+    {
+      "title": "«À l’image de l’humanité, pas toujours très belle» : les retraités méfiants face à l’intelligence artificielle à Alençon",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUjZTR1p6dV80bjdGamdCM3BPUFVWY0hxbV9KOWUyQVA0VDBVS2ZkMTVtTkZXeW05cWxzVFZIZFFJaVNwU3pPdmdpaFljalpNcF9qZmt1WjRWVVQzdXQ5bGh6aEtnX01Md0V5c1lydC1zc1g5SnA3bFRBQ3diNHU1NHMxbGp5b2JrMVVmY1BMck1zRjh2MDhHUk5YS3Z0WHJCMFlJWnMyaHFFU0U4U2RNbnZoY3plZ2NUOXc2TGpHTDB1elVXOFlmS2d6QzFNdEJfak1xZGVnbWladmVfVVYyTUxIUzZBNjlYWlRYdFdsa3JaM1FVbEM5ZnJ3?oc=5",
+      "source": "Actu.fr",
+      "publishedAt": "2026-12-23T05:16:02+00:00"
+    },
+    {
+      "title": "« L’IA est une drogue dure qui met en péril les soubassements de nos sociétés »",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQndMckpXYXZNTDc4bnFqTlprRUp3N1o4YkNvTnc4TF9yMWpaUGU4ZzFLQ1dqMmdmc3Vicm1wXzFyb2VXZklRbi0ybnhjTGp5YTlKa2lNQjlHYTBfbXVieWhjd3hhZk1LOGlNOEJ3R3RKMW12ZWJXWExkUnd3cmVaSElCYjlvT1Z1NWpxNG9KQ25IZ05OWERlNU00d1dOX25aOXJiWjZDWV9jSWFqYmNFb2NFYTRDcmJJblhXcWpWZWN0aGpVUHdRSTdSeUpHc01Kclk2UDg5ZHo?oc=5",
+      "source": "Le Monde.fr",
+      "publishedAt": "2026-12-23T05:00:10+00:00"
+    },
+    {
+      "title": "Les prédictions 2027 autour de l’intelligence artificielle semblent délirantes, mais il faut les prendre très au sérieux",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmhQbnVRTkFRTzNrYnVRMENkMDNiZEhIdnVObUk5MHFqamIxalNXWGo4UVY3TGI5SGdib25sWGlSU1FtU0hfMVM0bmpVN2J5NVpBVW91ZUUtLWxmNUhBblhiaU5veVZ3RnlyRWhaQVFZb05pdVFjOUpWZU80eGdMTHZhOF93RDd5WXJwVTZFSVd5cjFOMVZzakI0eHNDTkduQ3NyUl9oNWN3em9nRFZUOXhScHFBMmVxZlFSYzB5RUlHenpxNk54ZW9jRU1sUVJVVktmQm1yc2JSVmFIVzNNR3F0QV83eEExUDUzMlV5R1lwN3hUOF9HWWhNbmVjajZQelM3ag?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-23T04:30:06+00:00"
+    },
+    {
+      "title": "Autour de l’intelligence artificielle, le risque d’une gigantesque fracture numérique se dessine",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ3JWeHZDa3lhWkt0NnRHUzNTWHM4WnRsWmNSbzkyYlZneGhlNzFabUJtVjZCMVdDaFBmNGJnSUVNbmdzQllUS0E3SnZxWElCVHdmcXFjWlIzQUhwTV9lTWxKdFdSS0FQYU8zU1lpYUtYODJyb2oyM05mQlRCa0VOdEdDbEVTc3phQ1dHTjMxb3Z5a0o1eS1jNjdoSk5aS2ZadTd2Rkd6dXYtVllyOUdYUXN0YmFqd29hSnNZR3NzNUJjak15bFVLaG9PWFVyVExYczVPeQ?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-23T04:30:06+00:00"
+    },
     {
       "title": "Fiche pratique : l’intelligence artificielle peut-elle justifier un licenciement économique ?",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDlGaHdPM2hzQnlGd3JNYy1lYlBZTVlvc2dkYldmb2U3M2VzZHVmNHFjdmpYTWRNZy15aFowNm9DcEpQNFFHcUpSbkIwcnpYMWU5RDMyVkIwQ1NiM3Q5dC00bDU5YVVRVWt1VnpmbU92SVV4QTVrcHVqemdMN2hQMmhMby1CZm51em9rUmVDYlVTUG9jMFAzcHhpM1dpaDk3OXFSMXROdlE5VUtNeFVOSGpkQzZpSjk5aEE?oc=5",
@@ -29,50 +71,8 @@
     {
       "title": "Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdktLYnMzUGNjaVpHU2VUV1M5aGhjVlp2dEJVYmZFYXg0NkRqY1F1ZmRBdFdESXpnMlIyRmtncV9EZzNGWHhHcXR3OTFtSjU5ZDc4RFFLbEh0NjFibzR0UFg3c2ZoWVVUQkkySWNzc2FCM1NGVDkxZDlFMExmLVR2N0dUSmVsZWFzVDU3bVd6aXJzMGo3UC1tUmdJX0xYUkdxaEc1NDRBNHBKQ0FoMDE3d2hpdmY5dF9ac0hrRmt6RkFMNEN3eVNxdk5lQVY4aEJydDZsVzhYMjZsczl6b1BENjZVSGE4MWN6TXhsYXV2ODJpaEZ4RVBZOUNpNll3c1ZMMGJ1MVVibkEtV1NpYjlySTMxaGRvOWpvQWxnQ0hn?oc=5",
-      "source": "franceinfo",
+      "source": "Franceinfo",
       "publishedAt": "2026-12-22T16:41:33+00:00"
-    },
-    {
-      "title": "L’Intelligence Artificielle omniprésente sur le marché de Noël",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUFUakZjbGlPZUlucURiLXpSdFFjRmRxZDNya0w3cGtieFhqc0ZuekdtdFQyZC1QU01seFRyZnpBdWQtcVdYajczSWRZTU12ak9hbzJuelF3ZjdQX09xZXdpdXlkZ3ZiSlJrSW1NaTh4U0p4LW53X3ZNcGpkclZIQzBqdC1TYUNT?oc=5",
-      "source": "Moselle TV",
-      "publishedAt": "2026-12-22T16:11:52+00:00"
-    },
-    {
-      "title": "Peluche dotée d’intelligence artificielle, le jouet qui inquiète",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmduWk9qdE5NX3BfbzA0RHA4STZiNWxYdndzUzJNZTRyYVF6Tzc5N3dWaG5uV2dWUWRrejdFdmdlR1RjRURnaG8xX0pkOE1JeFFtb2x0VXdvRHZKQS1FejN3VXZzcV9XT0tyd0d2a2d1c1pxVGRCTnJVeVctQlpZTzFCeVlxVndnQTB2eEpmSE1zRUJyLU1uMUdpWnV2aHlL?oc=5",
-      "source": "Tout Bayard Jeunesse",
-      "publishedAt": "2026-12-22T15:37:04+00:00"
-    },
-    {
-      "title": "Des plaintes en quelques clics : comment l'IA menace d'engorger la justice",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVjJYVzBVOVE3VDlCSGY4NW5lTHhNREl6N3ZnTEpzdmxxWmUyM2RpbHdqa3piZUViVEhoM3Y0amxFX2l4MzJpblpseVU5YTBLbkhMQVNDcGd6bEd6aWNFUWlmbi0tSElIcVdXWllScC1OcndWNElSRGdvSEpLRUVfSC1MRTN5TU5tYXducC1KOUJtRjZZbnIzR3lLelVsa01vMUlIbVBXZ1pDUkxIYkNyOGtGd2hyR29BQU5YRFFNOG1kR3pMaG1JV2xkdHRiYVZOTXVHVmxjWQ?oc=5",
-      "source": "Les Echos",
-      "publishedAt": "2026-12-22T15:31:16+00:00"
-    },
-    {
-      "title": "Jouets avec intelligence artificielle : quels risques pour les enfants ?",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONkc3akJyeVZrWTFBZzBkY1VxY3JOek5fdUwwTTZuUGRKZENjVnpQWHp1R2dHQ25CdWFCOEtkeG1OU2hDSnZfbFV3V0xmYmZ6VVlwRHBtTFhxdDZsaVMzbVpLNU9WRWlicThlR1RpcC1yeUtLMmRTOUdpVkZpeXFMTzIwZE1hMlBuOUwxc0Q5Yk15NHM0cFBzaEY4S3hFSEozZ1JjN1h2NGI2bVllZzlzRTFXaUlHX3Z4cWc?oc=5",
-      "source": "La Vie.fr",
-      "publishedAt": "2026-12-22T15:26:00+00:00"
-    },
-    {
-      "title": "Jouets à intelligence artificielle : pourquoi cette psychologue du Puy-de-Dôme les juge “dangereux” pour les enfants",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbHVuOTc1LVlsX2xfemx3RUZzNGZ5amJySF9OSXlVZG1XNFc2Rk54aWZRNDdULWVKNjVkYnVscllXbVRxV0xxQWxtZWRaX3lBSm5WUElWeWxmZU5lem5CYllta1R6aXh1TUpyZVl1Vk5lcnhtN1NCSTk3MWpHblVDeG1FYlIzYmQ5NG94MUxfamotMUJsVGtIdGRlTnY4MTdiRXh3OEpBWWhtSkxBcThzTVIzTDJjYTlVWEYtZWVCN0hkUTUzWkZnNFpyZVN6QkVEc1NHenNENVpWQ0FtV05PcHNpeVNsMkM1TXhnNmFpek93dS1CRkxJMWV3MTBCOG9aU1FTSXZDSFZsbnpfeExB?oc=5",
-      "source": "La Montagne",
-      "publishedAt": "2026-12-22T15:03:00+00:00"
-    },
-    {
-      "title": "Les cyberattaques se multiplient contre les banques françaises et l'IA pourrait aggraver la situation",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUGdDVENEVnhadS1KeEpwbm5DbWdRWW5MdzNyd1pMN1BKOUJIb3BOWjVGOEVJTkNPcXJ0QUJOTFZSWHJONmtsc0xES3RXYjFhQ0VSZkNPSmVEMG5BRUp2WnVyOVpNRnB3ZDRVV1J2ampUS3NuTmxYMjZlei1kdXpmRjhiRmVrU2ltMTlQdVJ5MkRrUmRpTlJTUF9mV1hsbW1rc3U2dk14VWtHNTlrNV9yOFR6UFpDVFlXak9WdFlpcXU2QmFHenlpQ0c5b2xNNDYzNUZV?oc=5",
-      "source": "Siècle Digital",
-      "publishedAt": "2026-12-22T14:27:52+00:00"
-    },
-    {
-      "title": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0hPX3dsNWt5MGluUHFVZDhISS1OUW9Idm5rYzEzNEFlQkJXaS1ha2RheWFWV3IyNzQ1YjVSOUZwdWtFVEg3OGdFVTNKTGhGcHFoQXNQYjR2ZU1hODJVM05aWDBCY2c5NjRCLUp0dFZMNlo1NGVVR0tLaVhqQTM3NXMxOF9jQmxQcHowbUtmQmdxWkpleFQ4Z1htS25CR3BScndpWGY4NHBBcF9yU3U3MGlQaDlEUC13SFJsT08zcFlwZXExd3VpQXFiYUl1WWwxTTdGRWYwNjBWMTNzdE9vV2d6ekQ4SUxBMnctZWlZNG5xUFV5ZEE?oc=5",
-      "source": "Le Monde.fr",
-      "publishedAt": "2026-12-22T10:00:01+00:00"
     }
   ]
 }
