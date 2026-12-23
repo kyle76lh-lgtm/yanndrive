@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-23T16:39:40.175354+00:00",
+  "updatedAt": "2026-12-23T21:35:05.139055+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Les IA, pas aussi neutres qu’on croit",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGRhZ3M3cnBmYjNBMHdNN0VDU1Z1TlkxQWZpbDUwcjNyUmRHUnAyMTJWQTJEcEdGeVE0UmhlV0JsWmJDY0g0OVRROEtnX3kyNTFvSS1ENHBmeDJReW1CanNSUFUyRW5qSzdWVTdBZzZFQk9xMFhnUXVKWS1NdWpoRzVPMnFIM09xWFlN?oc=5",
+      "source": "Le Courrier de l'Atlas",
+      "publishedAt": "2026-12-23T19:36:32+00:00"
+    },
+    {
+      "title": "À l’heure de l’intelligence artificielle, quelle place pour les animaux ?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkV6TmZ5NGxSSlI4X3hSWFJZTnd4aTRUY2xscGtsa0VQWTdOajl4Y0FWV0lyT3VGSmgzYUpqckItQUpnekYzNXFwQWd5ZWVPbkdyQTVTb2hRZXMxSkFGUGVOTEpENjdiV240eGlyal9iNUUxdjRsX3VfMkxROTNsN0t2dkluajhKRXNzOV9vc3cwRmV1LW9XWg?oc=5",
+      "source": "Savoir Animal",
+      "publishedAt": "2026-12-23T19:07:30+00:00"
+    },
+    {
+      "title": "L'intelligence artificielle révèle les failles du financement des reconversions",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0FtLVZ4a1FGbUUxZTU3b2tHUlF1MGh1VXIzUGZqLXB4WTVueEFBdERNUzNrSHE4UEpGLWNuYXNhNFJFSlRrVVBtUHNNZjlWXy1uYlFkRm9zYVdUVTE4VFZBQVRzQ1NRTUlPcGd5RkN1QlpYa2Jia3hNTGVsQkROVGtjNGNkNGNxQWlFNmFXdTlHVWVHbGlXWU93V0lZVzVLeXFfN1plSHNIRVRxcXl3MkZVTTBWUlFoODVOZVFHRkpjZDJ2YVpEeWdwMWQ4bWh0?oc=5",
+      "source": "Alliancy",
+      "publishedAt": "2026-12-23T16:39:10+00:00"
+    },
     {
       "title": "L’IA trouve les failles, mais les éditeurs devront les corriger plus vite",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRGMzZXJUWjhiTjR3YTJpM2U2elZHYkdNWW9BaGNEYTZWUE1vS1Nqc1BoTXVqRk1ZbkNWdDhweGFLeHNsZzN6N2VuSzZtVWRUeERJYXc5bmdpV0VpZEw4OEhZUWNVRS1GaUNTS0dEOEFmSHJReHplYVpnaGl2ZzJuZHlRc3d3V3R1Unc?oc=5",
@@ -15,22 +33,10 @@
       "publishedAt": "2026-12-23T13:56:33+00:00"
     },
     {
-      "title": "Les IA, pas aussi neutres qu’on croit",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGRhZ3M3cnBmYjNBMHdNN0VDU1Z1TlkxQWZpbDUwcjNyUmRHUnAyMTJWQTJEcEdGeVE0UmhlV0JsWmJDY0g0OVRROEtnX3kyNTFvSS1ENHBmeDJReW1CanNSUFUyRW5qSzdWVTdBZzZFQk9xMFhnUXVKWS1NdWpoRzVPMnFIM09xWFlN?oc=5",
-      "source": "Le Courrier de l'Atlas",
-      "publishedAt": "2026-12-23T13:43:30+00:00"
-    },
-    {
       "title": "France services – Élection présidentielle – Intelligence artificielle",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHZqQmNVX3kwR3hRaG1aTTY5X3NMMDUxOGRHQ3JyY0hvZ1JDNUpWbWNQcW0teG9aV3JqVEk3N2RRV1FvbUNZZk5RMEJpSTdqRkpjODVDOGxqM1RVLTgxVHg2LTJFd3c4RlM3RGQ0OG5WbUFhUmI2ZjlaNkRlbjgyNllCbzFSSHF4RWladnF4UVU5eE5kMXFkTzZQa1pmVnpTR1d3?oc=5",
       "source": "Acteurs Publics",
       "publishedAt": "2026-12-23T11:16:36+00:00"
-    },
-    {
-      "title": "PERSPECTIVES 2027 : l’intelligence artificielle (IA) et les taux donneront le ton - les analystes attendent un record du Dax",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTWp0N0ItUnhENXhpSklBR19lbG8ydnhRYlNuS3VfcGU4OTB4bExSUi1jNHFoR29yTllVenQzTC02Sk02ZmF1X0Z5QWp1dDgzRkVFMkVWTnBkY2M5T0hta0wzNURxVGRQWE8zSGNDV2R3Y25uSjhJbGNaYU5DNkF1QmhhX0NNVXpNdFdqMDdJRkxsSGZTU1FTb1F3TnJUbnRDTDBFTDQ0SF9wbkRCX3VPeUJYMm92aGJoeGtnUnRoallqMnBRbFV1S19RVFp6c280V3RsT1lDUTBYSDFSUUF0QlgwRkI1QXM?oc=5",
-      "source": "Zonebourse Suisse",
-      "publishedAt": "2026-12-23T10:25:19+00:00"
     },
     {
       "title": "L’actrice IA Tilly Norwood, \"la prochaine Scarlett Johansson\" qui devait conquérir Hollywood, n'a toujours pas décroché de rôle",
@@ -51,6 +57,12 @@
       "publishedAt": "2026-12-23T08:04:31+00:00"
     },
     {
+      "title": "Intelligence artificielle : quel avenir pour le métier de community manager ?",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmNxSUd5Q0huNjhlX1FWT2ZfNnVvbG83b0pJMHh1dWM4YW1SVmI5dVA1cGM1M29OVXV5OHdsLUEySzRWeUlzSnNDNURTTjRpLVd0WUdLQVhNZDU0cm93dkZ2dWVWR3hYdUlPdjlzR1JYSlQ0MFF0UFJVVTBWb2ROcnNXOENSZzlQWnMxNFc5cw?oc=5",
+      "source": "vu-magazine.com",
+      "publishedAt": "2026-12-23T08:00:00+00:00"
+    },
+    {
       "title": "Google Ads : quand l'intelligence artificielle optimise le mauvais objectif",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzhBMkRGbUlpSnpWMjlkbmNYbjBtZTFERWYtYWJXd1Q0QU9hUTQweDN3b01jSzlkR2NJZlNFSXZLVXMwTUw4X2k2a2hRVFprclNpd3NXY0ZycGVtOHV5aU9xa053LXJucEJQU1BEZEVLb2cxRXc4ZUlkRDBjanJOeFdIQVF3R1N1QnZOeHBsWDFJTmItVnhsT2V2SllMT2VPSVdIeFNWdHZpTUh5eVJnZ3d6RG5GTThROXc?oc=5",
       "source": "JDN",
@@ -61,18 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3BtTHZSZTVKcXh4LUV0Qml3bjBhVUt5Q0pVeEF5NzRZQ3k5T0VKTUZocHJFOTloblNIaDd2Vmt2TFVYOUVfdUkzV1BIV1hyVGFDb3FTbTFfRlV3cUFObHZRZ1d1QzFUX0lScXgxZGthdk8zakVOSmd4RXRMNTRWSFFTYmpTRi1XbHpnaE0xSkpCV3pMZXdxYm5BS1dYVDhQQlVfVHNqZ01wQmtacHlEcmRYZTRsRjlpV0E0NXFIdi1FZlN6WXl3d3RR?oc=5",
       "source": "Les Echos",
       "publishedAt": "2026-12-23T07:15:08+00:00"
-    },
-    {
-      "title": "Des analystes indépendants ont eu carte blanche et 100 millions de dollars de puissance de calcul pour passer les IA d'Anthropic au crible: ils alertent sur des dérapages de plus en plus difficiles à détecter",
-      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQc2Y3ZWNxa1ZDX3RETE1sNE9DWW9GVDZYcElIdWpzUW9BNk9wUzlNYmo3SnU5Tk9zUi11OE5BM0hGc3RSMllGd204Y2VpQXhpYWZOT2U1LXc4YWkzYXIwVURnRXdlbzA0cWw2NWxxZDJsWjNFcVcwTWRxUTlGY05YNEFDVVg2OFVSQnN2TXVBd25xNlE5MExDOHRvWnpab01MWm5qVVY0Umx4SlhCa1JxX3djOW5uelNPOXEwSHZCMWM4dEN4VVhLT2lSWkVhNUI3dW9IZUJsZS1Ja1JHZjFMQW9PbDQtbXRwVGVGeFRyWmx3bEpHTmtreG5aUmhWMzE3aGVLeFpROHRvQnZpMU5GdE5MV3lrZi04Z080NGxWVXNHdEQyU3M3cXBPaVJWRDdBN1V5MmhjSGNyQ0U3emdzZ2FLdzc1QUdYaThzamhka0dnanFldTJQYWhkcEVNbm1mQ2RvZ2Vuek9hSV8xNWxzaVZ3eHFrb2VqSVZKM0F3alk5aW9ycEdTUkdvTVo1UDlEZEFN?oc=5",
-      "source": "BFM",
-      "publishedAt": "2026-12-23T06:02:55+00:00"
-    },
-    {
-      "title": "ArcaScience lance son IA prédictive",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUl1ci1heUdCY1ZtQkNBNHBFeWJORF9xWUVnMWpZb19zYlZqN1psNDhyYWt1dmhNaTdaTmRwSnlVSno2ZHpsalZBODdMTy1CcFJUYzZEcENIbTlsLWpnbnJudFdqSzRyLVlRdUhvMnJjYkw3dW45Tnh0THF6cmFSbUFsTEUxSmdZdDBPSXBIUHNMN2diZEE?oc=5",
-      "source": "ActuLabo",
-      "publishedAt": "2026-12-23T06:00:00+00:00"
     }
   ]
 }
