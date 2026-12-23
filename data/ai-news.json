@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T22:28:47.261189+00:00",
+  "updatedAt": "2026-12-23T02:48:29.627219+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Fiche pratique : l’intelligence artificielle peut-elle justifier un licenciement économique ?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDlGaHdPM2hzQnlGd3JNYy1lYlBZTVlvc2dkYldmb2U3M2VzZHVmNHFjdmpYTWRNZy15aFowNm9DcEpQNFFHcUpSbkIwcnpYMWU5RDMyVkIwQ1NiM3Q5dC00bDU5YVVRVWt1VnpmbU92SVV4QTVrcHVqemdMN2hQMmhMby1CZm51em9rUmVDYlVTUG9jMFAzcHhpM1dpaDk3OXFSMXROdlE5VUtNeFVOSGpkQzZpSjk5aEE?oc=5",
+      "source": "Transport Info",
+      "publishedAt": "2026-12-22T23:10:29+00:00"
+    },
     {
       "title": "Un danger pour l'humanité : voici le scénario qu'Anthropic redoute et qui le pousse à freiner son intelligence artificielle",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYllnZ3dTbUNjd1FCR0p4Zmh6ZlFaTmVJdFpjaVJFc19JSVExdWVzREFpVkx0RmxiUjhhSzVpbnNJVVBOcmV5ZEd4Y1RESDF5N3pUdndnQ3I4YWpvc2ZwcUV0MDduSnRSSS05akdZRHdpWEowT3hOdWwxS29BdjFIVXhoMlRjN01rUTYxcTJWSF9OX2xp?oc=5",
@@ -67,12 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0hPX3dsNWt5MGluUHFVZDhISS1OUW9Idm5rYzEzNEFlQkJXaS1ha2RheWFWV3IyNzQ1YjVSOUZwdWtFVEg3OGdFVTNKTGhGcHFoQXNQYjR2ZU1hODJVM05aWDBCY2c5NjRCLUp0dFZMNlo1NGVVR0tLaVhqQTM3NXMxOF9jQmxQcHowbUtmQmdxWkpleFQ4Z1htS25CR3BScndpWGY4NHBBcF9yU3U3MGlQaDlEUC13SFJsT08zcFlwZXExd3VpQXFiYUl1WWwxTTdGRWYwNjBWMTNzdE9vV2d6ekQ4SUxBMnctZWlZNG5xUFV5ZEE?oc=5",
       "source": "Le Monde.fr",
       "publishedAt": "2026-12-22T10:00:01+00:00"
-    },
-    {
-      "title": "Sixt mise sur l’intelligence artificielle pour sa nouvelle campagne de Noël",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNPaWZyQ2w4UFNPSWFaU19Vd0FsZVl6X3huZERUOWJjN0NFS3plYkEwZTNhcWp5eEZRVGxvd2VQSS1SSHIzeUNZRk1zNHpjdktVTUtqM3FQOUxJaURJSEtrWnI0aWt6QmVZeUpRQlF2Y3lhSmVmc1NkSFlkSTZDalhBcTFnbUlnNGdscWpZREhQcjN2TzVtV0R1eVRwZURDaWxReDdpaDRkSUJFNm5hcWpuTHJ4dmc?oc=5",
-      "source": "Auto Infos",
-      "publishedAt": "2026-12-22T08:40:00+00:00"
     }
   ]
 }
