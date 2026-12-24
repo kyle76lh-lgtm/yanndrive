@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T21:35:04.475Z",
+  "updatedAt": "2026-12-24T01:50:42.371Z",
   "source": "Yahoo Finance",
   "quotes": {
     "SAF.PA": {
       "price": 328.9,
-      "previousClose": 323.6000061035156,
+      "previousClose": 321.3999938964844,
       "currency": "EUR",
       "marketTime": 1798043717
     },
@@ -40,51 +40,51 @@
     },
     "IWDA.AS": {
       "price": 131.27,
-      "previousClose": 130.27000427246094,
+      "previousClose": 127.72000122070312,
       "currency": "EUR",
       "marketTime": 1798043708
     },
     "BTC-USD": {
-      "price": 46926.84,
+      "price": 47062.38,
       "previousClose": 47983.51953125,
       "currency": "USD",
-      "marketTime": 1798061700
+      "marketTime": 1798077038
     },
     "ETH-USD": {
-      "price": 1516.69,
+      "price": 1528.11,
       "previousClose": 1545.01025390625,
       "currency": "USD",
-      "marketTime": 1798061699
+      "marketTime": 1798077035
     },
     "SOL-USD": {
-      "price": 58.78,
+      "price": 59.05,
       "previousClose": 60.40728759765625,
       "currency": "USD",
-      "marketTime": 1798061702
+      "marketTime": 1798077033
     },
     "XRP-USD": {
-      "price": 0.7694,
+      "price": 0.7739,
       "previousClose": 0.7794179916381836,
       "currency": "USD",
-      "marketTime": 1798061700
+      "marketTime": 1798077036
     },
     "BNB-USD": {
-      "price": 453.12,
+      "price": 453.31,
       "previousClose": 461.2494812011719,
       "currency": "USD",
-      "marketTime": 1798061684
+      "marketTime": 1798076997
     },
     "DOGE-USD": {
-      "price": 0.04945,
+      "price": 0.04964,
       "previousClose": 0.051134999841451645,
       "currency": "USD",
-      "marketTime": 1798061682
+      "marketTime": 1798077021
     },
     "GC=F": {
-      "price": 3638.5,
-      "previousClose": 3607.300048828125,
+      "price": 3627.4,
+      "previousClose": 3618.60009765625,
       "currency": "USD",
-      "marketTime": 1798061101
+      "marketTime": 1798076436
     }
   }
 }
