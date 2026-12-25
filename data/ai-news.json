@@ -1,18 +1,66 @@
 {
-  "updatedAt": "2026-12-25T07:17:24.463194+00:00",
+  "updatedAt": "2026-12-25T14:53:18.973364+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "L’intelligence artificielle : fausse menace, vrais dangers",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3VKdktsZDE1ZEpTcGttT3BRYTMxNzk3WWNRNmdtUlVUT1lnLTlXRnFDS01XRWwtc0k4NmVaTVZlVHQ5OUQxWDZKLWNZdFRldnhjN0l4bnFhOWt3SktxcU4wY0F3UG5zbER2ZnJQYjMtSEh5bFlYQ2tXSHpFRWN1SHZXSnRlek1zT2NnLXNGbFFJQmI4YXA0R0o0OW5hRnkwSzdxai1RZkRQYWpDXzV5dEpR?oc=5",
+      "source": "Mediapart",
+      "publishedAt": "2026-12-25T14:32:52+00:00"
+    },
     {
       "title": "Les prédictions 2027 autour de l’intelligence artificielle semblent délirantes, mais il faut les prendre très au sérieux",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmhQbnVRTkFRTzNrYnVRMENkMDNiZEhIdnVObUk5MHFqamIxalNXWGo4UVY3TGI5SGdib25sWGlSU1FtU0hfMVM0bmpVN2J5NVpBVW91ZUUtLWxmNUhBblhiaU5veVZ3RnlyRWhaQVFZb05pdVFjOUpWZU80eGdMTHZhOF93RDd5WXJwVTZFSVd5cjFOMVZzakI0eHNDTkduQ3NyUl9oNWN3em9nRFZUOXhScHFBMmVxZlFSYzB5RUlHenpxNk54ZW9jRU1sUVJVVktmQm1yc2JSVmFIVzNNR3F0QV83eEExUDUzMlV5R1lwN3hUOF9HWWhNbmVjajZQelM3ag?oc=5",
       "source": "Le Temps",
-      "publishedAt": "2026-12-24T20:01:00+00:00"
+      "publishedAt": "2026-12-25T13:23:39+00:00"
+    },
+    {
+      "title": "L'intelligence artificielle pense-t-elle ? (2/2)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3ZYdjhQeDRaMVFZaEJNOVhwQ3BoSlhKTGJQQW94a1ZiT0dZYUNrUFEtQzdqMVpoZHZvQTRoaEZFcVRoT0RVT1pvZzJFVThnT2NwaG1MSHctaW45RGJGakhUX2lkYkh1NFA4T0ppM0tZam9abU9RQXBNWUdHZ2h3VzZPNzNFeXpIVHIxZGZ5bXVkd3I0VFNJX1U2dUcxeEpldmxRRQ?oc=5",
+      "source": "Regards protestants",
+      "publishedAt": "2026-12-25T12:51:50+00:00"
+    },
+    {
+      "title": "Les dessous de l'infox, la chronique - L’intelligence artificielle va-t-elle remplacer les journalistes?",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmRIcTlieFlkRDRIQWd5MzZJSWE0TmNaQzdmQm1COUluTU40U2ZiUld6bXMzakVTX1FITjZOajdEX19hVDhNMzhLMnJOSlhFM19nTXNxeHlWdERBWE5rOTVhdmZ5bTFJQ2FIblpmWHVnSE5BbzBtSjYyaVdQYXdyT1ludXR2LWRZOW9vbC1qMTY4VHg3eXN6RTFIYUlvb3hEY25aaEZ3NnJqa254Ym5vYndEM244TlFIUXEzREtibHBKcklnaVcybnQ2WFE0eXh6LV9kbDVoWQ?oc=5",
+      "source": "RFI",
+      "publishedAt": "2026-12-25T11:22:30+00:00"
+    },
+    {
+      "title": "«Si l'intelligence artificielle dépasse notre propre intelligence, nous serons esclaves», s'inquiète Monseigneur Patrick Chauvet",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQTJXQVljT0R0X25rNVN1OWVMWVY3YUdCVUZDVTVrUFJ4TzlCT3hZeUNvQ2dVUklldU9BRHNpYXBjTURiZzVGRm03UDZPYlRRT0NLdVQyejQya1B2NEtJWUpubkEyUTFhNGcteUJnTnQ5em9lNVJabjZZeUFpa3cwQ0JTT2lnVGhjaGdybnNMdDRnMXQ1akthYkF0ZTdYalFmQzR6bnIyRkdmeW1lSmdGa3Q0cWItbUFvaVZHRUNrZ0lVX3lVWlJ0SXhCWVBqVWxGUnRfS002RGxuSE9vcjFZbDExam04eDQwVFVrbmwwcHk3cU0?oc=5",
+      "source": "Europe 1",
+      "publishedAt": "2026-12-25T08:37:46+00:00"
+    },
+    {
+      "title": "Intelligence artificielle dans les jouets de Noël : la sénatrice de la Savoie dénonce un manque de cadre",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUXlMNkowTlNndWQ3M3gyMXcyeFpWZHFUdmN0U09yTVo3S1N6bEktRHZxa2VZQ1FfZmVmMmJUc19rcF85Yk10d0FzMnBha1RodnF6elBpbUpjNV9YSVpteFdXTmx3cUNsamMzN3YyMEljWTNidVo5MTdUWnFCV0ZyUGw2S3YtRGwxbkRwVXZ1N0w5azY2ZmhSdUZlXzhyNzBNWmJXc1RJdlBQQl91ZXVHWVcyV2RkamsxdUt5SzJqbGNrUVM1OW9YM1BrazEwZWFuUmNUeF9KX3d4V1JxWldPQ3BvNHpzRVd6cndsVlJ1SklaZnZCZnVqcUNtaGlBMUVuNkg0anJHRkxVaVk?oc=5",
+      "source": "ici.fr",
+      "publishedAt": "2026-12-25T06:48:00+00:00"
+    },
+    {
+      "title": "La société de services d’intelligence artificielle (IA) Straive, soutenue par EQT, dépose un dossier en vue de son introduction en bourse (IPO) en Inde",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWXRKTzRSMS0tQk9OS0hwYkEtUldEY1BldGd4aVBld1FON21WVXpIcmZhZzlyVlBYeExjSUEtcEE3cXpScWsweGQ3WG54Vk03SlRHV2tnRGNKUDJIbXhMUlV2QUtfY0toUkhkcEZCT3BMUUNYQXFvdzZqdXdSVkFBYWxlM0xrVmRxYkNQaHphOXhlQVUzS2dMOGdpTEEySzhuWjNrS2tKc2laeU5oVzBfMnpLaXE4VUdYaFl3djdySWxLam1uSFJHVzNGT00tYzVtNUMxRFByTDJKSy1Ecks4ekktZmtTb0NhT093?oc=5",
+      "source": "Zonebourse Suisse",
+      "publishedAt": "2026-12-25T05:41:11+00:00"
     },
     {
       "title": "Quand vous leur parlez de santé, les IA diagnostiquent ce que vous voulez entendre, quitte à vous mettre en danger",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRFl0SjFybWhPdW9YSGw4R2I0UGxsU0pYc01BX2dfS3J5ZlY5eHpDZWNXLWY5WklMUVMtcThWdVdUazBLSTVjTWxYcUV4WUpHRE5Mb084MWxDNjh0VThEeHQ5bksxbWF5el9aaFcwR3VBOXJBc0MySWVkenk2d21ZcE9vczY3c2dGUlhXS21DSHREUmZPd2hYd2VaN0djOVllOW9EYzU5X25JTEZzREJoN0VTY3VHZTBNMkFnN2hWMGpSaGwwUU1CdmczRXcxNWVsdEhnaGN1VnhraWc1bHZ5UzNTaWJPQmpweEZLVElDMA?oc=5",
       "source": "Libération",
       "publishedAt": "2026-12-24T19:00:28+00:00"
+    },
+    {
+      "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNEhGc3huckM2aGRnRmx4Q3lRSTFBeHNXN3ZFN3VBYmotOVNpRWs0ZWNXZVRmWVNqUFlnTl9LRVVTSEwycEs0b2g4ME5sam9GeXBTeWY1RTFGVXltazAySnVHR1EybUNXR2lFeTEwNkQ4V2tkVXI5ZkFvc2duYlM2UENnQ2Jfa3hobUlINVNVcFlzNy0xNXd3TnBwTFBJbmxVUnJQcTI0NnExSElFV2prNVFKRFU2Uk14RzMwcFBCVXNGNGV6SUZwY3NrTkNodVdIY2lNejhjemExbXkzX3lXZnZvOG1lSWFUbzhWbFE4MlRicFdrSmZsTllQTVVQalE?oc=5",
+      "source": "Le Monde.fr",
+      "publishedAt": "2026-12-24T18:00:09+00:00"
+    },
+    {
+      "title": "Savoie. Dans cette station, c'est l’intelligence artificielle qui guide les skieurs sur les pistes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR056SGxzLUZweEtVd0xVcmNyVThrdTlIc0ZhR1JlNnhvVHowTU1zMFdkMU1kS3d4bGtQcGxXbTNOV2FWWXlma1pCUzNnMlE1UFA2LVhiam0xQV8zc2hJNDltRHVacDNMU3JrcGdlcGt0M3lBQi1HYzB1emdWQjZmMC1hLWoyLWQ4RUhsXzBwdHYyYmlLS0pEdFpfd2FkbGlGNy1Xbjg1VGh1VDg?oc=5",
+      "source": "Le Dauphiné Libéré",
+      "publishedAt": "2026-12-24T15:25:54+00:00"
     },
     {
       "title": "Présidentielle 2027 : la sincérité du scrutin à l'épreuve de l'intelligence artificielle",
@@ -25,54 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeURib2xHREhnVG5QYmc0bldZckNHTjhEQ0lqUWktLXFpLWEyeWM3aTlTdEdQQUtYczdzUGExVDhQZ3BoTHYzWVZ4dVRVNDEtTWRHV3YyRm9tNTVJZmxWVHJlT2RJSFFzM0J6NnBHWTMweG00RG92NUk5Sm5CYy1oeWZYeFRZMUhKb3hqNUJyR0ZQOFRJeEJ0bG9EbFFqWUl0dlRDUUs5VmtQRzE0UUpDMEhYT0hNd0Joc0xEMGRGQ0J2TDBFTUlMeVdWWW1DQXJVSWJfcHhwNlZIMVpN?oc=5",
       "source": "Les Echos",
       "publishedAt": "2026-12-24T11:44:13+00:00"
-    },
-    {
-      "title": "Bêtisier 2026 du droit public (1/3) : l’intelligence artificielle au prétoire, beaucoup d’artifice et peu d’intelligence",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ3VMZ0k0b0NRd1hnWjNqUFBkREJmbGtHaVBaRHJRTktZZmJxejdYYVBjU2NkdGdON2R4VDdvOEJQVW10S2xDeDR2UzlNbVN3cFh0bHNQVjROblpKRWVoY3M0Q3VMbTBBUTFKUFNBQVFRSEZ6NzVON0FHWE5TOE4tM0VDOXJ3MFQ3bDlXY3RqTEdvbnE1eEM2dkkzNE83Ykx2eERWbl93Sk5TTzBjV0ZwMFppNGwzTW5Pbm13b2Z4UTZERGxtSXhzU25POE5TNUNabjBiSUFtSC1QT0kxR2ZBNHpNM3QyOXlmRExBMtIB8gFBVV95cUxQVkpyWFdpT3FMN1VWVkd4R1RheV9KZVRiYl95YXRmNEdzZDhuYlpMeEFvUHlXamdVSnFmWFlaRHBHZHhBbGN3NlZhR3dXWUtEbjd1dVoyNWRSSlNHbzZpOWtCeThKdUlqdFJzVlFhNkNMdzRfbE9LRWVISkRxOEo5YWlJcS1yQXRnRWVkcGtZRlRWSktRdnd6RnYzVEM3Smljejc2VTNMYWplSm5JS1pBUWRqR0d1X3FtZjBwcmZKY1lWamtLMU5VQk0zdjFkaGw2QV8xcHE2dzEtU1FEcXFRVW5CWl8xSWJnRkdMTnBzVUJwQQ?oc=5",
-      "source": "Landot & associés",
-      "publishedAt": "2026-12-24T11:08:07+00:00"
-    },
-    {
-      "title": "Instagram, Claude, Face ID : comment fonctionne l'intelligence artificielle, et pourquoi elle reproduit nos préjugés",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnVtYmthYm16eElSUW40NGdqSTBFZmZZWWZjd1hBekpBci1zeXdEWTRZX3VfZlhETzNHc0Y2UGU2V2l1RkdLalBPSU1BeUZGbTV4ckNsNEtTQTdzMFdoRHBOaHN1bWVoMlNtSXlON2oyZXVrVHFFb2plZno3NWp0V21YNUl0NEhka0xkV2NWZi1JdTVnSjVzTHFIZ2VmNVJCbEdtNzhKcmRpbnlaVTFVdw?oc=5",
-      "source": "Portail des médias indépendants",
-      "publishedAt": "2026-12-24T11:00:55+00:00"
-    },
-    {
-      "title": "Jouet doté d'intelligence artificielle (IA) : un cadeau qui doit encore faire ses preuves pour Noël en Martinique",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMy1qc1lleUFqMTlRVWdDaXhiRG85YjdPc1JCTXN0aGdnRHVhSGtQMHR3M3VEZFFLeWJTaEFtbURicVFLa0NWN040bEJwU3JGZmdJekV2M2wxeDJNZzMxT3BVTjl4ZFM3QXRUSkdDV1BUVWh3anRIUDhQOHd6ZVFyTUFBTTJkY2VsWUdERTFIa2NHeHFfRnZ1Y0VQMll4aEpzR0JWZ2h5ZHp6TEF6NWtVNmtoTS1yUmNqS0JzcWsyY3NLTkFXZmptUjRFa0RKRUtyQ0NqRTlWSmZLdDZIenJJWXdyQ0w4Qkc5T2ExdWRBVW04VXR0?oc=5",
-      "source": "Outre-mer La 1ère",
-      "publishedAt": "2026-12-24T11:00:01+00:00"
-    },
-    {
-      "title": "L'intelligence artificielle n'est pas suffisamment cadrée dans les services à la personne",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0ZtcmJMQW41cVV3V2g3SjVIWndpWFlxbE14ZFduQzZFd1pEWjl2QzlaVjZtUFpzZjlsdFNNaFY0ZksyQ1R3UUtTYkhLUkpUcGZWN0xaTmhfUVlWOHNuZklSb0dPNEw3SDVncDltaFIzQnlVcXhhWV9nSTZiUmdtYm4wNWRIb0RoUVJhekl2anVYbjE2UkRYUHFrbVdHRFFJ?oc=5",
-      "source": "Hospimedia",
-      "publishedAt": "2026-12-24T10:21:13+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle s’invite dans les banques centrales",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPXzR5UEw2VWUzM3I5dzhMallzSzBSQ3p3NVZZYXJfSWJoSHJHRk1MaEdkT3g4NzgxcmRYWG5ZZE9NOGplbmVLcnVXc3hGTVhrTlJyRk4ySnJzYkd3MXh2ZjFmYmY2aW50a0U2NXFxVENkc3hYenNvQ013SEZINGpZVm93aWQ0ZGZjNXNvNVhva2dpcnR5MzNNYndhUF9BejVvWWdBOFJHTQ?oc=5",
-      "source": "L'Agefi",
-      "publishedAt": "2026-12-24T10:21:09+00:00"
-    },
-    {
-      "title": "OpenAI reprend l’utilisation d’un modèle expérimental d’intelligence artificielle (IA) qui a créé un mariage virtuel et composé des poèmes",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTFZsYjRQV0JrNldEM1NUYjZ2WGRHWXhSRDgyLWFvOUNoejVMRTFkcE9DZ3Z0SVZVWmF4Vm5aWEMyUGNPNFpWcV9faUtYNkdYVmZJQTFlaElXNWxTN0NpTGFLa3RUUnlHZ19lX3lieWRPcl9saGE1UWFBZ2RBa0lKbU52VGNWTFd2c0J3bXBjMkRQZXFxTHRhRlFtZDNBU0RqVzdlb2UwOGZ0STFWRnNqQ3ZTS1NjZFNmbWlDZ1BBMUpyZWdwUEgxV1luZU9HY2RqeGYtNnE1SWZsV0RBcjNhSFljTVlyX0ljLUE0?oc=5",
-      "source": "Zonebourse Suisse",
-      "publishedAt": "2026-12-24T09:07:29+00:00"
-    },
-    {
-      "title": "« L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements »",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNOXJQVGhHQ19yaXdvenJ2TW9TaWpHV2VuMkw0MnM0RUxRQjR5b3lkTUdmUmhwUVdsNEx2VExkczRNUjFOOEkwT2JJLXlTWlNKMGxkSGZkMkxyOWlZdFJsMGJVbW1jTVY5Z2VtbTd5VEFkR2xROWt3WWN4cVpwQWVyZGtSdkJKQUNDcFVVbFZFeUloU3V1dnRaSGJBVnFuUUgtZ0E1RzN5M05nc1V6NFN3TmthMGxnTmd4Z01zcHI4aldWekZvakRteDJGdGR2N1JtbURBakt0NDFUb1lFSEgwS0l3ZmtlYkYwUkJLbFlfTk9TZmlOeUh6S25TbXo4d1ZNMkE?oc=5",
-      "source": "Le Monde.fr",
-      "publishedAt": "2026-12-24T08:59:28+00:00"
-    },
-    {
-      "title": "Noël : l’intelligence artificielle peut-elle remplacer nos attentions ?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlpmMUZhQTVpZUJHT0Rzdkg5UWhnSzFaN2t4VUpoMmxhUmFhRUEzdkkwVnZtcjF4alV0aGZ6MlpIYkIwbmxmWERmR2hueG1HWUY5SEVibmdsbnRBRXVxRy1HMkp1TnJ2YW9NQUpPeXg5QTdodG80LWRPVjFhdXdKVnAwQVpDVjNkTUxnQURZZ3BCQzVTb09vQlh3cGxGUQ?oc=5",
-      "source": "Reforme",
-      "publishedAt": "2026-12-24T08:45:29+00:00"
     }
   ]
 }
