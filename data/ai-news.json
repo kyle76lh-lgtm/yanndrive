@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-27T14:41:46.520231+00:00",
+  "updatedAt": "2026-12-27T19:10:34.212636+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Bourse : l’intelligence artificielle a soif",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZjBfVjl4TnNQOVZRRGhaUlZ3eTAwNFJHQTZ6UTlVZ2FyQWI4Q1kwS2lRSTFlMzZYTlZLbUpxbXZ1UHFnT1ZfM1FqbFBLaUhXbXdQdVZKR0ZTVnJibDJwODZudm5md0Mwc0hlR3NCRHF2MWpXT2R6Rk50RTRfb1VNZjFudWliTVRRS05uMVpXSGFrcGFfX1paX3pn?oc=5",
+      "source": "Valeurs actuelles",
+      "publishedAt": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "title": "Et si l’intelligence artificielle avait franchi en 2026 un seuil historique sans que nous nous en apercevions ?",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdTh0dGlPcHhlR05ldXNRU29YOW16ZkFPbWc0R3ZVRkp0QXg0YXViOTFsNnNJUVJydWpQLVNKY1phZWY3cEhGYlJzMHYtcVZmaXlPSm8yYnpTaXZXWm9XQU9LQVVqNDRsNkhLcGhCOEkwcFZaampVMFNieGs2U2JvWWZGTjlOOElrRjhNZnRYS0h1UmlEY21sSUZqNmNqeUdLdlhmY0lPSTJRNTg4MzdlcFplbHNMMW0xdHFybUk2UTU2dHh2Wk1mZi11UWw1dHB1UG9RdVptUjhMWDRFVE80czFB?oc=5",
+      "source": "Atlantico",
+      "publishedAt": "2026-12-27T18:47:16+00:00"
+    },
+    {
+      "title": "Autour de l’intelligence artificielle, le risque d’une gigantesque fracture numérique se dessine",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ3JWeHZDa3lhWkt0NnRHUzNTWHM4WnRsWmNSbzkyYlZneGhlNzFabUJtVjZCMVdDaFBmNGJnSUVNbmdzQllUS0E3SnZxWElCVHdmcXFjWlIzQUhwTV9lTWxKdFdSS0FQYU8zU1lpYUtYODJyb2oyM05mQlRCa0VOdEdDbEVTc3phQ1dHTjMxb3Z5a0o1eS1jNjdoSk5aS2ZadTd2Rkd6dXYtVllyOUdYUXN0YmFqd29hSnNZR3NzNUJjak15bFVLaG9PWFVyVExYczVPeQ?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-27T17:42:24+00:00"
+    },
+    {
+      "title": "Le champion français de l’intelligence artificielle Mistral AI victime d’une cyberattaque",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMkFobDRuc3JYUjRIUW9OdThPZmtXeU9RQldTa2dQWnhiekZKbHFHRUx6MlNEMVcyOHhBWExrN01vM2dvYlJhcUxxVGdFQmJSUzdhTnY4eEJ4UVdSYTdlc2hSOU1sU3BzTmhkbUFuYVBSNVBibVRxd3pVNV95bS1tUm5mUzdlb3J5eHM5Q3NJaUo0VnJVb2Q0NEh6bTRPU0xmS3hnVlF4dnZhZEtON1VKM0Y2QndaUjlXblM5aUkwcXFFOVBVU2VyNUpmYXFpTlR1ajdjdkh5bnBEekN2cV9iYWVmRzVpTU01UjI5LXhjNDVJa0hFT21heHpuTXNzd1pEUENhdUZ3ZnJVdw?oc=5",
+      "source": "Libération",
+      "publishedAt": "2026-12-27T17:24:00+00:00"
+    },
+    {
+      "title": "Intelligence artificielle, pollution… Selon vous, à quoi ressemblera le monde en 2100 ?",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRl9NWlJVQ2RDblpJNC1UWm1ndVpOaUotSHZPOXRVMW14WEpqRG45Q1VwQXlzVnloeTl1QlBGeWt6Y0ZjcnVrdVk0SUk0dmdnTlYwTkItSnlKaTRjblVFMmFEcEpQaFZMbkFHc2JPWmtIZkZtWmFjNWI4bC1jNnFoTlJtcnVyM2ZDaGxDeW96QzVEbmpsR2ZrZmZUbERmbE1SSzdfWkp5aDlQZWFDcG53anlabzhDY2xGQzZTVFVvZTctZ1E5SXZ5QzUyUks?oc=5",
+      "source": "TF1 Info",
+      "publishedAt": "2026-12-27T16:04:22+00:00"
+    },
+    {
+      "title": "Les prédictions 2027 autour de l’intelligence artificielle semblent délirantes, mais il faut les prendre très au sérieux",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmhQbnVRTkFRTzNrYnVRMENkMDNiZEhIdnVObUk5MHFqamIxalNXWGo4UVY3TGI5SGdib25sWGlSU1FtU0hfMVM0bmpVN2J5NVpBVW91ZUUtLWxmNUhBblhiaU5veVZ3RnlyRWhaQVFZb05pdVFjOUpWZU80eGdMTHZhOF93RDd5WXJwVTZFSVd5cjFOMVZzakI0eHNDTkduQ3NyUl9oNWN3em9nRFZUOXhScHFBMmVxZlFSYzB5RUlHenpxNk54ZW9jRU1sUVJVVktmQm1yc2JSVmFIVzNNR3F0QV83eEExUDUzMlV5R1lwN3hUOF9HWWhNbmVjajZQelM3ag?oc=5",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-27T14:21:00+00:00"
+    },
+    {
+      "title": "Rétrospective 2026 : l'IA monte en puissance, mais l'année 2027 pourrait tout changer",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYzBUZ1VFUXpoV01Yb3VVMTkybVZfZWdmUXNwQV9KOUN1c3ZEQ25fOEJFeWFaSzRmRWZmSDJ6MmFpa2NWN0NGOGs2bi01UU11WS1VOVE4VmpXVkhhWjE4eEZKSWpVcmJRZzZ0djJDZmFCTVA5dFpRYkJIek1QeFRFVlUzdmF1TGpIYzN2SEFHRzRZU1J3blRQOUhjVGhkeEVvTDhwUUt4Z2NfaTlZczZzOG5QckE4OHZ3ckl2SWxzbExLTEtRSjEzaHFuQU4tQlF0OVpCT2oyTTZQSDJQSjFzT0NRdzJhckV2aUFETm93?oc=5",
+      "source": "Futura, le média qui explore le monde",
+      "publishedAt": "2026-12-27T14:01:00+00:00"
+    },
+    {
+      "title": "Humanisme et intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkxVeGR1TXR2V2N4S1hqa09FdWxESnE1Q1QyNF9nLWxLX3Z1Q1BVTE13amdCTXJQc3JXd2lZckhPSjF1VTROOV8xNXBuVmw2SFlhRUR2eEQ2WXVxdTBSUWwwNnVRdFlZZHZveENHQnRHZGNUc2d4NEN4aDZlUk02T1RR?oc=5",
+      "source": "Pressenza - International Press Agency",
+      "publishedAt": "2026-12-27T12:39:51+00:00"
+    },
     {
       "title": "Des sets à 15 points, arrivée de l’intelligence artificielle… Ces nouvelles règles qui vont révolutionner le badminton en 2027",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQZXcwSGcyUkFjZElJdFpnS0pIQmlkNGsyOU1iaWpLMmRYUURLVjBjbVlJLWZfRG90SGZETkhlTENodUJDWEFpWk5td1duMTZlT19SdS10QUpPZGpPZnMzMWhYYXhTbFBlQ3BVcVkya20tYURCS1pndVZxcTN4bWUxbU0tbklXZ3UwQzZuNDF4Y0YzS0JMSTd6a3dpY3dsWTlqZk9ZR1MwUjR0aFlEM0pCME1zZkpkYlpOeGs4UzVMbzF1N09rSUZBZS13dkpzLUlidkdDYnF4eTBRQThkVEhyWUpJOExKNThJZTNkeGV6Rm5hMDd5S0VQYkNhZ1VMNHIzd2ZnS0ZTMkJMbHRzcC1fYWJPQ2tOcXdrYVljdWNqZUhPaXc3dXhzeFF0SXA?oc=5",
@@ -25,54 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPSExkNERKOFVqb0xFY0xLRVlJZm9BanItdVpDTUhUWENpRzVJTVhiUDVkUF80ZWYtcC1VdmZteVJnOVlTVU1kbDVFNW0yUy1HbmVEYTdoMmdTYkJzSVhRbm9TQlF3dWVCYzJUbGx2Yk5qWFR6U2UzSVJCd3Y5NS1uMFZMS18xYThhUV9DVFdUbEVXSm9PbHM1QlJWbmtlV2dUcHI3dTFDeFBqYklhNHg3TDFPbmxMdm1MYXJ5SjA3SVZEZDIzanRlaWwtMHhNS0lvQ2VtLVl5WkhzT21FWmRwVWFTSmRacjliS1lGZGw1TTczTmxOSS1INVZaVFdTd1RYdzFnYnd4MFh3clFzNTNmOXBHRlhBbGF4cTM1ZnZmaFhPWlIwZXc?oc=5",
       "source": "ladepeche.fr",
       "publishedAt": "2026-12-27T11:04:00+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : des « comportements graves »… Une nouvelle étude alarme sur les dérapages des agents IA, de plus en plus difficiles à détecter",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdEhhSWRDeDJ4STBXMHFhREFOTG4xT1duTXRwQl8zSjBKTWpSS2Jwa2JJc3pLLW5TM21TSWc2eDFNZFNpM040b2pTMVJwNDEyYURwVDE4UEVGdkk2OXQ5Z25aS2VFX05HTGEzMC1LNG1BQThCV1ItV1FJQXRMU2pvdG8yd2V2ek5vam9kT3RMdy1XX08zWGltamlHb2NMWHVoUzJsa1pCOFhxbEtmSGtpVWNVa21Ta3FVbUxRbS1Zb1dGOHhDTnJUeTBYbFJodHpuaG9zNXpzMFoyaW9YTmNmekRLQVluNWpqY2lHZExvbFh2bndMN0JVUEpweGhRa29iSlFlZzV4SUtzTjlEU3dxZGRoUDdtZi12ejJjVWpNa1lmZnVpSWlmN2lIdWoyUkp3N0ZQNVdEYkxYVmFlTDNKRnVySTZWVXE5ZnBfczRkVy1FTUk?oc=5",
-      "source": "Sud Ouest",
-      "publishedAt": "2026-12-27T10:57:24+00:00"
-    },
-    {
-      "title": "Les prédictions 2027 autour de l’intelligence artificielle semblent délirantes, mais il faut les prendre très au sérieux",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmhQbnVRTkFRTzNrYnVRMENkMDNiZEhIdnVObUk5MHFqamIxalNXWGo4UVY3TGI5SGdib25sWGlSU1FtU0hfMVM0bmpVN2J5NVpBVW91ZUUtLWxmNUhBblhiaU5veVZ3RnlyRWhaQVFZb05pdVFjOUpWZU80eGdMTHZhOF93RDd5WXJwVTZFSVd5cjFOMVZzakI0eHNDTkduQ3NyUl9oNWN3em9nRFZUOXhScHFBMmVxZlFSYzB5RUlHenpxNk54ZW9jRU1sUVJVVktmQm1yc2JSVmFIVzNNR3F0QV83eEExUDUzMlV5R1lwN3hUOF9HWWhNbmVjajZQelM3ag?oc=5",
-      "source": "Le Temps",
-      "publishedAt": "2026-12-27T09:50:00+00:00"
-    },
-    {
-      "title": "« On a vu exploser l’intelligence artificielle offensive cette année » : comment les cyberattaques ont changé d'échelle en quelques mois",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGxncXJXd0dJbnNTTklvRnJ3X3RVRDlpanlYQ1dQVko5dExiM0E5MWdQX3FHeU1yeERJVFFEby1UU0xhSGhER2FzQ05uYWc2QjBIejloSzlwRkNHSFZvSllTZTB5MFNwQzBuSkRYbDRadlR1ZC15V2ZZcGFTOVBoUVJIcVJqUVBWdVVOdWZLS2VBM2xRemp6ZG5YZnZ0ZjVWbmJQc2ZzQ0dOeDEwaHdQLU1xQnRTcnc1aU96d1pkMnRpTWI1VGFGWFh6UTdiVFZpSmtBcHBaMkpld3JnUHVKaHJGSE1UVnlrVWR2TnNTMldjdDNndWNpSjc4RllXM3BUUXc?oc=5",
-      "source": "Le Télégramme",
-      "publishedAt": "2026-12-27T09:14:56+00:00"
-    },
-    {
-      "title": "Une nouvelle étude montre que les dérapages des intelligences artificielles sont de plus en plus difficiles à détecter",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOajNxTVV5Wk15WGotR2VFU0RWcmhQUlpmbDg0a2QtejBRbnBuTWVxZDctcjd5WDktakVMX2VqcmZDU1NFQ0hQUHYxXzNmVkxqVDFkS2NKdG9GZ1F6M29BVGVwSkIzVHI3QmZuRG92QjRhWTFyb3phdzBnR05pR2xpaEF0b0VPR3l1d1pGQk9mTGdDUDZMWWxaLW5LRGs0c21uSzYxZ3FFdHJMUTRQUmhHdVV5Sks4X0xvc3NYM0s0c0NLSHJURmc1X0FpTGVlOFhQSF9DZXZ5UE52Q2hBa2UtR29BTVhqVmRraW9Wamk4YjJfN3hhQmx5dl9GM3VLTXUtYVNtbjFFc3B5UXdLMDNBYXU4VW5LZU5GaU5TaQ?oc=5",
-      "source": "Franceinfo",
-      "publishedAt": "2026-12-27T06:49:02+00:00"
-    },
-    {
-      "title": "[Podcasts] C'est déjà demain : L’intelligence artificielle au service des économies d’énergie et du chauffage - 27/12",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUWJ5ZGNnRm9Jb2tWN0dkVjhKamswZ1Q4TE1XclpJRWlENGFyVzdVTkRvQUhXMG96enJ2a3VXaTdMdk9xVWRzUHRKcW1wbFlhUjFYMERlbXRTWXZHOHBmc1A0WVhZdzdHNUx5MGl5LVhJeUhMdzFvWFdVblBRVnJnMXpxa3doUk9vZFJYcFk3WFZaU2FKM3BaVTVEVDZqZnNQTVd6alFvZlhoSlFWLTY3d0JRSFpDa1VHLS1NS096ZmYxMWJOVHJfWl9QXzU2RkEtelcxeFdxblYxQkxYaU9sa2E0UlBNUHRwMTF5ZXhYa1RtUXN1amk3M0FtYml3SkRNdExDVUxCV0FMdENHMDNUbQ?oc=5",
-      "source": "RMC",
-      "publishedAt": "2026-12-27T06:41:24+00:00"
-    },
-    {
-      "title": "Intelligence artificielle, défense de la dignité humaine... Les grands textes de l’année 2026 au Vatican",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3NVRkJIYXpISmFHakNXYlNGTHlaSmwwbzlEcWlGWlh0bWx1eEpKMTlRY3doUWxaSWFoWjh0THhRMGpLRm9Ic0h2Q09lYmlteGtER3duaWVYY1VrODVvNjJfdDdqdlByS3pERjlmOHZCdnM1TS1GeUZhMGQ2d0J1aWU5OGxGZmFKcjd5NnNTaEJ6bGFvNjJwQVFuZzdSNHNONWZRNm8zN3EzSEZlVzFadXJpM3U?oc=5",
-      "source": "CNews",
-      "publishedAt": "2026-12-27T06:02:38+00:00"
-    },
-    {
-      "title": "« Neuralese », le langage d’IA qui inquiète les experts",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGs5YTBwOFVvcnJZYTBuVTlnSGc3UHBjSVRWS01vbEIxNHJmM1lBcWc4UkpycS13eEplZ2xXbEdFWmtpbVFyOU1reDZpSUMyTUQzTDJpYXc0anBkS0RaU3dYU3V6TTdHQ2tvQlFVRG1xQjZ0RTJfUHVkYmtmN3Rpa0dFM29oUmlzRkNLWnd4U2J2RFpXRzU5a2U2RlhBeEpDNnNz?oc=5",
-      "source": "Radio-Canada",
-      "publishedAt": "2026-12-27T02:00:00+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : apprendre à contester la machine",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR0JhS1YtZ3dfNW9pcE1yT0ZvbU9pNEM1S01Yd0pzQ0RIVkRLcTVuVG1SMk9xTmNSZ2NTcHllT0VkTy1OZ0NxZkhjaGxaY2VXZzBlWWFnVUphWG9KZHpseVl4d1Rac3V4T0VmajBLeXhIZE1iUlB3OUliMGs5Tko3clhXZGk1al9KcWVoOTBNbXZEeFFuUE4wSA?oc=5",
-      "source": "La Semaine",
-      "publishedAt": "2026-12-26T18:03:00+00:00"
     }
   ]
 }
