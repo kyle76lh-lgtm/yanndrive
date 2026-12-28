@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T02:29:11.879Z",
+  "updatedAt": "2026-12-28T10:14:34.092Z",
   "source": "Yahoo Finance",
   "quotes": {
     "SAF.PA": {
-      "price": 331.2,
-      "previousClose": 328.8999938964844,
+      "price": 330.4,
+      "previousClose": 331.20001220703125,
       "currency": "EUR",
-      "marketTime": 1798117202
+      "marketTime": 1798451943
     },
     "TSLA": {
       "price": 393.52,
@@ -39,52 +39,52 @@
       "marketTime": 1798135200
     },
     "IWDA.AS": {
-      "price": 132.06,
-      "previousClose": 131.27000427246094,
+      "price": 132.02,
+      "previousClose": 132.05999755859375,
       "currency": "EUR",
-      "marketTime": 1798117365
+      "marketTime": 1798451954
     },
     "BTC-USD": {
-      "price": 48693.09,
-      "previousClose": 49297.64453125,
+      "price": 48241.91,
+      "previousClose": 49236.98828125,
       "currency": "USD",
-      "marketTime": 1798424948
+      "marketTime": 1798452869
     },
     "ETH-USD": {
-      "price": 1562.75,
-      "previousClose": 1578.08056640625,
+      "price": 1532.54,
+      "previousClose": 1577.5526123046875,
       "currency": "USD",
-      "marketTime": 1798424946
+      "marketTime": 1798452869
     },
     "SOL-USD": {
-      "price": 59.46,
-      "previousClose": 59.92848587036133,
+      "price": 58.64,
+      "previousClose": 59.7468147277832,
       "currency": "USD",
-      "marketTime": 1798424941
+      "marketTime": 1798452864
     },
     "XRP-USD": {
-      "price": 0.7846,
-      "previousClose": 0.803849995136261,
+      "price": 0.7681,
+      "previousClose": 0.7892600297927856,
       "currency": "USD",
-      "marketTime": 1798424948
+      "marketTime": 1798452860
     },
     "BNB-USD": {
-      "price": 461.92,
-      "previousClose": 466.5780029296875,
+      "price": 454.98,
+      "previousClose": 464.07958984375,
       "currency": "USD",
-      "marketTime": 1798424947
+      "marketTime": 1798452850
     },
     "DOGE-USD": {
-      "price": 0.04779,
-      "previousClose": 0.048840999603271484,
+      "price": 0.04698,
+      "previousClose": 0.048006001859903336,
       "currency": "USD",
-      "marketTime": 1798424941
+      "marketTime": 1798452864
     },
     "GC=F": {
-      "price": 3621.6,
+      "price": 3617.4,
       "previousClose": 3646.699951171875,
       "currency": "USD",
-      "marketTime": 1798424347
+      "marketTime": 1798452254
     }
   }
 }
