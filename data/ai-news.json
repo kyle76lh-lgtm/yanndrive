@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2026-12-29T18:56:58.562008+00:00",
+  "updatedAt": "2026-12-30T00:12:52.392730+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
     {
-      "title": "Régulation de l’intelligence artificielle : les grands patrons de la tech convoqués devant le Congrès américain le 9 février",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQOWxqMTM2M1VHWTM0b2pqVzR1bmtjbHMwNVdIamZNRUlOeDJadVdnb3Z3WWZZNlYtS0JhTWR4dUliVUFPWTRlaXYxbkxUVWYtcEV6bHFlbVUyU1VPUzFpUll3X1JxVHo1TkJzcFR4cEY5LTNHQ1hDazVCZElQSGxpMkoybVBiMFdUM0NnN0x6endBTUk2NEE1Q3pjWFBYVXpOTGZiZ2dMbm40VzA3NzlJc2JHajZPUm9udjJvVHBFQ0ZXV0JGSG1FMXN4YV93OG9QVU9VdFdHYWY1WW5OeFlLTHpRRTNnV1FIMm9iQzEtRFVUSXFiaUxBX0JrYUdmS3NfbGhlczJqb0EtaVpXclFrLXJJZUlkOEF4aVdINjctY01ST3kwdGJ3YXhnbUVnQzduS0k0?oc=5",
-      "source": "Sud Ouest",
-      "publishedAt": "2026-12-29T18:09:57+00:00"
+      "title": "Google victime d'une cyberattaque : un pirate a copié des secrets de fabrication de son IA",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRWI5NmtaOTQzZEF0ajFYWm53ODZ3bW10SzVRZlNMTm5Vd0FXMGpoRm4wOGNiVGdtcjA2M2JFVGtPT1J0U0V3T2VsUndCRVNOWUhxdTE5dnpqb3RmeXlKcGFaeUdFNF9CRXg1RmlxOFE5UmdQd0FDcWF5VENDeXhPdk9xMk5pRlk0d280OEhVTnBZSll6SHl3cTNvMXB3YTVfSE93amF6RWFHLTFCTG90MzF1QVpMc19RVThyNDdWRWFjVFdTaFVhRWxkTHdVNGtEN0lLUW91d1BpT2ZSVzRxQXh4SERWV2N4REE2TnJn?oc=5",
+      "source": "Les Echos",
+      "publishedAt": "2026-12-29T22:34:46+00:00"
+    },
+    {
+      "title": "Un pirate informatique vole le code des modèles d’intelligence artificielle (IA) Gemini de Google",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNLXNabDM5SThHYWJVRjFibFRmRktteXNFNzNTV1R6ZjFZRUhZMl9JbGsxRHc2MlZxeVJ5RzdpZEc2cWhodk5CNG1PTmlnNTQtNndsOVFPTm11TTE2RF9oZHpZOHNsX1R1dm9lWUIyRzV0S0hSUDBic3lPYVFmTEFBZnN4MmpvNmFNcHFMc0E1ajFjbVFMWWhMUjRFeXBmZmRTTGpnbG1EWW0zRVc3WVhQSmQ4UHNCUVJ4WUJKeUNZdTZyVE4zRU90V1pyTU92T3Ezd0lrQmRoVnFlcE55SGxGTEdfZzh0X3NpWEg2Vw?oc=5",
+      "source": "Zonebourse Suisse",
+      "publishedAt": "2026-12-29T21:48:12+00:00"
+    },
+    {
+      "title": "Les dirigeants de l’IA auditionnés par le Congrès américain le 9 février",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUF5RnhjMEdpcjhPM1JSc1NkTjRDOTVqRUVhRFFMc0lkZVhIYVN5NGhZSU9LWTRTQ3J0dXllb2Y2dlJZRzNrNlZNZHUzMzRxcUhfYlhTSDdzV1dnelBvQlNJQVZEc3VkbE4xdWRRVHN5aC0yWVFRZVhhc2l3N2lrVzRYZ0JROW1qS1czRmFMYXZ6alFHR1ZIbkVSNWFaWFNWWHhBNnRPdjQwQQ?oc=5",
+      "source": "Le Devoir",
+      "publishedAt": "2026-12-29T21:06:30+00:00"
+    },
+    {
+      "title": "Google annonce le vol de codes de deux modèles d’intelligence artificielle Gemini lors d’une cyberattaque",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRk0zUl9KOHJaTnRyMkNqSWNpamxXY0psUGh6NkVGZHZGb3JZZjBsM3RBa3VDNUZmak83QTlxNmlCbUVyZVhSMkJvRUFvd1cxNUU4OS05Z0oyN2dGNGluRGlIeWVVbkRINS0ySVROb2ViVVRUVmxkMlVXT0loYVRpa1NURzhUcWc0OFlXVENKLTd2RDhpU3lPMXlfSFBheklmOXBVaDV6Nnk1VWpzdFBucTJrT21vUUdkT2dGREhEMDN4djNNZWhiWGtNQ0JYRE5ya2REVlJ3VjRZOFVpR2ZQU0hXQUx0ay1HRWZ5My1lUWxpZVRCOWdVREV3?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-29T20:53:33+00:00"
+    },
+    {
+      "title": "VÉRIF' - L'intelligence artificielle a-t-elle révélé une fraude massive dans la recherche scientifique",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOd0JUOThlM1FQQUVtRVdwOWRMVTVmUmlaZ3BzbG1TNGtmbzR6SE9BbjAycmFhc29YWkJDaVpLN0hpam4xODlEUGI2ZTd5a1ZEcndCWExiQnp3MlFGSUVyejF4WC15SF9ibkZ5Y2k3blAyaUQ2ZGVFSGdZMEN0Q1hYLWxTcmZYLTdwV2xldDFmX3lOb1gzR3pEemFMa1ZCeTJZQ2QtS0RjLTg0c0c2YXRudEIzQ0UyR1p6dy15TjF4LW9TdVk4S3JRMWdFNGdYNFVfRUtSUWZ2SmtqV1hrSmY1aTE1OUlwc0F3TVlLeERZTl91akdZbGZKblExNHRvVXdHUFE4N3prc3JVSjQ?oc=5",
+      "source": "TF1 Info",
+      "publishedAt": "2026-12-29T18:48:28+00:00"
     },
     {
       "title": "Capstone Holding Corp. lance sa filiale de logiciels d’intelligence artificielle (IA) Tephra AI",
@@ -15,22 +39,22 @@
       "publishedAt": "2026-12-29T17:05:26+00:00"
     },
     {
-      "title": "Google annonce le vol de codes de deux modèles d’intelligence artificielle Gemini lors d’une cyberattaque",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRk0zUl9KOHJaTnRyMkNqSWNpamxXY0psUGh6NkVGZHZGb3JZZjBsM3RBa3VDNUZmak83QTlxNmlCbUVyZVhSMkJvRUFvd1cxNUU4OS05Z0oyN2dGNGluRGlIeWVVbkRINS0ySVROb2ViVVRUVmxkMlVXT0loYVRpa1NURzhUcWc0OFlXVENKLTd2RDhpU3lPMXlfSFBheklmOXBVaDV6Nnk1VWpzdFBucTJrT21vUUdkT2dGREhEMDN4djNNZWhiWGtNQ0JYRE5ya2REVlJ3VjRZOFVpR2ZQU0hXQUx0ay1HRWZ5My1lUWxpZVRCOWdVREV3?oc=5",
-      "source": "Anadolu Ajansı",
-      "publishedAt": "2026-12-29T16:56:05+00:00"
-    },
-    {
       "title": "Sam Altman, Dario Amodei, Elon Musk... Les grands patrons de l'IA convoqués par le Congrès américain le 9 février pour mieux réguler cette technologie",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOT2dSMnYtbDFvWXdYTGpmY0N1ZWtkeXdhM2tHcVdtRThwYUZtUUhTOW5sSnRwcm54aVhIU0V6VTBVbmlPWUhYYmZ5XzJidFdqOHU1d0k1S2lDX2kwcXAzZEZ3S2NUVnJ0ZndaNDV4Nk1mRFdCdXZIam1hYkx2Q2xmUy1ERzZ6eV81RE54SWRpYWtNNkR5YUJkUDlxX1gxYlFUeUtCWnJHQ0pZYjFILXBUcF9qUzJWWlVnTWlxbkhDZWZMQjk1WWtGYVgtV09GQmhvZDEtVnVkdldsOFVGQWp3Q1QtX244YVhJRHhsT0x3ZzdEVFBGRDVTOUFyOXBkb3Z0Tml1bkZyQ2hnd0xVYzFWcVZJU2JtN1ZWSmFPM2VWeDVHQl94aTRWRGpfYU1yQnpabExPWS1PT2w3RnRVUEtnUQ?oc=5",
       "source": "BFM",
       "publishedAt": "2026-12-29T16:45:14+00:00"
     },
     {
-      "title": "Les dirigeants des géants de l’intelligence artificielle (IA) témoigneront le 9 février devant une commission de la Chambre",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX2pKenBWTXRFalpqVUU2WnVSVXZYZm5OeEN4NmdIUnIwcVFGTXY1ckJXeWc1WS1iTDduc1hBZkwwUkhrNXJNQk90eEs0QjRrc2RUalc1ZTF0d3JYNWlXWkFHWk5QS2RTT0tIbkVsM0I0VnNyc2ZiVUZiR3pVd0RQdzV5QzlkY3d5NTZoa3VmeGhWSFRpR3NDeGQzY2J3LTNuQlR5NE14QUdqTFpPTk13dldLT0duQjVBd3dudjYzR1Y3X0NrNVZJdXoxcVN4N00zZmRmZzdocnh6TTZiOGVKTjdfdkZLSnZ5NXdyT2JB?oc=5",
-      "source": "Zonebourse Suisse",
-      "publishedAt": "2026-12-29T15:58:12+00:00"
+      "title": "Les futures formations de technicien en robotique et en intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzFRd0FXUEU3M0RrY0NGM1dTdXZMdlByNzRPb244cWVMWlFNdE03NXA3SHN6ODZycmRuR1RqT2V5aEZMRjFwdlpBb21kSjdxQmRib2R4ejlTbURIcXY5THVocjFOUHJJYUpjaDlPZGF0TnhaNWVlU2R6M2NUcVB6amp0RkNPODc2MDJlMEluNVR1VlJVNVFLYmpwVlJvM251bGRPeXI4YVIyMUk?oc=5",
+      "source": "jeu.video",
+      "publishedAt": "2026-12-29T16:22:47+00:00"
+    },
+    {
+      "title": "Podcast IA encore du taf ?! : Quinze agents IA au quotidien : gagner en expertise, pas seulement en temps",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQbWhmenh2eDQ4MUE2UTVCWjduZzNVTnYtbXhuMk5RbFhla1RqRlhPYzhLNjlzWXdLYmw1aEJablhoMlpka1ZFRXJ1MmFpNDlvTVBsbEpDcmx0N0NKNjhyRXduQVVVV1pzSzg1SDRFRjN5V3AwcmU4NEpiYlVYcUVtd2hQYlpqYk9fcEs5eTlHYjI4U0dGV1ljLS1HQnVDUFFqV0Zka2tNZlBBY1J5RVVMZGZudVZmZW9PalhuME9Ib2Y2Si02R2lyMW5jZlBabjJTMG9TYklaVVFrRzVqZl8wRS1mTnpSOEpWOHJGSEpncnpLVG1vNjBMSXIxUmlZMnZ4RUlWend0em0tcF9KZXZMOEhrMmdacjZScmFVY1F6UnpOUFB6?oc=5",
+      "source": "Ouest-France",
+      "publishedAt": "2026-12-29T16:21:34+00:00"
     },
     {
       "title": "2026, le grand vertige de l’IA",
@@ -49,30 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPelNTUlpTNjJyR2h3UXNyVm5hYUVVWHJUY25ab3FtOGZCUmtUVWhMaEhhdWoxU1VlczdPbmJCbHlTLU5iUFgxZVlXbDJkcWd0Uk5yLWtNdXNvaEs3VWEtVUtXQUx3bGI2VEdBTnhEdXFXM1F0SVREZEtfLXRCQXdwNS1Ybl9uT3NzWXJLWTVubkZhQkE3bVFVMmk3YXIwU1lSclJidDVMMmVNSjFIWjdQTEtZTXZmOWVfaWhieHNjZGJhMS1zdlEydzcyV1loQ1F4alVWdm0wODhqT0Rt?oc=5",
       "source": "Le Revenu",
       "publishedAt": "2026-12-29T15:34:00+00:00"
-    },
-    {
-      "title": "IA : « En Californie, les bureaux sont remplis de gens qui parlent à leur ordinateur dans des pièces fermées",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOVNHTi01UFJNWXJjTU9hU1VwUWdPS3VqWlctUlJuZ2s4ZzFhTGJBZzRkdnhhUjAtYmlDeWRWRmpXRGJELXVhOGJVRlNGM1Yzck9qSnFlMVZTSzhjeXEtN2xyelF5Rm9QMU14QnRRVWcxTlFoLW5aYUdjb05GMG5UX1FISDJfTnktQi1OZXJhclN6dDRyU0pDWHhTS3A3OS1PaVAtM2FoelFyUDBYZE9tNGkxckdtdjZPWDBSc3JlQmhGWW8zbVFtQnplS056dXZIa0Z3TmpCQUlOR1gyOUw5VWJoMkQzZXp6cndj?oc=5",
-      "source": "Les Echos",
-      "publishedAt": "2026-12-29T12:25:09+00:00"
-    },
-    {
-      "title": "Quand l’intelligence artificielle devient le confident de nos solitudes",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUEZ0b0J5cHJOMGxsbzVrU1dTallVdmlmdE9OT0RUVlVKQlhJSHhhVTR4OVB4TFNwOWd2RXZVMW4ySU1YcVNPMEpYeC1GRVJLZWVrSUJ5ZzVudXQ0OUZ5c1Q0dDl6SHA2Y2JuTUYxd0Z3ZHpxNDNELXJGc3hqMnVVZzlvdFcxU0hHWlVHaWxfX0NVU253YzVLYkphbEprOTh6dXk5U1JxYnluQnlJV3hISHJvTENHcjJnYVc1WFVTNThKY0RlZmRqQk9HcEJ0djJlNWpiN0NMVmRLZTRNRzIxcEM0RmRBVFpxZmtZ?oc=5",
-      "source": "Atlantico",
-      "publishedAt": "2026-12-29T11:29:58+00:00"
-    },
-    {
-      "title": "Le thème de l’intelligence artificielle (IA) soumis à un test plus difficile, les investisseurs recherchant des gagnants au-delà de la technologie en 2027",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQlVXOG1FbW16UTQyRTg0MEdBT2lZYUtxMEhWVTVtZmFUcU44SVoyNnFweTA1eFA1TUFiQmJORVgyX2FtbVBTeXlsc2RVOTEtWTA2RzZBcTc2a2dQa2F4V1NhYXNMMnFneEVBZ1R2bnZGaTF2eGRFSHQ2OGFmYXVleWFxV2pDWjlGX1ZpT2ZIcG0zMkNmSU1XTncxckh6Q1d6TjkwdDFqYzQ5TmhRTlVKZkJJVDJ2bDVXMzM4T045V1FGR2wyUFB2alNVVFQtbHViVHhGVkVsTFdOVEhHbFpON3NNX091ZGxtSC1BUkthUQ?oc=5",
-      "source": "Zonebourse Suisse",
-      "publishedAt": "2026-12-29T11:01:54+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle a poursuivi sa course en 2026 malgré les avertissements apocalyptiques et l’opposition aux centres de données",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN1I3amZya0diT2htQWtrMk1VRG0xZW5ERllJTkdxVDJGamtKcHF1Qmwwd2RReWF6M3ZzMjJnb2RZN3RMUmFZOTRNNjJ0ak5kT3BveXdNQUwzQ3hlNWFKaWtSaVIzQjhYQzQ2VWRzekFCbmNuaUVhZTcxb2RNTzhwalBoQ1F2Yk9xdzJOWktkYVlEOF9sTmdHd2RzU21EYkR1SHkwMi1kN1ZGU2EwVTZvOV91RVJRQ3B4ZEZuRDFuQ1RYdkszQnBjN0puQThQV3lVZHgxX1I3ZS1YMk9abXhGYnM5cHpNcHVUWFRSRGpB?oc=5",
-      "source": "Zonebourse Suisse",
-      "publishedAt": "2026-12-29T11:01:21+00:00"
     }
   ]
 }
