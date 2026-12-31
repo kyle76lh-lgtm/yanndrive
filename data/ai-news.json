@@ -1,18 +1,36 @@
 {
-  "updatedAt": "2026-12-31T01:27:50.430265+00:00",
+  "updatedAt": "2026-12-31T08:27:04.366298+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Cyberattaques : une entreprise bretonne alerte sur la montée en puissance de l’intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYTNkeEdRY2tkSzRRVFRRUEN6MmxUXzQ2UTlCdTlNVnRKX09BYVp1b2pFTG9EckVHUjYzRWk2cFJtMzRoMTJxQVNLR1RFQlB5MjhFREN0Y1daRkxqTTRRbnZqR3p6TFhFb21RcHpmbWZzVmFtWmY0MThZcF81TzZtQjRfM1JQZ0RPYWhIMVB1Zk1EUlpBU1QzSE1oMTZ0cU9OcjM2Vml3eFRHRDcyOWhKNUNNNXpoNF9BUXNjc3M2Y0lTc2VPdzl1c2p6akRLRXM?oc=5",
+      "source": "Hit West",
+      "publishedAt": "2026-12-31T07:55:51+00:00"
+    },
+    {
+      "title": "L’intelligence artificielle démocratise-t-elle le piratage ?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnZQZ1l2SVV4ZmlwdmxYZWppQzJaeVhIR19PNWxIb01xYmlURnJ5TjItZ0FzMlFTQUtsNlR4VnhkcVkzR3M5cjhWM281LTZIRFFOUmEtSDdJRU9mWHVEVXNUbFJ4QnBiaEVBZXlLMHd0Slkxb1pCWUx4dWxKclJMdGg0bGdJYUdQMzZSQW04bmpIZnRlbGRsZnJ0UEFqZw?oc=5",
+      "source": "ActuaLitté.com",
+      "publishedAt": "2026-12-31T04:07:54+00:00"
+    },
     {
       "title": "GTA 6 est le meilleur argument contre l'intelligence artificielle selon ces développeurs de jeux vidéo",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcjZGeWt0ZWI2ZEd4TldIVGsxTTVxVkkxYVhSaWhjcHlfVlJMYUZ6WjZrVmxqYjN1Q19Vb3p6QzRXQ3VQbTExZEhVUkFQX2ExZ3M3d3QzeTczY18xSk8tVU1XSWdUSDlYODY1Mm8xZXRVU3Q2NVpDQ1JHeDVQMHkwNUNlRnoxOTFLYWVlYmhMYXhiWjhDQVlBck5SemtiZUtHclFwVEZLSGlDMG1QeGFtOTFwdkhjRHoycklQbTA0WG5TQjNUMUV6Tk1DaG9oVUJNUi1ZY1BGdTJXakI3RlE?oc=5",
       "source": "JeuxVideo.com",
-      "publishedAt": "2026-12-30T19:37:51+00:00"
+      "publishedAt": "2026-12-30T20:32:30+00:00"
     },
     {
       "title": "Wall Street recule alors que les incertitudes sur l’intelligence artificielle (IA) ressurgissent",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPak11VEhOZ1h5OFRBQzkxOFlXdl9CT1g5aFJiU1d3V0UzR2tzRVJYUjB4T2lrcTBUUEQ5QXZHUE1tNlpQM0NWYVBTWk0taDFoVXZJaXQ2NkZYNGNyRVhxbl9iQmttNHZUMkNROGg0UEgtUGNXWXRGTUJLS1lXOXpBVWpzWE0wNFh0VkZEOXdIX1hTeXdLWE1jTHFuY20waEM4dU1QOHk0VzA0LTlvbDh3Q0t4OEVhMmNMekFBM1FhV0lobVZDRExIOFdMMWdhVUtlNjlid3gxWEI3SFRCckZfUzZMS05sNnBoaGZJ?oc=5",
       "source": "Zonebourse Suisse",
       "publishedAt": "2026-12-30T19:31:13+00:00"
+    },
+    {
+      "title": "L’intelligence artificielle ouvre de nouvelles voies pour préserver les témoignages de la Shoah.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUd1MmhGZWhVVVdsVmFpU28tQ0VDQ2RTUmN4THNqejlTck5Hb2NHNlNWU3VIaDc2N2RkUkdRNUx1Y0VXRnlIOUQ3S1hzS1RpZzNXWnFIZGJyMWg3S09WT0VndXczTlA4MDNBZmFjX2NPQUpJV0RGdGZLVXZ0Z3ZiN1J5R05rS3k5OEZ6bElBNS04aWpCVzJKajNBQWszdUhwMWFuRXNmVTJKT1JaWFdaLVl5N2VBaE14VzlPNTdMU093SENzLXFvSmRWZw?oc=5",
+      "source": "IsraelValley",
+      "publishedAt": "2026-12-30T19:15:47+00:00"
     },
     {
       "title": "Intelligence artificielle, failles de sécurité… Pourquoi les cyberattaques se multiplient en France",
@@ -55,24 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWl8xNXZGejVXOUZqLVBzQ0ZvTUhtVjA0SS1JRUxmYVlDRTJtRF9BdWNwS2VodGVheW4wdUM4X0tLZld2TFJDUVU5dGo0ME51UGVLelZPUTVFdFdTZTV3WnhZVkxLYk5wTkMwVHQ3NTNNZGVtWnJibXA2WnZNeVJtMXQ3aGw1Vm9tT2tUQ2JFeXNsYjgwRTFxTHpVSndmOUlVN2tZcWx5VzRSa1Z2UGtKNU1ZOGh4aUFGcWhHMmxPNFlUMXBYWlh5a2UtU3YwZm01VHlSSXpMaC12eFBfeTB4VEwxbHJxdFROc214NGxUMkRRQ01qaVRaQkVmOHBpUQ?oc=5",
       "source": "Le Point",
       "publishedAt": "2026-12-30T16:30:00+00:00"
-    },
-    {
-      "title": "Cybersécurité : pendant que nous nous réunissons pour décider, l'intelligence artificielle attaque déjà",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPajJKS191Tk93QWx4UHZHVkFFdm13WDR6eGp0LUhOWEdrNkx5am1LQ0ZmX0l5eHhSVlpmYUgyeUtIWEl4RjF4eHhCbkZHelRrenNKTjdlVXdCQVVYNVZCb2RwT0ZFTC1kdFljWFgyVXgtMkEtWkVsOVNYaTZNdThJQTM2a2hmMTJReW1HQ0k2TTUxRk1tTXNoX29CTndMNWtob25qcS15X0d1bW83emhsNDE1LVRlc2JoWGo2V3NtOGR0eGpaSUE1MktTRDRreHRVcm1oWExwZ2Q5ZWxHcDQ5VGJ3ajdxUDg?oc=5",
-      "source": "JDN",
-      "publishedAt": "2026-12-30T15:56:58+00:00"
-    },
-    {
-      "title": "Présidentielle 2027 : vers une place prépondérante pour l'Intelligence Artificielle dans la campagne",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVpHX3pyNF91azRiZEs2ZjUwbHpTZ0Eta2t0YnpxRHRuLUIyTGktN3BrNDY1czhScWFMMl9TRUUxcFMxc0RsZnRub3dvSTYxdkFEeFNBWjhVOEtmN1N3X0JNUXRZeG5saVpGZndwUk1Ld3Z0emdGdW1WUnYtUHdSWkJFUWxUR29fa3pRQ1lpSGNjTnlDUHJFZlhEaWYzSV9vV0J6eWpTRVhBNnlZdmxiVEN5WE0?oc=5",
-      "source": "RCF",
-      "publishedAt": "2026-12-30T15:35:00+00:00"
-    },
-    {
-      "title": "Intelligence artificielle : pourquoi les data centers suscitent de plus en plus d’opposition en France",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMnFxa2pQZHk4ckxlOVk2SzVjbWFhaTU3bE5PaTdDTjZCeURyeEhwTTBKb0JObWFzTTlzczljNTFaTE1sZlhIbnhubXVUQWpLY3g4SUhPS20xTExibl9TTlNnM0RyLXhaa09XU2FIOThCMnNtQmx0cXhEdUxWVFdtRzlUZTJUSk5ybmVTVXFOQ3JnSWgwaEhUUk13c1B5RlNfYjdydFpqaWl0NmlxTkxXQTFCYk93dzlmeXV3dXZvNjRyRFpsV1NWQlc1d0E2c3dHUHB3bFVwX3VER2ViWXJMVnpRekw?oc=5",
-      "source": "La Vie.fr",
-      "publishedAt": "2026-12-30T15:09:00+00:00"
     }
   ]
 }
