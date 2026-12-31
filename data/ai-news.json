@@ -1,12 +1,30 @@
 {
-  "updatedAt": "2026-12-31T16:39:14.040916+00:00",
+  "updatedAt": "2026-12-31T22:13:24.396977+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Chez Meta, le patron de la branche IA qualifie les humains d’«attardés» qui seront remplacés par l’IA",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZWZhUEZ2SUJsTkJpZlRWd00wMkRqSDZLVW9BWkJyYmJ2WGFIc2x6UUhmcFJldVBGQWVlY0ZmdXdCVElnTXNIMlJNTmY4QnVka3dGVUYyRk80eXJKUThJZ2JuYmV6ZnUycm9DMzNnYkZXY21MREZNTnJvV1FkV3FqMUFoWDg1M1QyN050dmxLeXFHdjhqMTZ0TXN3bkRQUWFjXzVhN2o2MXU3M19TalFtS25ldm5RcWd3aUg4T1lIUGVmSTZaTWVVQi1tRnFSdEVVVnd5azJRbWowTFdtTVlKZjJlVnFPYl9YM2RLVjdoU08yYzBaT2RJaXVlRDlRVUNVaEhHOTZMTHJyVnlRYzVz?oc=5",
+      "source": "Libération",
+      "publishedAt": "2026-12-31T20:50:29+00:00"
+    },
+    {
+      "title": "Pour Marie-Pierre Planchon, voix de la météo de France Inter, les images générées par IA finissent toutes par se ressembler, et le problème n'est pas esthétique : \"ça abîme l'imagination, ça coupe de l'imagination\".\n➡️ https://l.franceinter.fr/h0I",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMnlzZnZrb1A3QzBwSUZkZHhIOGRjMHp4OXhucGRqci14UW91NFI3S25GampsV09JWEpBS2s0cnhTMEN4NzdVajFrbzg1eTk4RUpmZENobVZIRUVQLU8xUk1FaW52NUxaTTV5ZGRjc3B1cWpkTFRFVU9uenZzOE42UkFWMkctX1BUdFJhczBsYXAxWGRrb1N6SkhnQkpmRkVIZ2RjTVBJaFBPVXlTMXotZTZtQ1BjQ3h6Y3hhZjZIa2dZRnBjUE1XejVkOXhVbzhaOElGSDBrcTZlM25zdUxlSXNJZVJhdGUweWFEa1lFYVZnMkdvM3BjMA?oc=5",
+      "source": "Facebook",
+      "publishedAt": "2026-12-31T19:52:59+00:00"
+    },
+    {
+      "title": "Cuda, l'arme maîtresse de Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnBUTFM0V1FXQ1lrMlNfOVhJNXNvQlBQRUVmT1ZMTnVhVlBfQU8zVXRxRWxsSXNYNmQ4cjhWT2hVS2hEaEo0dXhpNmxnS0J4a09jUkdBdzdLblU5T2ItTE1lQktoNFBLWEFXMmF1Rm51YkpXMHpGb2ZfeWtzeVhBNmhkOUxkTHNtTUJsSkRWblZmT3ZoWlhldHZiakJETFpRM1E?oc=5",
+      "source": "Les Echos",
+      "publishedAt": "2026-12-31T14:29:19+00:00"
+    },
     {
       "title": "Assuraf intègre l’assistant d’intelligence artificielle Claude",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORllUY0ZpakRRQkJJSWxlLTZTNGpRQjN4LWMzZmdjN3dMYWpmaHc2TVhJeXQzWlM5MTR6eDhGZ3c0eDNxbUFYanN4dHF4SmVTbmNBRjVjeXpOdEk3ZFdndE5xWkYwSFVZM2Z1a2dmaVc2eFFZMjU3RnhGQ0JpblAwaU5kbmdiaWVMOWh6bWJBWlItSjIxVHliaUk1MXdtM0E?oc=5",
       "source": "Atlas Magazine",
-      "publishedAt": "2026-12-31T14:16:44+00:00"
+      "publishedAt": "2026-12-31T14:16:36+00:00"
     },
     {
       "title": "Cette prétendue photo d'Élisabeth Borne avec Jeffrey Epstein a été modifiée par intelligence artificielle",
@@ -39,40 +57,22 @@
       "publishedAt": "2026-12-31T10:00:00+00:00"
     },
     {
+      "title": "Serment d’Hippocrate : faut-il y faire entrer l’IA ?",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWpqMGtVdzl5Vzd0NUpSM1FEd0xYc0tPbldGTVZEOWZGLWo4YVNfRm5wY1lFaXpmOFZIX1g1NnN6S1hxeU8wYUc3RW8xX0U2Wmt0X0pZSkMtVVdtamdBOF8zd2RXblJQaGFyVHZGclN2My1pT3MyWG5TZmctVWtST0hvelJmZFNVSF9YRTRRM1JvMXUzWXplU3BjbXl1blBBR2d3?oc=5",
+      "source": "Medscape",
+      "publishedAt": "2026-12-31T09:55:22+00:00"
+    },
+    {
+      "title": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWFowalA5ZVhNVHhpSXRVOHItcUhDd0VzT3VaNVF6UGhObzVFN3dDUEY3Zm5BeGpQMlRLT3VJQ1F4UWVXS0tlbkJ0VXpzYjEtbVRKbHAxWUIzS0JYSzBWd2hMZGkyYllvaGliUEtRUVZDa0Z3cEFfUHpHUDBGZ1FCVEhja2hzOVRaR3dtSHlTWTlmck92ODNQVFhZMmVtdGVhdGdyVXN0UHp4eG1SLW8tTy1NOEsySnBTcDdjQUF1Z0NMSXNPMGJSWElnd2RVMmNNbnplTERBZG4waG9BeVI1T01zU2hWUQ?oc=5",
+      "source": "Le Monde Informatique",
+      "publishedAt": "2026-12-31T09:13:45+00:00"
+    },
+    {
       "title": "Livres et intelligence artificielle : les écrivains réclament leur part de décision",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzBzRmM3YUR5ZURmX2VxLWxiOHhtdHVHMGJJNUJMUWN2TV81WVJmc2k5emtYN0lnUTBRR0MxYmhFenZSZWlvNU5DZGxQeG9lM1RlUkxVY1BxVS1MUnJxT1kzTTZSQV9oUE43NW4wXzRpNEpONWNQc1ZGUzFSR2lrS2d2LWJuU1RmSlpjWk9Tay1uVU54a2t3amtrRlk0MEZRdVNSeWtSSWxKU1VIOWJBdnZiQ1l2NDBVSnVZOG9WTVo2Q05lcE9pZWROWQ?oc=5",
       "source": "ActuaLitté.com",
       "publishedAt": "2026-12-31T08:42:00+00:00"
-    },
-    {
-      "title": "Lettres codées, manuscrits antiques... L'intelligence artificielle révèle des siècles d'histoire",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX3dvVGhmRHpfX3ZtR0Z4WWtMWVZ2QU9ZVUxEQXg3czM1Zk5UWWhvUjJYeklLTkRkeHpMTVhCWlRKeWpGWlozZjVVemNXVTQ0YWFTejdRS0kzVUdoUWFxb2Z0SDdYczkyajZFRVVuRXR4NmQtLUc0VlNRc1BfZURXNm84dDZKWFMtVEdGT2cyckVrREFld2Q2M092UXVxemJfWTBNU2ZvLV9KenJ5NU1oVFJkVnlOOW03VzkyT1JNSVFiMzJTMDRyNWV1eXhXUnNtVG0yVWdOYUpRaENhX1J0RFhUbnFqZHM1cFo5TTdRVVdoNk0?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2026-12-31T08:32:06+00:00"
-    },
-    {
-      "title": "Intelligence artificielle, généalogie, traitement de texte, retouches photos : les ateliers numériques reprennent chez Clic@Rosières",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSDNsUXhNOXVvWVZmTkZoNDJvSVZtLUc0ck0tdFF5SWdjQUlJbzViWnRlY2NwRnFPYUFiT3dmcmw2ZUZ1M1ZsUFpMd0FkQThoNjBiTmJGN09yQURva2RQb09YY3U1bGx2OW1ndWJBYzU2eWZSMVltTTRjT0dMWmxPaWxYb0dxZG5ab1BJTi1FVkZOUjF5MEpBWXJSUE84ZEZTVzk5ZDZXYWRSZmRZRVZCNUNvZGVYNFdRR0hpMjA2a1lXQXZkampoOEp0dXU2bVpGTTc0WEVBbzRYa3pUMUYtQ2NGbnI1ZXBQbDh2N1ZDU2M3LVBrUE5faFdnYmJGUXhjNUdTajU5SQ?oc=5",
-      "source": "La Commère 43",
-      "publishedAt": "2026-12-31T08:11:27+00:00"
-    },
-    {
-      "title": "Cyberattaques : une entreprise bretonne alerte sur la montée en puissance de l’intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYTNkeEdRY2tkSzRRVFRRUEN6MmxUXzQ2UTlCdTlNVnRKX09BYVp1b2pFTG9EckVHUjYzRWk2cFJtMzRoMTJxQVNLR1RFQlB5MjhFREN0Y1daRkxqTTRRbnZqR3p6TFhFb21RcHpmbWZzVmFtWmY0MThZcF81TzZtQjRfM1JQZ0RPYWhIMVB1Zk1EUlpBU1QzSE1oMTZ0cU9OcjM2Vml3eFRHRDcyOWhKNUNNNXpoNF9BUXNjc3M2Y0lTc2VPdzl1c2p6akRLRXM?oc=5",
-      "source": "Hit West",
-      "publishedAt": "2026-12-31T07:55:51+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle démocratise-t-elle le piratage ?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnZQZ1l2SVV4ZmlwdmxYZWppQzJaeVhIR19PNWxIb01xYmlURnJ5TjItZ0FzMlFTQUtsNlR4VnhkcVkzR3M5cjhWM281LTZIRFFOUmEtSDdJRU9mWHVEVXNUbFJ4QnBiaEVBZXlLMHd0Slkxb1pCWUx4dWxKclJMdGg0bGdJYUdQMzZSQW04bmpIZnRlbGRsZnJ0UEFqZw?oc=5",
-      "source": "ActuaLitté.com",
-      "publishedAt": "2026-12-31T04:07:54+00:00"
-    },
-    {
-      "title": "Wall Street recule alors que les incertitudes sur l’intelligence artificielle (IA) ressurgissent",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPak11VEhOZ1h5OFRBQzkxOFlXdl9CT1g5aFJiU1d3V0UzR2tzRVJYUjB4T2lrcTBUUEQ5QXZHUE1tNlpQM0NWYVBTWk0taDFoVXZJaXQ2NkZYNGNyRVhxbl9iQmttNHZUMkNROGg0UEgtUGNXWXRGTUJLS1lXOXpBVWpzWE0wNFh0VkZEOXdIX1hTeXdLWE1jTHFuY20waEM4dU1QOHk0VzA0LTlvbDh3Q0t4OEVhMmNMekFBM1FhV0lobVZDRExIOFdMMWdhVUtlNjlid3gxWEI3SFRCckZfUzZMS05sNnBoaGZJ?oc=5",
-      "source": "Zonebourse Suisse",
-      "publishedAt": "2026-12-30T19:31:13+00:00"
     }
   ]
 }
