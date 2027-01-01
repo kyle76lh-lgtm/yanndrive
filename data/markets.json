@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T02:45:42.572Z",
+  "updatedAt": "2027-01-01T10:19:02.422Z",
   "source": "Yahoo Finance",
   "quotes": {
     "SAF.PA": {
       "price": 328.7,
-      "previousClose": 331.20001220703125,
+      "previousClose": 330.70001220703125,
       "currency": "EUR",
       "marketTime": 1798722198
     },
@@ -40,45 +40,45 @@
     },
     "IWDA.AS": {
       "price": 131.85,
-      "previousClose": 132.66000366210938,
+      "previousClose": 132.57000732421875,
       "currency": "EUR",
       "marketTime": 1798722000
     },
     "BTC-USD": {
-      "price": 49209.85,
-      "previousClose": 49938.203125,
+      "price": 49500.8,
+      "previousClose": 49323.1875,
       "currency": "USD",
-      "marketTime": 1798771538
+      "marketTime": 1798798735
     },
     "ETH-USD": {
-      "price": 1591.66,
-      "previousClose": 1594.556884765625,
+      "price": 1613.47,
+      "previousClose": 1597.609375,
       "currency": "USD",
-      "marketTime": 1798771535
+      "marketTime": 1798798735
     },
     "SOL-USD": {
-      "price": 59.93,
-      "previousClose": 60.36581802368164,
+      "price": 60.73,
+      "previousClose": 59.76146697998047,
       "currency": "USD",
-      "marketTime": 1798771536
+      "marketTime": 1798798738
     },
     "XRP-USD": {
-      "price": 0.7404,
-      "previousClose": 0.7569190263748169,
+      "price": 0.7483,
+      "previousClose": 0.7391080260276794,
       "currency": "USD",
-      "marketTime": 1798771535
+      "marketTime": 1798798734
     },
     "BNB-USD": {
-      "price": 463.26,
-      "previousClose": 463.3440856933594,
+      "price": 463.24,
+      "previousClose": 463.01593017578125,
       "currency": "USD",
-      "marketTime": 1798771529
+      "marketTime": 1798798721
     },
     "DOGE-USD": {
-      "price": 0.04617,
-      "previousClose": 0.04700800031423569,
+      "price": 0.04661,
+      "previousClose": 0.04611799865961075,
       "currency": "USD",
-      "marketTime": 1798771528
+      "marketTime": 1798798724
     },
     "GC=F": {
       "price": 3554.2,
