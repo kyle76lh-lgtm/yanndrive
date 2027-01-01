@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2027-01-01T18:19:59.940563+00:00",
+  "updatedAt": "2027-01-01T23:53:10.396980+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Un groupe scolaire américain qui mise sur l'intelligence artificielle pour l'éducation des enfants prépare son arrivée en Europe",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc0k1MG9hTGFOamVqLTdZdlJEVUVKdF82QkVSS2Vsd2pUZmtqejZTMVd0Q0c0azRITEozMGQtVnlSbERRRDBGZS1oWFByU2VjSk9Cd0E4V2J3clVaN3hmams0UGZJem5xMHZpSWhxQWMzUVAwSnNRc01DaVZTU0lrczkza3VVYkdDcFM1UUFtdGdhRjh0U2Frd1J0Z2pzUEVQUUNMRjczZkZpdmJCQzdzcw?oc=5",
+      "source": "CNews",
+      "publishedAt": "2027-01-01T19:31:12+00:00"
+    },
+    {
+      "title": "L’intelligence artificielle, quel avenir pour l'Afrique ?",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNTBpejZsQThYR3lQaEctcURpcjZ4R1NQYTlWWGVKUU00NEl5MGxMaFFQVjlqdlNqVW1qaG5pYmpZTURTTHlsTk1BVldhT3U0OTE2WHUyOG1aT2dVcVBLbHBlTzhHeWFXVDBTOXpaRnVHcjVCVTM4ajBR?oc=5",
+      "source": "DW.com",
+      "publishedAt": "2027-01-01T19:06:51+00:00"
+    },
+    {
+      "title": "Bientôt la fin du tapis rouge ? Les géants de l'IA voient arriver une vague de régulations",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNnlPblRXS25HclZ0N3BDcm5sUllneEZIR3p6Y21VN2ZfYmg2azJ1dTJWc1kwbk11YWZ6Q0lRMWljRjdjejlIemdVZGVEMTUxRVlueTlHendaSFBtakJiOWdiYnIyTVpZYVpyT2dHOG1UQk9VQkhtT2tEdkQyTkk1TXVObUlaTlZwTnlMVXdkSkd6ZWxfbzNyYVpUSGc0SVJ5a3Y4TXUxbEZrN3ZUaGcxQ1Jjd09OQTFSSGhDNmtza1RaQWI4RVNlUmE5aDVIU1dhWHB5cWtfbkM0TE5Oa2kwZTNmd2hOM1lua0E0cHJ3?oc=5",
+      "source": "Les Echos",
+      "publishedAt": "2027-01-01T18:16:47+00:00"
+    },
     {
       "title": "Les dessous de l'infox - Journalistes : demain, tous remplacés par l'intelligence artificielle ?",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVlJRZzBpSzl1aUdWb1JwelF4VEVKNFUtb19JWGFKYTNRbFo1V1A3WG84aXZjSG03SlRySTVwcHJnWXljdkFTSzFkRnhNaHZKc0tHckxSTnJxeWVjbU9MTXNPNFlZTU1LX2xINHJyZnc0a2pYR2h3cVBrRHFnYmZqYkh2RmNBS3hEcUk1REFiN2pNeWVXUDIyRS1zblhJdkhqanRzYlM0V2V1VXF1dUxYOWdYS25xRjF6bVZXOXAtcERrZGRjZkxSNm1CTTAxTzQ?oc=5",
       "source": "RFI",
       "publishedAt": "2027-01-01T18:05:55+00:00"
+    },
+    {
+      "title": "Élection présidentielle, intelligence artificielle, industrie… À quoi faut-il s’attendre en 2027 ?",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbXZsZ2E2YzJfT2NwX3E1eVVGUFpyczh2MkVfUGtSVWJUTVEtQ1hqUzNfbWxhNFF0MlRzaHZuOTgyTVNES1luVG5uZU9PS3pwdEtTT2JuWWZGZzJuU3J5RjZVVE5GODRtdi01dzdHclRfNUh2bDNxSjA5ZVZJLXlfS3ZqLU9Eb0ltRTU5bWtYQXVMMmcxNmpOcjZRdFdIVlJKQnI1X2R5SWFrUk45ak5feTBGbXNoLWRfUW5ONHlOajdIT2o0T25OZ3NVc0lJQTloVGZoaHp5bzU4dw?oc=5",
+      "source": "Sud Ouest",
+      "publishedAt": "2027-01-01T17:00:00+00:00"
     },
     {
       "title": "Souveraineté : L’intelligence artificielle permettra-t-elle vraiment d’accélérer la relocalisation d’usines en France ?",
@@ -45,34 +69,10 @@
       "publishedAt": "2027-01-01T11:30:39+00:00"
     },
     {
-      "title": "À la Villa Créative d’Avignon, l’intelligence artificielle donne sa voix à l’art -",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY29mOTltME1malV2bDRkejRtUzZCaC12cU9oU3htd0xxa3d1c3QzSng3c09Md3lWSkhhTjdmY0xId1lOclNVM3Z3anN3OHdsOF9UMVdXOWNjV29wYndTVXVFVjRJOGs4NDBEMnc0dHplYkJPTkpNT3k5TTVUeWN3cjJEQTJlUWpHMEpfZVRNTzE4X1FLQjMtUUZRVHVrMEtJSGo1NjNTUWRaX2d6NXVYZmxBM1ltRHdhTzZybnVWdEhxano1SUE?oc=5",
+      "title": "À la Villa Créative d’Avignon, l’intelligence artificielle donne sa voix à l’art",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXpoMnVLQzEzSnQxeHlHSmU5SG9uTUk1cWMzSHJoR3ZFeHNUd1NMWGZMcUJqdlFaN1I2d2p6dFJ3eEJjWG1zalNxbjNLWXAxSnZqd1Q4WEZWS3VwbnE3UXBtWHhfal8tbzl0MzZZSk1FZjNXWUhCS3pfR0c5QWxmYUpFY0pZaVNJOHhmRjV6ekJjODNqZE4xd1QyWWMzbzlaM193R2pEUXFVRTRvUmhuTFF0SVFWdw?oc=5",
       "source": "L'Echo du Mardi",
-      "publishedAt": "2027-01-01T10:04:13+00:00"
-    },
-    {
-      "title": "Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeFRFTWJPZy1PYVkzaERic2F4Mm9qZXdMeFBzN3BtOTNOSmdIelZtWll3UDQxeWI1dEpxbGhRU1NQaDA3VUhfTEIzSGFQMmJCYkxsMmphSW4zdnVqckdiM182Y2ZnX2tmR2x5ODUxV2VjY3RvcUg3MXh3RS1RR0VMdmdmN3VmV1VoSzFxV0VYRnFiNDlaNEx3aHZOb3ozaURxcnB5U01INC1LS0NKRGVfaV9aa0x6Nl84Y2FwVmFJeFRhQm1jS2tHOERRWl9CVWQtOERfenVLOUVxUUlaTFhjLVpqVlg0ZE8zRG15UnltdkQxQm11MEE?oc=5",
-      "source": "franceinfo",
-      "publishedAt": "2027-01-01T08:26:43+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle, quel avenir pour l'Afrique ?",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNTBpejZsQThYR3lQaEctcURpcjZ4R1NQYTlWWGVKUU00NEl5MGxMaFFQVjlqdlNqVW1qaG5pYmpZTURTTHlsTk1BVldhT3U0OTE2WHUyOG1aT2dVcVBLbHBlTzhHeWFXVDBTOXpaRnVHcjVCVTM4ajBR?oc=5",
-      "source": "DW.com",
-      "publishedAt": "2026-12-31T23:10:12+00:00"
-    },
-    {
-      "title": "Le discours du roi Frederik X : l'intelligence artificielle, le Groenland, le deuil de la reine Mary et la perte du roi Harald",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nSHVMNnFhbjNidVp0TGlOWjhrTW5oTDM4S2w1QmFYaXVzeVhIWFNFQy13VlEwNmR5dklSLTRseWZxMy0zeDBlLWlwVnhyR21CSnYtM0tOUXFURnFhNGlCWDZnZW9mb200WVcwQTNHZ2FyTVhvZnc?oc=5",
-      "source": "Histoires Royales",
-      "publishedAt": "2026-12-31T17:50:52+00:00"
-    },
-    {
-      "title": "Pour Marie-Pierre Planchon, voix de la météo de France Inter, les images générées par IA finissent toutes par se ressembler, et le problème n'est pas esthétique : \"ça abîme l'imagination, ça coupe de l'imagination\".\n➡️ https://l.franceinter.fr/h0I",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMnlzZnZrb1A3QzBwSUZkZHhIOGRjMHp4OXhucGRqci14UW91NFI3S25GampsV09JWEpBS2s0cnhTMEN4NzdVajFrbzg1eTk4RUpmZENobVZIRUVQLU8xUk1FaW52NUxaTTV5ZGRjc3B1cWpkTFRFVU9uenZzOE42UkFWMkctX1BUdFJhczBsYXAxWGRrb1N6SkhnQkpmRkVIZ2RjTVBJaFBPVXlTMXotZTZtQ1BjQ3h6Y3hhZjZIa2dZRnBjUE1XejVkOXhVbzhaOElGSDBrcTZlM25zdUxlSXNJZVJhdGUweWFEa1lFYVZnMkdvM3BjMA?oc=5",
-      "source": "Facebook",
-      "publishedAt": "2026-12-31T17:00:50+00:00"
+      "publishedAt": "2027-01-01T10:02:05+00:00"
     }
   ]
 }
