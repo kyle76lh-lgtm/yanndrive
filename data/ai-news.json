@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2027-01-01T23:53:10.396980+00:00",
+  "updatedAt": "2027-01-02T04:14:03.759962+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "« Attends, je demande à ChatGPT » : les boomers et l’IA, nouveau sujet d’exaspération des jeunes",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdUVzNVJMMHFEZVRXb19VTU9VYmZJWWtmTG9ZbjdnakY2YmRYZlB1UDh0bkhXMFctb2RNUGlqMGMtUWhOQVZPNENWVjBjNUZwSm1ya2hoR0VUNDlqZmdXX1k3NXpZZVBsSlh1X3JoRWFwenRoRDF6OVU1akpHQU1Vd0s0S01UeHE5TE8wUGlqRnVSZXo4a2tLR0N0YU5lU3FKaEtNSnVPNThBblVDMTRmUEJFT0ZRTFhOWkg1aWRfRk9MU3EzS2dmbkVoNUZzdEJDVGZZWQ?oc=5",
+      "source": "Le Figaro",
+      "publishedAt": "2027-01-01T19:52:12+00:00"
+    },
     {
       "title": "Un groupe scolaire américain qui mise sur l'intelligence artificielle pour l'éducation des enfants prépare son arrivée en Europe",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc0k1MG9hTGFOamVqLTdZdlJEVUVKdF82QkVSS2Vsd2pUZmtqejZTMVd0Q0c0azRITEozMGQtVnlSbERRRDBGZS1oWFByU2VjSk9Cd0E4V2J3clVaN3hmams0UGZJem5xMHZpSWhxQWMzUVAwSnNRc01DaVZTU0lrczkza3VVYkdDcFM1UUFtdGdhRjh0U2Frd1J0Z2pzUEVQUUNMRjczZkZpdmJCQzdzcw?oc=5",
       "source": "CNews",
       "publishedAt": "2027-01-01T19:31:12+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle, quel avenir pour l'Afrique ?",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNTBpejZsQThYR3lQaEctcURpcjZ4R1NQYTlWWGVKUU00NEl5MGxMaFFQVjlqdlNqVW1qaG5pYmpZTURTTHlsTk1BVldhT3U0OTE2WHUyOG1aT2dVcVBLbHBlTzhHeWFXVDBTOXpaRnVHcjVCVTM4ajBR?oc=5",
-      "source": "DW.com",
-      "publishedAt": "2027-01-01T19:06:51+00:00"
     },
     {
       "title": "Bientôt la fin du tapis rouge ? Les géants de l'IA voient arriver une vague de régulations",
@@ -51,6 +51,12 @@
       "publishedAt": "2027-01-01T14:47:51+00:00"
     },
     {
+      "title": "L’intelligence artificielle, quel avenir pour l'Afrique ?",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNTBpejZsQThYR3lQaEctcURpcjZ4R1NQYTlWWGVKUU00NEl5MGxMaFFQVjlqdlNqVW1qaG5pYmpZTURTTHlsTk1BVldhT3U0OTE2WHUyOG1aT2dVcVBLbHBlTzhHeWFXVDBTOXpaRnVHcjVCVTM4ajBR?oc=5",
+      "source": "DW.com",
+      "publishedAt": "2027-01-01T14:06:53+00:00"
+    },
+    {
       "title": "Les dessous de l'infox, la chronique - Le guide pour détecter les images générées par intelligence artificielle",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONnZDSXVxWjhfX1A1dGJCTFctVUk0dzFiT3V4TnNLYkdjRU9RT2RHMExVYkZNbVFzNWoxdXdYY21fN19XUWdwZUJXbnRXcDJYSHJnMFhPX0xRcnM3ZWdib2FaQlFXQjFXOWVUOUlEUkt4T2ZIcTQwUTZYUnVnWlprblpVdllyX1ZPbWJNSWd2aVFPaTJWckR3RUNXa3JwQWVxV0xSTlIxUWF3VkdobC1HSEFTaVZWRU94WFc2VWhUQlBtSkN0WWkySmkzWTZTb2hQTkt3VVN2MUFuV1pSekJ4UnpVakxKTlJQUGtmQkVjejJIMkhkVk5VU0Fra1M?oc=5",
       "source": "RFI",
@@ -67,12 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQajdIeHpxbFlTLVJ6U1V5X1pQT2M2MUZUYnU4Q0NqTDFqY0RPRHNNZnRCQzBOQXJ4UjdDMFpocVFjaXFPZVBLVll5WFNubDVzQjVUZGp4VGlGV2ZGa043dW1tYXZZWnZhODlGOVJ0LW5fcEJXMzFGLUttbnNGeUgyWkhDYjJ1bVZuZ1kyWXh4bHZTWGN0UUx2TnRiNFBTU2x2TlZWR0lFcDBKelQxbFR4U2JDTEtRX0dLR201UGlueVZwaHpNYjZXRmFXWExXWW5sQmhCeldZY1JmVHZVbEhLZTRhZ1Y2WjJfU1FKZEJXVk1pM1VvMDhaYWpoYUo3Y0N0cERqZ0M2bjRueWI4?oc=5",
       "source": "La Crème Du Gaming",
       "publishedAt": "2027-01-01T11:30:39+00:00"
-    },
-    {
-      "title": "À la Villa Créative d’Avignon, l’intelligence artificielle donne sa voix à l’art",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXpoMnVLQzEzSnQxeHlHSmU5SG9uTUk1cWMzSHJoR3ZFeHNUd1NMWGZMcUJqdlFaN1I2d2p6dFJ3eEJjWG1zalNxbjNLWXAxSnZqd1Q4WEZWS3VwbnE3UXBtWHhfal8tbzl0MzZZSk1FZjNXWUhCS3pfR0c5QWxmYUpFY0pZaVNJOHhmRjV6ekJjODNqZE4xd1QyWWMzbzlaM193R2pEUXFVRTRvUmhuTFF0SVFWdw?oc=5",
-      "source": "L'Echo du Mardi",
-      "publishedAt": "2027-01-01T10:02:05+00:00"
     }
   ]
 }
