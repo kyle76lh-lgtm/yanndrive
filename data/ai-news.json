@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2027-01-02T04:14:03.759962+00:00",
+  "updatedAt": "2027-01-02T11:32:54.110867+00:00",
   "source": "Google Actualités · presse francophone",
   "articles": [
+    {
+      "title": "Intelligence artificielle : c’est quoi « l’open source » (et « l’open weight », sa variante plus discrète) ?",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQcmpJbVpjNWI1b1ZTQlk1WEdMeDctYWw1WlF3XzNCMDZtSEFpMUZ1dEx1T2lseUpZbTZZamduWkhyYVNFMV8tMmVMbXJYOVFOSWlSZE44RXJSUEtiN3NXZU9lR19YTmF2V1VCRktZc3JzOS1CbzJpa1JtdjNUYzRtcVpNQVRiLWgzdTlXSncxU0hHYkVHVWtFeVZ4bkFnamVKaDNkaTN4TWdzanVIWjFTNTBpNU4zd1YzZjhFajRxaE9yYW9xbnZxNlZYZ3c1ZlduaS1NVkdDcFZwOEY1bTdYNElJQVpyUy1vZlJYbjhLMmZza053MGRVS3otbWRaWHpVSGZIUXNreGY0RmltbzFwNEVHTG1ULTZldHVR?oc=5",
+      "source": "Ouest-France",
+      "publishedAt": "2027-01-02T11:00:05+00:00"
+    },
+    {
+      "title": "Intelligence artificielle : pour épauler des restaurateurs, deux Haut-Rhinois lancent StorkLabs",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPanZqN0p6VGVVbzRNd1c5LUU0ajJCUzdwSHVfRUxCaDdwRzJkSFg3bksyUmJsZ0RfcEJpLVZDODdVeHFSbGJIU0RKVGRoUkhuWWZDc3BuazhXYm5pMHM5SVRKdnZNV2g4S2oyeTdhSktiSXc4X05wUGFwMGozQWdLM2xPYnhCQWtuanBUVWV3c3d4MC16S05ScVlZVE0zQ3IzVUNwNTF0VG4zN1JNM2xEQzdwbFFYQ3o3SlZWSk1QaF95QTNPSU80Sm9DYVFBeW9n?oc=5",
+      "source": "L'Alsace",
+      "publishedAt": "2027-01-02T10:52:30+00:00"
+    },
+    {
+      "title": "Que l'IA soit \"orientée vers le bien\": la Chine a présenté un projet de réglementation face aux \"risques extrêmes\" de l'intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQZm5UdW1DUlIwV09oWFdWaktvY2VHeDVvM1VUdVZGMGdtXzZfVDF3Y1Z0QnpONl9iN053RnFuYUVDSzhSOFhBN0JRNFduQ2JnNWRoOFRHN3BSQzBUcGtRdkFkX0hTdHg0SnpOSnlWTER5VXF6a05Nb0RFZjVlbnRmSExPdTRjcTBHa0RqOEZMeGNCbldsbFhPUlFxeUVHM0x3akt2alUwOFZWWGdNSjhLb2JEWXNWQV9Pc282MUZMRS1CRDFrRmNEb1h4Ymp2THFqd0lEWnB3dVp0dlZVTURaYnhWVldya3pGR29qbjM5VGhHT2dJcjdsOXFINmx2dUFYZW05MmtXb3FiUWhRZXNsMUhJbWdsYnNxN1ZobHFnUElyY1hPc2d0QVhQSUQ5ZVk?oc=5",
+      "source": "BFM",
+      "publishedAt": "2027-01-02T10:48:15+00:00"
+    },
+    {
+      "title": "«L’intelligence artificielle bouscule le business à une vitesse folle : je n’ai pas le même job aujourd’hui qu’il y a 10 jours»",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPelBKcTRieEJXTWl4c2szdE9LYnZNNWtPNVd1R2xFVTZETU9RSC1KS3dBZ2hiR1lkNFRrOEYxOTZNN0FEM3VDYkhTQ3NEelNISFpwOUVPVmFheHlucjFKZUxHQnNUbVh1eDhPYVBBcTZUV3JRNXZpRXdQR01tR2w2dW1IY3RPaFZzVFhnVzB2eEVrMnEzTnVqaW45ZkVRSW80dm5KT193ZDBoQndZb1RHdmhEcW10UklYOHdQUzdsdzdwZlhGNHJwdW1CaG1DaU5BbFNiRkhzWnpTbmJEbDczTFR4ZVc0RnNMbVMtdmRKVGNxa3hlMEUwWTZxMEJYWm5NV3o2eEZBVQ?oc=5",
+      "source": "Le Figaro",
+      "publishedAt": "2027-01-02T10:00:04+00:00"
+    },
+    {
+      "title": "La cathédrale d'Amiens reconstituée grâce à l'intelligence artificielle : \"c'est un outil formidable pour faire apprendre des choses aux gens\"",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcDZIUUMtcFFvTUNWaTd3eGJnRm9sTFN3R0pOUFhDUmZiSEN3aFp4clZXTTJKcTQzZXlLY2J2ZjNlZkF0TlZDZV9PTk9OZGNTU19yOTZOQmVXUkFJa3ROcy1OMEYtb3ZVQVdpSEhuR0plazBJZGV3YXJiQ3F6ZU5FVEk5YldrTXhVYWJsWWN6QmFqVlVsRzdGaDJxcm56cnQtWVdiRUFkeFh4dHRoMUg5bWR5eUJUSVNwdkhLOWFlRGQwelBwb2VyajBhYm1vWF83RlBjNTVGOUxBNlQ2WUNvVzBrbXRObUp5RGpvOVE0ZjVXSnpCVGNfQlJUcnRGUk5IMlB2dmx6TDVoNWthbnRaUUJWUmZiWjBRVFQ5U3k2bERSc0c0Vmt6bURPNWozbXZZTUZLUWNfWHRQc0VxdnlV?oc=5",
+      "source": "France 3 Régions",
+      "publishedAt": "2027-01-02T08:00:02+00:00"
+    },
+    {
+      "title": "Comment l'Intelligence Artificielle apprend de nos données ?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHl2R3FyYWNsdEE0d2Y4cXhtTHFJMHpyNHp0YjZuWTZ6SV9sT0kwa29JVHhjQlJxeUdTbk1YN0RNb3RaXzJRWFY3SlZQVVhCV0pzLUNmb2R3YWtyY2V2enpobHB5N3pZYzU4U1RiYndHbWhFQzA0R1FyenE0dFNGaXBONDlFdGNtcHc2bW5JNnQ1OERPd2lpRXRpazg0VEtDUGVpR3dCMFlibWo5UzRPM0dseWd1WkhuN0VaVw?oc=5",
+      "source": "ici.fr",
+      "publishedAt": "2027-01-02T05:39:00+00:00"
+    },
+    {
+      "title": "Corée du Sud: les exportations s'envolent grâce à l'essor de l'intelligence artificielle",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNFNyODdHNkNqMllUMTdQc2ZYUG12dk0wSWhySHNyTnMxQlhjeWppd2M2eVNVMHltZC12NTc3bmEtaE9md1FISU85X1hsbjNpLTJzV3pheWJhcFUyb2pjQU5SOURlQU1EdmRXSUFlQkNLS1VPNHJuR2JyUXBkYjJfaWtVRmpvSVlaZ2FFRmtPNGdiTHJ0WmlWSG9qeTJJcFByTGJESHNHZEFuRG1JVVk4bldCYVlWYVRFa1dCY3dRNFktd21GMWR2bVBUX0hfMGRYQ1I1Ykh2MUtmdmVxRUYyX0FB?oc=5",
+      "source": "RFI",
+      "publishedAt": "2027-01-02T05:01:59+00:00"
+    },
     {
       "title": "« Attends, je demande à ChatGPT » : les boomers et l’IA, nouveau sujet d’exaspération des jeunes",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdUVzNVJMMHFEZVRXb19VTU9VYmZJWWtmTG9ZbjdnakY2YmRYZlB1UDh0bkhXMFctb2RNUGlqMGMtUWhOQVZPNENWVjBjNUZwSm1ya2hoR0VUNDlqZmdXX1k3NXpZZVBsSlh1X3JoRWFwenRoRDF6OVU1akpHQU1Vd0s0S01UeHE5TE8wUGlqRnVSZXo4a2tLR0N0YU5lU3FKaEtNSnVPNThBblVDMTRmUEJFT0ZRTFhOWkg1aWRfRk9MU3EzS2dmbkVoNUZzdEJDVGZZWQ?oc=5",
@@ -15,64 +57,22 @@
       "publishedAt": "2027-01-01T19:31:12+00:00"
     },
     {
+      "title": "Élection présidentielle, intelligence artificielle, industrie… À quoi faut-il s’attendre en 2027 ?",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbXZsZ2E2YzJfT2NwX3E1eVVGUFpyczh2MkVfUGtSVWJUTVEtQ1hqUzNfbWxhNFF0MlRzaHZuOTgyTVNES1luVG5uZU9PS3pwdEtTT2JuWWZGZzJuU3J5RjZVVE5GODRtdi01dzdHclRfNUh2bDNxSjA5ZVZJLXlfS3ZqLU9Eb0ltRTU5bWtYQXVMMmcxNmpOcjZRdFdIVlJKQnI1X2R5SWFrUk45ak5feTBGbXNoLWRfUW5ONHlOajdIT2o0T25OZ3NVc0lJQTloVGZoaHp5bzU4dw?oc=5",
+      "source": "Sud Ouest",
+      "publishedAt": "2027-01-01T19:18:13+00:00"
+    },
+    {
+      "title": "Vers une «superintelligence» artificielle en 2027 ? Les inquiétantes prédictions du patron de l'IA chez Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNam5xMHVRMFR6TzVfbmRTemE1TG9vblNmM3lJMHJaS3FrNHVuc245RGMwUjR6SW9TSTNNRjYzbDh6TTh6R1IwcTdxZHZJZURKRHp3UFJNdGVJNzh1ZWxIRDcxVmJ3RWlzTl85UFBidTNtVVNvdmFNNkJGRlVFSm1UYlJ2MGEtamJpaGRJeVlMWFo2c0FqeEtOU243OHEzY1BYNkdjcF82Vk9PMW42WmlaSTE0NXJCel9wcVZrZVcxUFhWempQejJVV1B0bjZhOWFIOWNGXzJ3eFNfLUhLMnc?oc=5",
+      "source": "lejdd.fr",
+      "publishedAt": "2027-01-01T18:23:47+00:00"
+    },
+    {
       "title": "Bientôt la fin du tapis rouge ? Les géants de l'IA voient arriver une vague de régulations",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNnlPblRXS25HclZ0N3BDcm5sUllneEZIR3p6Y21VN2ZfYmg2azJ1dTJWc1kwbk11YWZ6Q0lRMWljRjdjejlIemdVZGVEMTUxRVlueTlHendaSFBtakJiOWdiYnIyTVpZYVpyT2dHOG1UQk9VQkhtT2tEdkQyTkk1TXVObUlaTlZwTnlMVXdkSkd6ZWxfbzNyYVpUSGc0SVJ5a3Y4TXUxbEZrN3ZUaGcxQ1Jjd09OQTFSSGhDNmtza1RaQWI4RVNlUmE5aDVIU1dhWHB5cWtfbkM0TE5Oa2kwZTNmd2hOM1lua0E0cHJ3?oc=5",
       "source": "Les Echos",
       "publishedAt": "2027-01-01T18:16:47+00:00"
-    },
-    {
-      "title": "Les dessous de l'infox - Journalistes : demain, tous remplacés par l'intelligence artificielle ?",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVlJRZzBpSzl1aUdWb1JwelF4VEVKNFUtb19JWGFKYTNRbFo1V1A3WG84aXZjSG03SlRySTVwcHJnWXljdkFTSzFkRnhNaHZKc0tHckxSTnJxeWVjbU9MTXNPNFlZTU1LX2xINHJyZnc0a2pYR2h3cVBrRHFnYmZqYkh2RmNBS3hEcUk1REFiN2pNeWVXUDIyRS1zblhJdkhqanRzYlM0V2V1VXF1dUxYOWdYS25xRjF6bVZXOXAtcERrZGRjZkxSNm1CTTAxTzQ?oc=5",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T18:05:55+00:00"
-    },
-    {
-      "title": "Élection présidentielle, intelligence artificielle, industrie… À quoi faut-il s’attendre en 2027 ?",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbXZsZ2E2YzJfT2NwX3E1eVVGUFpyczh2MkVfUGtSVWJUTVEtQ1hqUzNfbWxhNFF0MlRzaHZuOTgyTVNES1luVG5uZU9PS3pwdEtTT2JuWWZGZzJuU3J5RjZVVE5GODRtdi01dzdHclRfNUh2bDNxSjA5ZVZJLXlfS3ZqLU9Eb0ltRTU5bWtYQXVMMmcxNmpOcjZRdFdIVlJKQnI1X2R5SWFrUk45ak5feTBGbXNoLWRfUW5ONHlOajdIT2o0T25OZ3NVc0lJQTloVGZoaHp5bzU4dw?oc=5",
-      "source": "Sud Ouest",
-      "publishedAt": "2027-01-01T17:00:00+00:00"
-    },
-    {
-      "title": "Souveraineté : L’intelligence artificielle permettra-t-elle vraiment d’accélérer la relocalisation d’usines en France ?",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNb2F0QWVnQjhWMWt5QWpXRTJJTXZ2RHNmYWdQZEFyWGQzd3lUMlEwUldnUWotZGxuSnBFVDh3Zm5sZzlIUFoxQUVPeDNIWGRHdTctekZOam9tMVREbEtEN28xUDMxMDlZTDdjMU9XY0hPZGN2YWR4VUxMa2FjenBzY0tid2ZnWGUwWGwwbC14LUdpdG5KcjlValF2Z1B2WFNtSW5jWlRseVJNQml1cVMxYnNuZU01aHNlak0tal9vMEdfTHVBUUdMOWt0dFZxaGJ6YTFXd2YtNzM1QXRwckRrMm1iWDdpd1Q4WVhDdEk0NzlFVjdHajR3YlRmeEFlMGF4MEp2SzBzV2tDNkJ1TlNMUEZZVldNUEdqX1RxLU1wdVI0LW1OUTJtanBaa2FqU1NjWG1vMw?oc=5",
-      "source": "L'Usine Digitale",
-      "publishedAt": "2027-01-01T15:45:44+00:00"
-    },
-    {
-      "title": "Tous âgés de 70 ans, ils passent une IRM cérébrale : une intelligence artificielle met en lumière des différences liées à leur état de santé",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYU92RUFfbDFqNDVMYUNPaUcwN3F6MUo4Z2xLV0VMMm9kUmg0QS1USlJiUnJ6cnZKdFRvX2hPTEROam02MmhHX3l4dGNNdGRkdURaSmpveGpvYm41TVo5WlFpU3I5YmIxamlNY3RKQ2NaS0VucDB5MkNhWld1VkZCdE12Tl9KbWFNMi1NTmVCS3BtZzl5VThfQklqYzV2elljc20xcVlfaXBUS3MyRGhJUEpubU04M1loTXpEeHRfTUVtZEtGU3NSeGpWQ1lkeWlKVkxMekFscWoxaWhSX0JtZ016Yl9lLWxIVkpwYVh2S1BrVEdSbU5IbWRYSFhyUEtUVjNtMnRlYjNGREk?oc=5",
-      "source": "Futura, le média qui explore le monde",
-      "publishedAt": "2027-01-01T15:08:00+00:00"
-    },
-    {
-      "title": "Et si l'intelligence artificielle permettait de détecter des traces de vie extraterrestre ?",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQk1mc0IwdjZ0dU5YZklxNGNVWC1kVjRoUHg2Z3RYMzZQTlpmZ19haThiZFgzRVd6SDVta3pJLUNTS0JzYlFhQ1hZQ0Zyb29IOG1BN0dmQXBoc3JteTd2aC1jR3UxMG9ZVWZXV1FEOGNUWHV2QnJHQ05TN0U5T21rOFNFazRrVVlzU2xNU0pNemYwNnI1TG1LT0UxNXdNVk1wckhpdm1PZVFlZHg5ekZJWA?oc=5",
-      "source": "CNews",
-      "publishedAt": "2027-01-01T14:47:51+00:00"
-    },
-    {
-      "title": "L’intelligence artificielle, quel avenir pour l'Afrique ?",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNTBpejZsQThYR3lQaEctcURpcjZ4R1NQYTlWWGVKUU00NEl5MGxMaFFQVjlqdlNqVW1qaG5pYmpZTURTTHlsTk1BVldhT3U0OTE2WHUyOG1aT2dVcVBLbHBlTzhHeWFXVDBTOXpaRnVHcjVCVTM4ajBR?oc=5",
-      "source": "DW.com",
-      "publishedAt": "2027-01-01T14:06:53+00:00"
-    },
-    {
-      "title": "Les dessous de l'infox, la chronique - Le guide pour détecter les images générées par intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONnZDSXVxWjhfX1A1dGJCTFctVUk0dzFiT3V4TnNLYkdjRU9RT2RHMExVYkZNbVFzNWoxdXdYY21fN19XUWdwZUJXbnRXcDJYSHJnMFhPX0xRcnM3ZWdib2FaQlFXQjFXOWVUOUlEUkt4T2ZIcTQwUTZYUnVnWlprblpVdllyX1ZPbWJNSWd2aVFPaTJWckR3RUNXa3JwQWVxV0xSTlIxUWF3VkdobC1HSEFTaVZWRU94WFc2VWhUQlBtSkN0WWkySmkzWTZTb2hQTkt3VVN2MUFuV1pSekJ4UnpVakxKTlJQUGtmQkVjejJIMkhkVk5VU0Fra1M?oc=5",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T13:58:09+00:00"
-    },
-    {
-      "title": "L'intelligence artificielle en 2027 : sept prédictions d'experts, de l'emploi aux robots",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONF9RMzU0Vmp4NExvdDhYZUk0Y19maTItREpPc1FialVTRG5EbVQ1dmc3TUw2eUpMZG9lZEM1N3RLQk1acVF4cTB3RDRjWTgycHZWTng0LUJwQzY3eFFFWG9qUUVUTVYxVEZfN1VNV0gwRHJ2aFNNOE5GNDRMVUwtV1lnb1JjSTFzS0U0YU9WZ1VYekt4YVhENjgxRGZLZ3lIc3A3dFZ4M1lzQzFuek95dDNVNlpXM2Uw?oc=5",
-      "source": "Euronews.com",
-      "publishedAt": "2027-01-01T13:12:57+00:00"
-    },
-    {
-      "title": "Il décroche un diplôme universitaire sans ouvrir un seul livre après avoir réussi 22 examens grâce à l’intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQajdIeHpxbFlTLVJ6U1V5X1pQT2M2MUZUYnU4Q0NqTDFqY0RPRHNNZnRCQzBOQXJ4UjdDMFpocVFjaXFPZVBLVll5WFNubDVzQjVUZGp4VGlGV2ZGa043dW1tYXZZWnZhODlGOVJ0LW5fcEJXMzFGLUttbnNGeUgyWkhDYjJ1bVZuZ1kyWXh4bHZTWGN0UUx2TnRiNFBTU2x2TlZWR0lFcDBKelQxbFR4U2JDTEtRX0dLR201UGlueVZwaHpNYjZXRmFXWExXWW5sQmhCeldZY1JmVHZVbEhLZTRhZ1Y2WjJfU1FKZEJXVk1pM1VvMDhaYWpoYUo3Y0N0cERqZ0M2bjRueWI4?oc=5",
-      "source": "La Crème Du Gaming",
-      "publishedAt": "2027-01-01T11:30:39+00:00"
     }
   ]
 }
