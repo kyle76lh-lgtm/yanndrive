@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:32:53.338Z",
+  "updated_at": "2027-01-02T17:30:39.434Z",
   "source": "HAROPA",
   "source_endpoint": "ponts",
   "stale": false,
@@ -14,14 +14,14 @@
     {
       "id": "pont_7",
       "name": "Pont 7",
-      "status": "closed",
+      "status": "closing",
       "latitude": 49.4926892039298,
       "longitude": 0.18049123358000224
     },
     {
       "id": "pont_7_bis",
       "name": "Pont 7 bis",
-      "status": "closing",
+      "status": "open",
       "latitude": 49.4966612525715,
       "longitude": 0.19706728134482937
     },

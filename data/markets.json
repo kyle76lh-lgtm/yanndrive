@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:32:53.294Z",
+  "updatedAt": "2027-01-02T17:30:39.398Z",
   "source": "Yahoo Finance",
   "quotes": {
     "SAF.PA": {
@@ -45,40 +45,40 @@
       "marketTime": 1798722000
     },
     "BTC-USD": {
-      "price": 47144.35,
+      "price": 46943.65,
       "previousClose": 47345.84765625,
       "currency": "USD",
-      "marketTime": 1798889567
+      "marketTime": 1798911036
     },
     "ETH-USD": {
-      "price": 1530.72,
+      "price": 1499.46,
       "previousClose": 1548.7593994140625,
       "currency": "USD",
-      "marketTime": 1798889566
+      "marketTime": 1798911031
     },
     "SOL-USD": {
-      "price": 57.68,
+      "price": 57.18,
       "previousClose": 58.5699348449707,
       "currency": "USD",
-      "marketTime": 1798889565
+      "marketTime": 1798911031
     },
     "XRP-USD": {
-      "price": 0.7198,
+      "price": 0.7134,
       "previousClose": 0.7293840050697327,
       "currency": "USD",
-      "marketTime": 1798889560
+      "marketTime": 1798911032
     },
     "BNB-USD": {
-      "price": 449.61,
+      "price": 446.65,
       "previousClose": 449.4426574707031,
       "currency": "USD",
-      "marketTime": 1798889538
+      "marketTime": 1798911005
     },
     "DOGE-USD": {
-      "price": 0.04383,
+      "price": 0.0434,
       "previousClose": 0.04394799843430519,
       "currency": "USD",
-      "marketTime": 1798889551
+      "marketTime": 1798911032
     },
     "GC=F": {
       "price": 3554.2,
